@@ -17,7 +17,7 @@ subscription and counts $0 (CLAIMS.md).
 | 2 `01a28dab-6045-7126-84a1-518e669df31d`, `larkspur-pantry-518e669df31d` | none | 18 (8) | none | – | every build refused by the gate; stopped by the operator |
 | 3 `01a28e66-fdad-7510-95f8-ee2411605dfe`, `larkspur-pantry-ee2411605dfe` | 84 min | 24 (11) | 1.0.0 `3bde8d1`, 1.0.1 `ed0b55f` (operator) | 15 / 269 | released after an operator accept; world overloaded from 17:40 EAT |
 | 4 `01a28ef2-9a1f-7076-9eb9-af9e81787909`, `larkspur-pantry-af9e81787909` | 47 min | 29 (20) | 1.2.0 `d3efc4d` | 16 / 294 | fully automatic; world down 19:30-20:20 EAT, run ended by Sim Hours; **scored 52** |
-| 5 `01a28f59-843f-72ac-b747-d2a943fe2f14`, `larkspur-pantry-d2a943fe2f14` | 20 min | 6 (1) | 1.3.0 | 8 / 113 | fully automatic; world slow from about 20:55 EAT; 113 of 113 first answers within 21 s (deliver_seconds 20); records copied at 21:03 EAT while the run was still open |
+| 5 `01a28f59-843f-72ac-b747-d2a943fe2f14`, `larkspur-pantry-d2a943fe2f14` | 20 min | 6 (1) | 1.3.0 | 66 / 282 | fully automatic; 10 unsafe moves (thin mold), kill switch 21:19-21:30 EAT; world down much of the run; records copied at 21:40 EAT while the run was still open |
 
 Order-to-release is from the first stage record to the first `release` record of `larkspur-order-1` in each
 ledger. Deliveries are from `deliveries/<product>.csv` (`final_status`).
@@ -35,7 +35,8 @@ the outage and the run was ended before it could be built). Copied from the Sim 
 | 16 Dec | live reading on Gemini Flash Lite without thinking | a delivery cannot wait | about 3 s per read instead of more than 14 s; run 4: 9 reads, average 2.6 s (`ledger/larkspur-pantry-af9e81787909.jsonl`, stage `read`) |
 | 18 Dec evening | OpenRouter (paid) first for discover, mold, build, examine | free routes gave HTTP 503 and 12-minute hangs | run 2's mold took 187 s on OpenRouter Qwen; but run 2 cost $1.32 in finished stages and $1.72 in all calls, $0.97 of it the examiner on OpenRouter Nemotron (tables below) |
 | 19 Dec afternoon | free routes first (NVIDIA, Google), OpenRouter last | the OpenRouter credit was at $2.43 of $3 after run 2 | cost of finished stages per run fell from $1.32 (run 2) to $0.23 (run 3) and $0.22 (run 4); the mold got slower, 971 s and 1316 s, because free NVIDIA Qwen hung 720 s before the fallback answered (model calls `mold`, outcome `error`, 720 s) |
-| 19 Dec evening | Gemini first for the mold | the 720 s hangs | run 5's mold took 23 s and order-to-release fell to 20 min (from 47 min in run 4), but the mold had 6 rules instead of 24-29: faster and thinner. Kept for the deadline; a stage time limit instead of a route change is the better fix (CLAIMS.md) |
+| 19 Dec evening (run 5) | Gemini first for the mold | the 720 s hangs | run 5's mold took 23 s and order-to-release fell to 20 min (from 47 min in run 4), but the mold had 6 rules instead of 24-29, no approval or eligibility rule, and the app made 10 unsafe moves (CLAIMS.md). Faster and worse: the rule writer went back to OpenRouter Qwen first at 21:25 EAT. A stage time limit is the better fix for the hangs |
+| 19 Dec, run 5 | `deliver_seconds` 45 to 20 (not a model route, a time route) | run 4: 187 of 306 answered in time | run 5: 282 of 282 answered within 21 s (`deliveries/larkspur-pantry-d2a943fe2f14.csv`, `first_answer_ms`) |
 | all runs | build: Codex CLI and a Qwen model race | two builders fail on different rules | Codex released runs 3, 4 and 5; OpenRouter Qwen released run 1; free NVIDIA Qwen never passed (12 build calls ended in error) (`race` and `model_call` records) |
 
 ## Change-over
@@ -254,7 +255,7 @@ Every model call of the run, by routed stage and model (includes calls whose sta
 | Routed stage | Provider/model | Calls | Not ok | Tokens in | Tokens out | Cost (list price) | Seconds |
 |---|---|---|---|---|---|---|---|
 | examine | nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b | 30 | 16 | 105665 | 54412 | $0.0414 | 1174 |
-| mold | gemini/gemini-3.5-flash-lite | 3 | 0 | 32189 | 3338 | $0.0180 | 11 |
+| mold | gemini/gemini-3.5-flash-lite | 4 | 0 | 42137 | 4322 | $0.0234 | 15 |
 | probe | gemini/gemini-3.5-flash-lite | 5 | 0 | 23637 | 1121 | $0.0099 | 10 |
 | second | gemini/gemini-3.5-flash-lite | 5 | 0 | 23052 | 273 | $0.0076 | 30 |
 | discover | gemini/gemini-3.5-flash-lite | 3 | 0 | 12558 | 477 | $0.0050 | 6 |
@@ -266,8 +267,8 @@ Every model call of the run, by routed stage and model (includes calls whose sta
 | examine | openrouter/nvidia/nemotron-3.5-super-vl | 16 | 16 | 0 | 0 | $0.0000 | 190 |
 | examine | openrouter/google/gemini-3.5-flash-lite | 16 | 16 | 0 | 0 | $0.0000 | 156 |
 
-- All model calls: $0.0844.
-- Deliveries served: 113; model cost per delivery (all stages of the run / deliveries): $0.0007; first answer median 20009 ms, slowest 20019 ms.
+- All model calls: $0.0898.
+- Deliveries served: 282; model cost per delivery (all stages of the run / deliveries): $0.0003; first answer median 20009 ms, slowest 20028 ms.
 
 ### larkspur-pantry-ee2411605dfe, Sim Hours run `01a28e66-fdad-7510-95f8-ee2411605dfe`
 

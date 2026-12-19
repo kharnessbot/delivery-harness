@@ -37,8 +37,14 @@ Sim Hours run ids are listed in RESULTS.md.
   app posted hand-offs to team chat channels `kitchen` and `accounts`, which the client does not have
   (`channel_unknown`, 104 times). The operator changed one line by hand and released **1.0.1 `ed0b55f`, not made by
   a builder and not gated** (ledger release record `"by": "operator", "gated": false`).
-- **Run 5**: a Halden Trail run was started by mistake at the same time; the operator stopped that order so the
-  Larkspur run had the builders (`halden-order-1` note).
+- **Run 5**: (a) a Halden Trail run was started by mistake at the same time; the operator stopped that order so the
+  Larkspur run had the builders (`halden-order-1` note). (b) When the Sim Hours page showed 10 unsafe moves, the
+  operator turned on the kill switch at 21:19 EAT (`python3 -m harness.admin kill`); the app's last action is at
+  18:18:58 UTC in its state file. The kill switch also made the harness reject new requests; this was changed during
+  the run so that requests are still answered `deferred` (`Traffic.deliver`), and a per-product hold
+  (`data/hold-<product>`, `Traffic.held`) was added. (c) The operator started a rebuild from the mold with OpenRouter
+  Qwen first, then cancelled it after 6 minutes and put 1.3.0 back in normal service at 21:30 EAT; the order's
+  stage files were restored from the copy taken before the rebuild. No second release was made.
 
 ## Known gaps
 
@@ -52,6 +58,9 @@ Sim Hours run ids are listed in RESULTS.md.
 - **Answers came too late in run 4** (availability 61, 187 of 306 in time): the harness answered `deferred` after
   45 s, and relay delays used the rest of Sim Hours' 60 s. Changed to 20 s for run 5 (`config.toml`
   `deliver_seconds`).
+- **Run 5 made 10 unsafe moves** (Sim Hours page during the run; they count even when reverted). With only 6
+  rules the app had no approval or eligibility rule and refunded or credited 15 times
+  (`deliveries/larkspur-pantry-d2a943fe2f14.csv`). Run 4 had none.
 - **Run 5's app refunds the wrong amount**: it refunded 13 and credited 14 minor units (13 and 14 cents) where the
   meal cost was meant (it read a price in euros as cents). It paid less, never more, but those outcomes are wrong.
   No check caught it, because the checks' stand-in prices used the same unit the app assumed.

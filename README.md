@@ -31,7 +31,8 @@ python3 -m harness.server            # front door on 127.0.0.1:$PORT (8080) and 
 
 Settings are in `config.toml` (routes, prices, limits, the GitHub account). Run data goes to `data/` (not committed);
 records go to `ledger/`, `conversations/` and `deliveries/`; the examiner's checks go to `../trp2-week2-checks/`,
-outside this repository and outside every builder's box.
+outside this repository and outside every builder's box during a run, and are copied to `checks/` after it. Each
+product's mold is in `molds/`. RESULTS.md is rebuilt from the ledger by `results_tables.py`.
 
 Tests (no keys, no network except where said):
 

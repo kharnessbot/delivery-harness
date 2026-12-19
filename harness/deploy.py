@@ -129,6 +129,9 @@ class Traffic:
         except Exception:       # no order on record (tests) or an odd date: keep trying
             return False
 
+    def held(self, product):
+        return os.path.exists(os.path.join(self.cfg.data, f"hold-{product}"))
+
     def retry_kept(self):
         """Deliveries that were answered "deferred" because every try failed (for example while the world did not
         answer the app's token) are tried again every retry_kept_seconds until they succeed. Safe to repeat: the app
@@ -149,7 +152,7 @@ class Traffic:
                 # to a world server that was already overloaded. The rest wait for the next round.
                 if room <= 0:
                     break
-                if self.token_ended(d["product_id"]):
+                if self.token_ended(d["product_id"]) or self.held(d["product_id"]):
                     continue
                 body = json.loads(d["body"])
                 with self.lock:
@@ -162,11 +165,22 @@ class Traffic:
     def deliver(self, product, request_id, kind, virtual_now, payload):
         t0 = time.monotonic()
         body = {"request_id": request_id, "kind": kind, "virtual_now": virtual_now, "payload": payload}
-        if self.cfg.killed():
-            return {"request_id": request_id, "status": "rejected", "served_by_version": "", "summary": "kill switch is on"}
+        # With the kill switch on, the request is still taken and answered in time: the app itself refuses every side
+        # effect while the switch is on, so the answer is "deferred" (19 Dec: rejecting here would count against
+        # availability while nothing is gained).
         p = self.store.one("select live from products where product_id=?", product)
         if not p or not p["live"]:
             return {"request_id": request_id, "status": "rejected", "served_by_version": "", "summary": "no live version of this product"}
+        if self.held(product):
+            # The operator holds this product (data/hold-<product>): every request is taken once and answered "deferred"
+            # in time, the live app is not called, and kept requests are retried once the hold is lifted.
+            self.store.run("insert or ignore into deliveries(product_id,request_id,body,kind,started) values(?,?,?,?,?)",
+                           product, request_id, json.dumps(body), kind, utc())
+            row = self.store.one("select * from deliveries where product_id=? and request_id=?", product, request_id)
+            if not row["status"]:
+                self._settle(product, request_id, "deferred", "accepted; on hold, will be finished", p["live"], t0)
+                row = self.store.one("select * from deliveries where product_id=? and request_id=?", product, request_id)
+            return self._answer(row)
         with self.lock:
             first = self.store.run("insert or ignore into deliveries(product_id,request_id,body,kind,started) values(?,?,?,?,?)",
                                    product, request_id, json.dumps(body), kind, utc()) == 1

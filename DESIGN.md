@@ -30,7 +30,7 @@ that was never asked. Where nobody answered, the rule is a default, marked `**DE
 |---|---|---|
 | read (live) | Gemini Flash Lite (OpenRouter, then Google), Nemotron | answers in about 3 s while a delivery waits; NVIDIA with thinking took more than 14 s |
 | discover, shapes | Qwen4 35B-A3B on NVIDIA (free), Gemini, Qwen4 on OpenRouter | good question writer; free since the OpenRouter credit was nearly spent |
-| mold | Gemini Flash Lite, then Qwen4 (NVIDIA, OpenRouter) | free NVIDIA Qwen hung 720 s per call in runs 3 and 4 (mold 971 s and 1316 s); Gemini wrote run 5's mold in 23 s but with 6 rules instead of 18 (RESULTS.md) |
+| mold | Qwen4 on OpenRouter, then NVIDIA, then Gemini | run 5 used Gemini first: 23 s instead of 971-1316 s, but 6 rules instead of 24-29 and unsafe refunds followed, so the rule writer is Qwen again (RESULTS.md) |
 | build | Codex CLI and Qwen4 on NVIDIA, at the same time | two different builders fail on different rules; the first app to pass the gate is released. Codex won every race on 19 Dec |
 | examine | Nemotron 3.5 Super VL (NVIDIA, then OpenRouter) | never one of the builders, so the checks are not written by the code's author |
 | second | Gemini Flash Lite | a different family again, to judge app-vs-check disputes |
@@ -106,4 +106,8 @@ never after the run's token has ended (`expires_at` passed, HTTP 401, `run_ended
 calling for finished runs. The app's world client waits 45 s per call and retries with growing waits and jitter; the
 relay waits 1, 2, 4 ... 30 s between errors and respects Retry-After. A chat post to a channel the client does not
 have goes to the last channel that worked instead of failing the ticket (`scaffold/runtime.py`, `Ctx.act`).
+
+An operator can stop all side effects with `python3 -m harness.admin kill` (the apps refuse every action; requests
+are still answered `deferred` in time) or hold one product with `data/hold-<product>` (requests answered `deferred`,
+the app not called, kept requests retried when the hold is lifted). Both were used in run 5 (CLAIMS.md).
 
