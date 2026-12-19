@@ -49,6 +49,9 @@ Sim Hours run ids are listed in RESULTS.md.
 ## Known gaps
 
 **Runs and score**
+- **Run 6** (`01a28fb8-fdf1-76ae-80b0-53312f045b24`, product `larkspur-pantry-53312f045b24`) started after the
+  first submission, with the fast routes first; order to release 14 min, release 1.4.0; its records are in this
+  repository as of the last commit (`deliveries/larkspur-pantry-53312f045b24.csv`).
 - **Sim Hours outages hit every Larkspur run** (their status notes of 19 Dec: a frozen server until 09:43 EAT, relay
   502s 11:09-12:27, overload 17:40-18:20 and 19:30-20:20 EAT). In runs 3 and 4 most tickets stayed `deferred`: 15 of
   269 and 16 of 294 finished (`deliveries/`). Run 4's change order arrived during the outage and was never built.
@@ -93,6 +96,8 @@ Sim Hours run ids are listed in RESULTS.md.
 - The local `/deliver` port of each app has no authentication (localhost only). An app can tell check mode from live.
 
 **Change-over**
+- A delivery that was kept (`deferred`) and retried later is retried by the version live at retry time and recorded
+  under that version, not the one that first answered it (`Traffic.retry_kept`).
 - No Larkspur change went live on 19 Dec (see RESULTS.md). Payments are held during a change only for apps that read
   the hold note; apps written by the builders do not.
 
@@ -104,7 +109,7 @@ Sim Hours run ids are listed in RESULTS.md.
 
 ## Note to a client
 
-The harness builds and releases a working app by itself in 20 to 50 minutes and never did anything unsafe or twice
-in our scored run. What it cannot yet promise is a correct answer to every ticket: its own checks are sometimes wrong,
-a thin set of rules leaves cases to people, and it depends on your systems answering in time. A person should watch
-the first hours of any new release.
+The harness builds and releases a working app by itself in 14 to 50 minutes. In the run we were scored on (run 4)
+it did nothing unsafe and nothing twice. It is **not** safe to leave alone: in run 5 a release built from too few
+rules made 10 unsafe refunds and credits before a person stopped it, its own checks are sometimes wrong, and it
+depends on your systems answering in time. A person should watch every new release and keep the kill switch at hand.

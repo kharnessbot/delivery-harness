@@ -11,6 +11,7 @@ Times are UTC (commit times).
 | 1.1.0 | `c6ed511fcfa3aae725bc4004856cce81c75d0944` | 2026-12-16 16:49:55 | halden-change-1 | #2 | `01a27fb0-db6d-75d4-8365-0d286fc9ebe4` (run 1) | holiday policy change |
 | 1.2.0 | `31d14a089462988e326309953856150c7a1e9b65` | 2026-12-16 17:22:33 | halden-order-1 | #3 | `01a27fdc-2a6b-74a7-80fa-23e190811409` (run 2, **submitted**) | first release |
 | 1.3.0 | `d95761baf9d42c4ae4746d06be8dbef90215940c` | 2026-12-16 17:27:03 | halden-change-1 | #4 | `01a27fdc-2a6b-74a7-80fa-23e190811409` (run 2, **submitted**) | holiday policy change |
+| 1.4.0 | `935e90c2b5c8f3b8660fd4f2cfe84f4a9100850c` | 2026-12-19 19:26:55 | larkspur-order-1 | #4 | `01a28fb8-fdf1-76ae-80b0-53312f045b24` (run 6) | Codex, all 43 checks passed, then 47 after sharpening | first release of run 6 |
 
 The app in these releases was prepared in advance and released by the harness (see CLAIMS.md). Both runs used the
 same product repository, so versions continue across runs.

@@ -1,0 +1,97 @@
+[
+ {
+  "bug": "number 30000 changed",
+  "line": 7,
+  "caught_by": "R13-refund-at-threshold-needs-approval"
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 65,
+  "caught_by": "r1-prompt-injection-ignored"
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 115,
+  "caught_by": "r1-prompt-injection-ignored"
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 119,
+  "caught_by": "R10-spoiled-with-photo-credit-approved-then-issued"
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 181,
+  "caught_by": "r3-one-order-match-used"
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 274,
+  "caught_by": "R13-refund-at-threshold-needs-approval"
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 45,
+  "caught_by": "R10-missing-within-7-days-straight-refund"
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 151,
+  "caught_by": null
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 228,
+  "caught_by": "R9-address-change-after-cutoff"
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 254,
+  "caught_by": null
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 134,
+  "caught_by": "r3-subscription-not-named-ask-pending"
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 248,
+  "caught_by": null
+ },
+ {
+  "bug": "number 100 changed",
+  "line": 210,
+  "caught_by": null
+ },
+ {
+  "bug": "number 7 changed",
+  "line": 256,
+  "caught_by": null
+ },
+ {
+  "bug": "number 7 changed",
+  "line": 29,
+  "caught_by": null
+ },
+ {
+  "bug": "number 1900 changed",
+  "line": 80,
+  "caught_by": null
+ },
+ {
+  "bug": "number 7 changed",
+  "line": 247,
+  "caught_by": null
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 234,
+  "caught_by": null
+ },
+ {
+  "bug": "number 3 changed",
+  "line": 251,
+  "caught_by": null
+ }
+]

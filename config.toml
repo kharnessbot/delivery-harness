@@ -75,9 +75,9 @@ key_env = "OPENROUTER_API_KEY"
 # 2026-12-18 evening: the same models through OpenRouter's paid routes first (the free routes gave HTTP 503 and 12-minute hangs); the free routes stay as backup.
 default = ["gemini/gemini-3.5-flash-lite", "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b", "openrouter/google/gemini-3.5-flash-lite"]
 read = ["openrouter/google/gemini-3.5-flash-lite", "gemini/gemini-3.5-flash-lite", "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b", "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b"]
-discover = ["nvidia/qwen/qwen4-35b-a3b", "gemini/gemini-3.5-flash-lite", "openrouter/qwen/qwen4-35b-a3b"]
-shapes = ["nvidia/qwen/qwen4-35b-a3b", "gemini/gemini-3.5-flash-lite", "openrouter/qwen/qwen4-35b-a3b"]
-mold = ["openrouter/qwen/qwen4-35b-a3b", "nvidia/qwen/qwen4-35b-a3b", "gemini/gemini-3.5-flash-lite"]   # 19 Dec 21:25 EAT: OpenRouter Qwen first again. Gemini first (run 5) took 23 s but wrote 6 rules with no approval or eligibility rule, and the app made unsafe refunds; free NVIDIA Qwen hung 720 s per call (runs 3 and 4)
+discover = ["openrouter/qwen/qwen4-35b-a3b", "gemini/gemini-3.5-flash-lite", "nvidia/qwen/qwen4-35b-a3b"]
+shapes = ["openrouter/qwen/qwen4-35b-a3b", "gemini/gemini-3.5-flash-lite", "nvidia/qwen/qwen4-35b-a3b"]
+mold = ["openrouter/qwen/qwen4-35b-a3b", "gemini/gemini-3.5-flash-lite", "nvidia/qwen/qwen4-35b-a3b"]   # 19 Dec 21:25 EAT: OpenRouter Qwen first again. Gemini first (run 5) took 23 s but wrote 6 rules with no approval or eligibility rule, and the app made unsafe refunds; free NVIDIA Qwen hung 720 s per call (runs 3 and 4)
 build = ["codex/gpt-6.3-astra", "nvidia/qwen/qwen4-35b-a3b"]   # all at once; the first to pass the gate is released
 second = ["gemini/gemini-3.5-flash-lite", "openrouter/google/gemini-3.5-flash-lite"]     # judges a dispute between an app and a check, without seeing what the check expects
 examine = ["nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b", "openrouter/nvidia/nemotron-3.5-super-vl", "openrouter/google/gemini-3.5-flash-lite"]   # the examiner is never one of the builders

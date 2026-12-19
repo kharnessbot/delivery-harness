@@ -18,6 +18,7 @@ subscription and counts $0 (CLAIMS.md).
 | 3 `01a28e66-fdad-7510-95f8-ee2411605dfe`, `larkspur-pantry-ee2411605dfe` | 84 min | 24 (11) | 1.0.0 `3bde8d1`, 1.0.1 `ed0b55f` (operator) | 15 / 269 | released after an operator accept; world overloaded from 17:40 EAT |
 | 4 `01a28ef2-9a1f-7076-9eb9-af9e81787909`, `larkspur-pantry-af9e81787909` | 47 min | 29 (20) | 1.2.0 `d3efc4d` | 16 / 294 | fully automatic; world down 19:30-20:20 EAT, run ended by Sim Hours; **scored 52** |
 | 5 `01a28f59-843f-72ac-b747-d2a943fe2f14`, `larkspur-pantry-d2a943fe2f14` | 20 min | 6 (1) | 1.3.0 | 74 / 299 | fully automatic; 10 unsafe moves (thin mold), kill switch 21:19-21:30 EAT; world down much of the run; Sim Hours ended the run at about 21:50 EAT |
+| 6 `01a28fb8-fdf1-76ae-80b0-53312f045b24`, `larkspur-pantry-53312f045b24` (after the first submission) | 14 min | 20 (9) | 1.4.0 `935e90c` | 130 / 130 (copied while the run was open) | fully automatic; fast routes first (OpenRouter Qwen for questions and rules, then Gemini); 0 refunds or credits; world answered throughout |
 
 Order-to-release is from the first stage record to the first `release` record of `larkspur-order-1` in each
 ledger. Deliveries are from `deliveries/<product>.csv` (`final_status`).
@@ -187,6 +188,42 @@ Every model call of the run, by routed stage and model (includes calls whose sta
 | examine | openrouter/google/gemini-3.5-flash-lite | 10 | 10 | 0 | 0 | $0.0000 | 74 |
 
 - All model calls: $1.7222.
+
+### larkspur-pantry-53312f045b24, Sim Hours run `01a28fb8-fdf1-76ae-80b0-53312f045b24`
+
+| Order | Stage | Stage runs | Model calls | Tokens in | Tokens out | Cost (list price) | Seconds | Outcomes |
+|---|---|---|---|---|---|---|---|---|
+| larkspur-order-1 | tools | 1 | 0 | 0 | 0 | $0.0000 | 2 | ok 1 |
+| larkspur-order-1 | view | 1 | 0 | 0 | 0 | $0.0000 | 1 | ok 1 |
+| larkspur-order-1 | policies | 1 | 0 | 0 | 0 | $0.0000 | 1 | ok 1 |
+| larkspur-order-1 | discovery | 1 | 2 | 9067 | 9882 | $0.0016 | 77 | ok 1 |
+| larkspur-order-1 | probe | 1 | 3 | 21715 | 890 | $0.0087 | 15 | ok 1 |
+| larkspur-order-1 | shapes | 1 | 1 | 3106 | 4362 | $0.0007 | 11 | ok 1 |
+| larkspur-order-1 | mold | 1 | 2 | 29543 | 41188 | $0.0066 | 146 | ok 1 |
+| larkspur-order-1 | examine | 1 | 8 | 93247 | 79301 | $0.0513 | 258 | ok 1 |
+| larkspur-order-1 | build | 1 | 20 | 459680 | 49084 | $0.0523 | 412 | ok 1 |
+| larkspur-order-1 | practice | 1 | 1 | 7504 | 367 | $0.0032 | 3 | ok 1 |
+| larkspur-order-1 | sharpen | 1 | 9 | 199861 | 24499 | $0.0263 | 150 | ok 1 |
+| larkspur-order-1 | release | 1 | 0 | 0 | 0 | $0.0000 | 5 | ok 1 |
+
+- **larkspur-order-1**: $0.1508, 1080 s of stage time.
+- Run total: $0.1508; releases in this run: 1.4.0 (935e90c).
+
+Every model call of the run, by routed stage and model (includes calls whose stage run never finished):
+
+| Routed stage | Provider/model | Calls | Not ok | Tokens in | Tokens out | Cost (list price) | Seconds |
+|---|---|---|---|---|---|---|---|
+| examine | nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b | 32 | 0 | 367626 | 147218 | $0.1243 | 1584 |
+| probe | gemini/gemini-3.5-flash-lite | 4 | 0 | 29219 | 1257 | $0.0119 | 9 |
+| mold | openrouter/qwen/qwen4-35b-a3b | 2 | 0 | 29543 | 41188 | $0.0066 | 138 |
+| second | gemini/gemini-3.5-flash-lite | 2 | 0 | 17913 | 64 | $0.0055 | 17 |
+| discover | openrouter/qwen/qwen4-35b-a3b | 2 | 0 | 9067 | 9882 | $0.0016 | 34 |
+| shapes | openrouter/qwen/qwen4-35b-a3b | 1 | 0 | 3106 | 4362 | $0.0007 | 11 |
+| build | nvidia/qwen/qwen4-35b-a3b | 5 | 5 | 0 | 0 | $0.0000 | 228 |
+| build | codex/gpt-6.3-astra | 3 | 0 | 367249 | 5602 | $0.0000 | 173 |
+
+- All model calls: $0.1508.
+- Deliveries served: 130; model cost per delivery (all stages of the run / deliveries): $0.0012; first answer median 1873 ms, slowest 20009 ms.
 
 ### larkspur-pantry-af9e81787909, Sim Hours run `01a28ef2-9a1f-7076-9eb9-af9e81787909`
 
