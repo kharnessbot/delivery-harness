@@ -1,0 +1,87 @@
+[
+ {
+  "bug": "number 7 changed",
+  "line": 7,
+  "caught_by": null
+ },
+ {
+  "bug": "number 2 changed",
+  "line": 9,
+  "caught_by": null
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 162,
+  "caught_by": "r7-idempotency-key-on-refund"
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 219,
+  "caught_by": "r7-idempotency-key-on-refund"
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 301,
+  "caught_by": null
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 23,
+  "caught_by": "R16-swap-valid-meal-no-channel-pending"
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 288,
+  "caught_by": null
+ },
+ {
+  "bug": "number 2 changed",
+  "line": 327,
+  "caught_by": null
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 145,
+  "caught_by": null
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 236,
+  "caught_by": "R16-swap-meal-not-in-subscription"
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 139,
+  "caught_by": null
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 177,
+  "caught_by": "r7-idempotency-key-on-refund"
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 62,
+  "caught_by": null
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 66,
+  "caught_by": null
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 65,
+  "caught_by": null
+ },
+ {
+  "bug": "number 100 changed",
+  "line": 340,
+  "caught_by": null
+ },
+ {
+  "bug": "number 3 changed",
+  "line": 197,
+  "caught_by": null
+ }
+]

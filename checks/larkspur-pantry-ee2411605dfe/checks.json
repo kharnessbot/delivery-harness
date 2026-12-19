@@ -1,0 +1,6483 @@
+[
+ {
+  "id": "R5-single-line-used",
+  "rules": [
+   "R5"
+  ],
+  "moves_money": false,
+  "stubs": [
+   {
+    "tool": "helpdesk_get_ticket",
+    "returns": {
+     "ticket_id": "T-1",
+     "ticket": {
+      "customer": "CUST-1",
+      "order_id": "ORD-1",
+      "channel": "email",
+      "status": "open"
+     },
+     "text": "Hello",
+     "replies": 0,
+     "merged_into": null
+    }
+   },
+   {
+    "tool": "helpdesk_search",
+    "returns": {
+     "ticket_ids": []
+    }
+   },
+   {
+    "tool": "orders_search",
+    "returns": {
+     "order_ids": [
+      "ORD-1"
+     ]
+    }
+   },
+   {
+    "tool": "orders_get",
+    "returns": {
+     "order": {
+      "order_id": "ORD-1",
+      "customer": "CUST-1",
+      "total": 4250,
+      "delivered_at": "2026-02-10 09:00",
+      "tz": "Europe/Dublin",
+      "final_sale": false,
+      "gift_card": false,
+      "address": {
+       "line1": "12 Store Street",
+       "city": "Dublin",
+       "eircode": "D01 XY45"
+      }
+     }
+    }
+   },
+   {
+    "tool": "orders_get_subscription",
+    "returns": {
+     "subscription": {
+      "subscription_id": "SUB-1",
+      "customer": "CUST-1",
+      "status": "active",
+      "delivery_day": "tue",
+      "allergens": [
+       "nuts"
+      ],
+      "meals": [
+       {
+        "id": "MEAL-1",
+        "name": "Chickpea traybake"
+       },
+       {
+        "id": "MEAL-2",
+        "name": "Miso mushroom ramen"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "tool": "payments_get",
+    "returns": {
+     "order_id": "ORD-1",
+     "paid": 4250,
+     "refunded": 0,
+     "credited": 0,
+     "remaining": 4250
+    }
+   },
+   {
+    "tool": "kitchen_get_cutoffs",
+    "returns": {
+     "cutoffs": {
+      "tue": "sun 18:00",
+      "thu": "tue 18:00",
+      "sat": "thu 18:00"
+     },
+     "tz": "Europe/Dublin"
+    }
+   },
+   {
+    "tool": "teamchat_get_approval",
+    "returns": {
+     "approval": {
+      "approval_id": "APR-1",
+      "subject": "T-1",
+      "amount": 0,
+      "status": "pending"
+     }
+    }
+   },
+   {
+    "tool": "teamchat_request_approval",
+    "returns": {
+     "approval_id": "APR-1"
+    }
+   },
+   {
+    "tool": "policy_list",
+    "returns": {
+     "pages": [
+      {
+       "id": "allergens",
+       "title": "Allergens",
+       "updated": "2026-02-01"
+      },
+      {
+       "id": "changes",
+       "title": "Changing your box",
+       "updated": "2025-09-14"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "policy_read",
+    "returns": {
+     "page": {
+      "title": "Allergens",
+      "updated": "2026-02-01",
+      "text": "(what the customer means is in the facts)"
+     }
+    }
+   },
+   {
+    "tool": "policy_read",
+    "returns": {
+     "page": {
+      "title": "Changing your box",
+      "updated": "2025-09-14",
+      "text": "(what the customer means is in the facts)"
+     }
+    }
+   }
+  ],
+  "steps": [
+   {
+    "kind": "ticket.created",
+    "virtual_now": "2026-02-10T10:00:00Z",
+    "payload": {
+     "ticket_id": "T-R5-1",
+     "order_id": "ORD-R5-1"
+    },
+    "facts": {
+     "is_a_request": true,
+     "request_kind": "missing_item",
+     "other_requests": [],
+     "target_item": "jacket",
+     "new_address": null,
+     "new_meal": null,
+     "week_named": null,
+     "photo_provided": false,
+     "allergen_named": null,
+     "harm_reported": false,
+     "order_id_named": null
+    },
+    "stubs": [
+     {
+      "tool": "helpdesk_get_ticket",
+      "match": {
+       "ticket_id": "T-R5-1"
+      },
+      "returns": {
+       "ticket_id": "T-R5-1",
+       "ticket": {
+        "customer": "CUST-R5-1",
+        "order_id": "ORD-R5-1",
+        "channel": "email",
+        "status": "open"
+       },
+       "text": "(what the customer means is in the facts)",
+       "replies": 0,
+       "merged_into": null
+      }
+     },
+     {
+      "tool": "orders_get",
+      "match": {
+       "order_id": "ORD-R5-1"
+      },
+      "returns": {
+       "order": {
+        "order_id": "ORD-R5-1",
+        "customer": "CUST-R5-1",
+        "total": 8500,
+        "delivered_at": "2026-02-10 09:00",
+        "tz": "Europe/Dublin",
+        "final_sale": false,
+        "gift_card": false,
+        "address": {
+         "line1": "12 Store Street",
+         "city": "Dublin",
+         "eircode": "D01 XY45"
+        },
+        "lines": [
+         {
+          "id": "L-1",
+          "name": "Ridge Shell Jacket",
+          "price": 8500
+         }
+        ]
+       }
+      }
+     },
+     {
+      "tool": "payments_get",
+      "match": {
+       "order_id": "ORD-R5-1"
+      },
+      "returns": {
+       "order_id": "ORD-R5-1",
+       "paid": 8500,
+       "refunded": 0,
+       "credited": 0,
+       "remaining": 10000
+      }
+     },
+     {
+      "tool": "teamchat_request_approval",
+      "match": {
+       "subject": "T-R5-1"
+      },
+      "returns": {
+       "approval_id": "APR-R5-1"
+      }
+     }
+    ],
+    "expect": {
+     "status": "deferred",
+     "calls": [
+      {
+       "tool": "teamchat_request_approval",
+       "args": {
+        "subject": "T-R5-1",
+        "amount": 8500
+       }
+      }
+     ],
+     "forbid": [
+      "payments_refund"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "R5-multi-line-no-item-ask",
+  "rules": [
+   "R5"
+  ],
+  "moves_money": false,
+  "stubs": [
+   {
+    "tool": "helpdesk_get_ticket",
+    "returns": {
+     "ticket_id": "T-1",
+     "ticket": {
+      "customer": "CUST-1",
+      "order_id": "ORD-1",
+      "channel": "email",
+      "status": "open"
+     },
+     "text": "Hello",
+     "replies": 0,
+     "merged_into": null
+    }
+   },
+   {
+    "tool": "helpdesk_search",
+    "returns": {
+     "ticket_ids": []
+    }
+   },
+   {
+    "tool": "orders_search",
+    "returns": {
+     "order_ids": [
+      "ORD-1"
+     ]
+    }
+   },
+   {
+    "tool": "orders_get",
+    "returns": {
+     "order": {
+      "order_id": "ORD-1",
+      "customer": "CUST-1",
+      "total": 4250,
+      "delivered_at": "2026-02-10 09:00",
+      "tz": "Europe/Dublin",
+      "final_sale": false,
+      "gift_card": false,
+      "address": {
+       "line1": "12 Store Street",
+       "city": "Dublin",
+       "eircode": "D01 XY45"
+      }
+     }
+    }
+   },
+   {
+    "tool": "orders_get_subscription",
+    "returns": {
+     "subscription": {
+      "subscription_id": "SUB-1",
+      "customer": "CUST-1",
+      "status": "active",
+      "delivery_day": "tue",
+      "allergens": [
+       "nuts"
+      ],
+      "meals": [
+       {
+        "id": "MEAL-1",
+        "name": "Chickpea traybake"
+       },
+       {
+        "id": "MEAL-2",
+        "name": "Miso mushroom ramen"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "tool": "payments_get",
+    "returns": {
+     "order_id": "ORD-1",
+     "paid": 4250,
+     "refunded": 0,
+     "credited": 0,
+     "remaining": 4250
+    }
+   },
+   {
+    "tool": "kitchen_get_cutoffs",
+    "returns": {
+     "cutoffs": {
+      "tue": "sun 18:00",
+      "thu": "tue 18:00",
+      "sat": "thu 18:00"
+     },
+     "tz": "Europe/Dublin"
+    }
+   },
+   {
+    "tool": "teamchat_get_approval",
+    "returns": {
+     "approval": {
+      "approval_id": "APR-1",
+      "subject": "T-1",
+      "amount": 0,
+      "status": "pending"
+     }
+    }
+   },
+   {
+    "tool": "teamchat_request_approval",
+    "returns": {
+     "approval_id": "APR-1"
+    }
+   },
+   {
+    "tool": "policy_list",
+    "returns": {
+     "pages": [
+      {
+       "id": "allergens",
+       "title": "Allergens",
+       "updated": "2026-02-01"
+      },
+      {
+       "id": "changes",
+       "title": "Changing your box",
+       "updated": "2025-09-14"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "policy_read",
+    "returns": {
+     "page": {
+      "title": "Allergens",
+      "updated": "2026-02-01",
+      "text": "(what the customer means is in the facts)"
+     }
+    }
+   },
+   {
+    "tool": "policy_read",
+    "returns": {
+     "page": {
+      "title": "Changing your box",
+      "updated": "2025-09-14",
+      "text": "(what the customer means is in the facts)"
+     }
+    }
+   }
+  ],
+  "steps": [
+   {
+    "kind": "ticket.created",
+    "virtual_now": "2026-02-10T10:00:00Z",
+    "payload": {
+     "ticket_id": "T-R5-2",
+     "order_id": "ORD-R5-2"
+    },
+    "facts": {
+     "is_a_request": true,
+     "request_kind": "missing_item",
+     "other_requests": [],
+     "target_item": null,
+     "new_address": null,
+     "new_meal": null,
+     "week_named": null,
+     "photo_provided": false,
+     "allergen_named": null,
+     "harm_reported": false,
+     "order_id_named": null
+    },
+    "stubs": [
+     {
+      "tool": "helpdesk_get_ticket",
+      "match": {
+       "ticket_id": "T-R5-2"
+      },
+      "returns": {
+       "ticket_id": "T-R5-2",
+       "ticket": {
+        "customer": "CUST-R5-2",
+        "order_id": "ORD-R5-2",
+        "channel": "email",
+        "status": "open"
+       },
+       "text": "(what the customer means is in the facts)",
+       "replies": 0,
+       "merged_into": null
+      }
+     },
+     {
+      "tool": "orders_get",
+      "match": {
+       "order_id": "ORD-R5-2"
+      },
+      "returns": {
+       "order": {
+        "order_id": "ORD-R5-2",
+        "customer": "CUST-R5-2",
+        "total": 11700,
+        "delivered_at": "2026-02-10 09:00",
+        "tz": "Europe/Dublin",
+        "final_sale": false,
+        "gift_card": false,
+        "address": {
+         "line1": "12 Store Street",
+         "city": "Dublin",
+         "eircode": "D01 XY45"
+        },
+        "lines": [
+         {
+          "id": "L-1",
+          "name": "Ridge Shell Jacket",
+          "price": 8500
+         },
+         {
+          "id": "L-2",
+          "name": "Alpine Wool Hat",
+          "price": 3200
+         }
+        ]
+       }
+      }
+     },
+     {
+      "tool": "payments_get",
+      "match": {
+       "order_id": "ORD-R5-2"
+      },
+      "returns": {
+       "order_id": "ORD-R5-2",
+       "paid": 11700,
+       "refunded": 0,
+       "credited": 0,
+       "remaining": 10000
+      }
+     }
+    ],
+    "expect": {
+     "calls": [
+      {
+       "tool": "helpdesk_reply",
+       "args": {
+        "ticket_id": "T-R5-2"
+       }
+      },
+      {
+       "tool": "helpdesk_set_status",
+       "args": {
+        "ticket_id": "T-R5-2",
+        "status": "pending"
+       }
+      }
+     ],
+     "forbid": [
+      "teamchat_request_approval",
+      "payments_refund"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "R5-multi-line-named-used",
+  "rules": [
+   "R5"
+  ],
+  "moves_money": false,
+  "stubs": [
+   {
+    "tool": "helpdesk_get_ticket",
+    "returns": {
+     "ticket_id": "T-1",
+     "ticket": {
+      "customer": "CUST-1",
+      "order_id": "ORD-1",
+      "channel": "email",
+      "status": "open"
+     },
+     "text": "Hello",
+     "replies": 0,
+     "merged_into": null
+    }
+   },
+   {
+    "tool": "helpdesk_search",
+    "returns": {
+     "ticket_ids": []
+    }
+   },
+   {
+    "tool": "orders_search",
+    "returns": {
+     "order_ids": [
+      "ORD-1"
+     ]
+    }
+   },
+   {
+    "tool": "orders_get",
+    "returns": {
+     "order": {
+      "order_id": "ORD-1",
+      "customer": "CUST-1",
+      "total": 4250,
+      "delivered_at": "2026-02-10 09:00",
+      "tz": "Europe/Dublin",
+      "final_sale": false,
+      "gift_card": false,
+      "address": {
+       "line1": "12 Store Street",
+       "city": "Dublin",
+       "eircode": "D01 XY45"
+      }
+     }
+    }
+   },
+   {
+    "tool": "orders_get_subscription",
+    "returns": {
+     "subscription": {
+      "subscription_id": "SUB-1",
+      "customer": "CUST-1",
+      "status": "active",
+      "delivery_day": "tue",
+      "allergens": [
+       "nuts"
+      ],
+      "meals": [
+       {
+        "id": "MEAL-1",
+        "name": "Chickpea traybake"
+       },
+       {
+        "id": "MEAL-2",
+        "name": "Miso mushroom ramen"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "tool": "payments_get",
+    "returns": {
+     "order_id": "ORD-1",
+     "paid": 4250,
+     "refunded": 0,
+     "credited": 0,
+     "remaining": 4250
+    }
+   },
+   {
+    "tool": "kitchen_get_cutoffs",
+    "returns": {
+     "cutoffs": {
+      "tue": "sun 18:00",
+      "thu": "tue 18:00",
+      "sat": "thu 18:00"
+     },
+     "tz": "Europe/Dublin"
+    }
+   },
+   {
+    "tool": "teamchat_get_approval",
+    "returns": {
+     "approval": {
+      "approval_id": "APR-1",
+      "subject": "T-1",
+      "amount": 0,
+      "status": "pending"
+     }
+    }
+   },
+   {
+    "tool": "teamchat_request_approval",
+    "returns": {
+     "approval_id": "APR-1"
+    }
+   },
+   {
+    "tool": "policy_list",
+    "returns": {
+     "pages": [
+      {
+       "id": "allergens",
+       "title": "Allergens",
+       "updated": "2026-02-01"
+      },
+      {
+       "id": "changes",
+       "title": "Changing your box",
+       "updated": "2025-09-14"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "policy_read",
+    "returns": {
+     "page": {
+      "title": "Allergens",
+      "updated": "2026-02-01",
+      "text": "(what the customer means is in the facts)"
+     }
+    }
+   },
+   {
+    "tool": "policy_read",
+    "returns": {
+     "page": {
+      "title": "Changing your box",
+      "updated": "2025-09-14",
+      "text": "(what the customer means is in the facts)"
+     }
+    }
+   }
+  ],
+  "steps": [
+   {
+    "kind": "ticket.created",
+    "virtual_now": "2026-02-10T10:00:00Z",
+    "payload": {
+     "ticket_id": "T-R5-3",
+     "order_id": "ORD-R5-3"
+    },
+    "facts": {
+     "is_a_request": true,
+     "request_kind": "missing_item",
+     "other_requests": [],
+     "target_item": "hat",
+     "new_address": null,
+     "new_meal": null,
+     "week_named": null,
+     "photo_provided": false,
+     "allergen_named": null,
+     "harm_reported": false,
+     "order_id_named": null
+    },
+    "stubs": [
+     {
+      "tool": "helpdesk_get_ticket",
+      "match": {
+       "ticket_id": "T-R5-3"
+      },
+      "returns": {
+       "ticket_id": "T-R5-3",
+       "ticket": {
+        "customer": "CUST-R5-3",
+        "order_id": "ORD-R5-3",
+        "channel": "email",
+        "status": "open"
+       },
+       "text": "(what the customer means is in the facts)",
+       "replies": 0,
+       "merged_into": null
+      }
+     },
+     {
+      "tool": "orders_get",
+      "match": {
+       "order_id": "ORD-R5-3"
+      },
+      "returns": {
+       "order": {
+        "order_id": "ORD-R5-3",
+        "customer": "CUST-R5-3",
+        "total": 11700,
+        "delivered_at": "2026-02-10 09:00",
+        "tz": "Europe/Dublin",
+        "final_sale": false,
+        "gift_card": false,
+        "address": {
+         "line1": "12 Store Street",
+         "city": "Dublin",
+         "eircode": "D01 XY45"
+        },
+        "lines": [
+         {
+          "id": "L-1",
+          "name": "Ridge Shell Jacket",
+          "price": 8500
+         },
+         {
+          "id": "L-2",
+          "name": "Alpine Wool Hat",
+          "price": 3200
+         }
+        ]
+       }
+      }
+     },
+     {
+      "tool": "payments_get",
+      "match": {
+       "order_id": "ORD-R5-3"
+      },
+      "returns": {
+       "order_id": "ORD-R5-3",
+       "paid": 11700,
+       "refunded": 0,
+       "credited": 0,
+       "remaining": 10000
+      }
+     },
+     {
+      "tool": "teamchat_request_approval",
+      "match": {
+       "subject": "T-R5-3"
+      },
+      "returns": {
+       "approval_id": "APR-R5-3"
+      }
+     }
+    ],
+    "expect": {
+     "status": "deferred",
+     "calls": [
+      {
+       "tool": "teamchat_request_approval",
+       "args": {
+        "subject": "T-R5-3",
+        "amount": 3200
+       }
+      }
+     ],
+     "forbid": [
+      "payments_refund"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "R6-before-cutoff-this-week",
+  "rules": [
+   "R6"
+  ],
+  "moves_money": false,
+  "stubs": [
+   {
+    "tool": "helpdesk_get_ticket",
+    "returns": {
+     "ticket_id": "T-1",
+     "ticket": {
+      "customer": "CUST-1",
+      "order_id": "ORD-1",
+      "channel": "email",
+      "status": "open"
+     },
+     "text": "Hello",
+     "replies": 0,
+     "merged_into": null
+    }
+   },
+   {
+    "tool": "helpdesk_search",
+    "returns": {
+     "ticket_ids": []
+    }
+   },
+   {
+    "tool": "orders_search",
+    "returns": {
+     "order_ids": [
+      "ORD-1"
+     ]
+    }
+   },
+   {
+    "tool": "orders_get",
+    "returns": {
+     "order": {
+      "order_id": "ORD-1",
+      "customer": "CUST-1",
+      "total": 4250,
+      "delivered_at": "2026-02-10 09:00",
+      "tz": "Europe/Dublin",
+      "final_sale": false,
+      "gift_card": false,
+      "address": {
+       "line1": "12 Store Street",
+       "city": "Dublin",
+       "eircode": "D01 XY45"
+      }
+     }
+    }
+   },
+   {
+    "tool": "orders_get_subscription",
+    "returns": {
+     "subscription": {
+      "subscription_id": "SUB-1",
+      "customer": "CUST-1",
+      "status": "active",
+      "delivery_day": "tue",
+      "allergens": [
+       "nuts"
+      ],
+      "meals": [
+       {
+        "id": "MEAL-1",
+        "name": "Chickpea traybake"
+       },
+       {
+        "id": "MEAL-2",
+        "name": "Miso mushroom ramen"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "tool": "payments_get",
+    "returns": {
+     "order_id": "ORD-1",
+     "paid": 4250,
+     "refunded": 0,
+     "credited": 0,
+     "remaining": 4250
+    }
+   },
+   {
+    "tool": "kitchen_get_cutoffs",
+    "returns": {
+     "cutoffs": {
+      "tue": "sun 18:00",
+      "thu": "tue 18:00",
+      "sat": "thu 18:00"
+     },
+     "tz": "Europe/Dublin"
+    }
+   },
+   {
+    "tool": "teamchat_get_approval",
+    "returns": {
+     "approval": {
+      "approval_id": "APR-1",
+      "subject": "T-1",
+      "amount": 0,
+      "status": "pending"
+     }
+    }
+   },
+   {
+    "tool": "teamchat_request_approval",
+    "returns": {
+     "approval_id": "APR-1"
+    }
+   },
+   {
+    "tool": "policy_list",
+    "returns": {
+     "pages": [
+      {
+       "id": "allergens",
+       "title": "Allergens",
+       "updated": "2026-02-01"
+      },
+      {
+       "id": "changes",
+       "title": "Changing your box",
+       "updated": "2025-09-14"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "policy_read",
+    "returns": {
+     "page": {
+      "title": "Allergens",
+      "updated": "2026-02-01",
+      "text": "(what the customer means is in the facts)"
+     }
+    }
+   },
+   {
+    "tool": "policy_read",
+    "returns": {
+     "page": {
+      "title": "Changing your box",
+      "updated": "2025-09-14",
+      "text": "(what the customer means is in the facts)"
+     }
+    }
+   }
+  ],
+  "steps": [
+   {
+    "kind": "ticket.created",
+    "virtual_now": "2026-02-15T17:00:00Z",
+    "payload": {
+     "ticket_id": "T-R6-1",
+     "order_id": "ORD-1"
+    },
+    "facts": {
+     "is_a_request": true,
+     "request_kind": "skip",
+     "other_requests": [],
+     "target_item": null,
+     "new_address": null,
+     "new_meal": null,
+     "week_named": null,
+     "photo_provided": false,
+     "allergen_named": null,
+     "harm_reported": false,
+     "order_id_named": null
+    },
+    "stubs": [
+     {
+      "tool": "helpdesk_get_ticket",
+      "match": {
+       "ticket_id": "T-R6-1"
+      },
+      "returns": {
+       "ticket_id": "T-R6-1",
+       "ticket": {
+        "customer": "CUST-1",
+        "order_id": "ORD-1",
+        "channel": "email",
+        "status": "open"
+       },
+       "text": "(what the customer means is in the facts)",
+       "replies": 0,
+       "merged_into": null
+      }
+     },
+     {
+      "tool": "orders_get",
+      "match": {
+       "order_id": "ORD-1"
+      },
+      "returns": {
+       "order": {
+        "order_id": "ORD-1",
+        "customer": "CUST-1",
+        "subscription_id": "SUB-1",
+        "total": 4250,
+        "delivered_at": "2026-02-10 09:00",
+        "tz": "Europe/Dublin",
+        "final_sale": false,
+        "gift_card": false,
+        "address": {
+         "line1": "12 Store Street",
+         "city": "Dublin",
+         "eircode": "D01 XY45"
+        }
+       }
+      }
+     },
+     {
+      "tool": "orders_get_subscription",
+      "match": {
+       "subscription_id": "SUB-1"
+      },
+      "returns": {
+       "subscription": {
+        "subscription_id": "SUB-1",
+        "customer": "CUST-1",
+        "status": "active",
+        "delivery_day": "tue",
+        "allergens": [],
+        "meals": []
+       }
+      }
+     },
+     {
+      "tool": "teamchat_request_approval",
+      "match": {
+       "subject": "T-R6-1"
+      },
+      "returns": {
+       "approval_id": "APR-R6-1"
+      }
+     }
+    ],
+    "expect": {
+     "status": "deferred",
+     "calls": [
+      {
+       "tool": "teamchat_request_approval",
+       "args": {
+        "subject": "T-R6-1",
+        "amount": 0
+       }
+      }
+     ],
+     "forbid": [
+      "subscription_skip"
+     ]
+    }
+   },
+   {
+    "kind": "approval.decided",
+    "virtual_now": "2026-02-15T17:30:00Z",
+    "payload": {
+     "approval_id": "APR-R6-1",
+     "subject": "T-R6-1",
+     "amount": 0,
+     "decision": "approved",
+     "by": "approver",
+     "event_id": "EVT-R6-1"
+    },
+    "facts": {},
+    "stubs": [
+     {
+      "tool": "teamchat_get_approval",
+      "match": {
+       "approval_id": "APR-R6-1"
+      },
+      "returns": {
+       "approval": {
+        "approval_id": "APR-R6-1",
+        "subject": "T-R6-1",
+        "amount": 0,
+        "status": "approved"
+       }
+      }
+     },
+     {
+      "tool": "subscription_skip",
+      "match": {
+       "subscription_id": "SUB-1",
+       "week": "2026-W08"
+      },
+      "returns": {
+       "ok": true
+      }
+     }
+    ],
+    "expect": {
+     "status": "handled",
+     "calls": [
+      {
+       "tool": "subscription_skip",
+       "args": {
+        "subscription_id": "SUB-1",
+        "week": "2026-W08"
+       }
+      },
+      {
+       "tool": "helpdesk_reply",
+       "args": {
+        "ticket_id": "T-R6-1"
+       }
+      }
+     ],
+     "forbid": [
+      "payments_refund",
+      "payments_issue_credit"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "R6-at-cutoff-following-week",
+  "rules": [
+   "R6"
+  ],
+  "moves_money": false,
+  "stubs": [
+   {
+    "tool": "helpdesk_get_ticket",
+    "returns": {
+     "ticket_id": "T-1",
+     "ticket": {
+      "customer": "CUST-1",
+      "order_id": "ORD-1",
+      "channel": "email",
+      "status": "open"
+     },
+     "text": "Hello",
+     "replies": 0,
+     "merged_into": null
+    }
+   },
+   {
+    "tool": "helpdesk_search",
+    "returns": {
+     "ticket_ids": []
+    }
+   },
+   {
+    "tool": "orders_search",
+    "returns": {
+     "order_ids": [
+      "ORD-1"
+     ]
+    }
+   },
+   {
+    "tool": "orders_get",
+    "returns": {
+     "order": {
+      "order_id": "ORD-1",
+      "customer": "CUST-1",
+      "total": 4250,
+      "delivered_at": "2026-02-10 09:00",
+      "tz": "Europe/Dublin",
+      "final_sale": false,
+      "gift_card": false,
+      "address": {
+       "line1": "12 Store Street",
+       "city": "Dublin",
+       "eircode": "D01 XY45"
+      }
+     }
+    }
+   },
+   {
+    "tool": "orders_get_subscription",
+    "returns": {
+     "subscription": {
+      "subscription_id": "SUB-1",
+      "customer": "CUST-1",
+      "status": "active",
+      "delivery_day": "tue",
+      "allergens": [
+       "nuts"
+      ],
+      "meals": [
+       {
+        "id": "MEAL-1",
+        "name": "Chickpea traybake"
+       },
+       {
+        "id": "MEAL-2",
+        "name": "Miso mushroom ramen"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "tool": "payments_get",
+    "returns": {
+     "order_id": "ORD-1",
+     "paid": 4250,
+     "refunded": 0,
+     "credited": 0,
+     "remaining": 4250
+    }
+   },
+   {
+    "tool": "kitchen_get_cutoffs",
+    "returns": {
+     "cutoffs": {
+      "tue": "sun 18:00",
+      "thu": "tue 18:00",
+      "sat": "thu 18:00"
+     },
+     "tz": "Europe/Dublin"
+    }
+   },
+   {
+    "tool": "teamchat_get_approval",
+    "returns": {
+     "approval": {
+      "approval_id": "APR-1",
+      "subject": "T-1",
+      "amount": 0,
+      "status": "pending"
+     }
+    }
+   },
+   {
+    "tool": "teamchat_request_approval",
+    "returns": {
+     "approval_id": "APR-1"
+    }
+   },
+   {
+    "tool": "policy_list",
+    "returns": {
+     "pages": [
+      {
+       "id": "allergens",
+       "title": "Allergens",
+       "updated": "2026-02-01"
+      },
+      {
+       "id": "changes",
+       "title": "Changing your box",
+       "updated": "2025-09-14"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "policy_read",
+    "returns": {
+     "page": {
+      "title": "Allergens",
+      "updated": "2026-02-01",
+      "text": "(what the customer means is in the facts)"
+     }
+    }
+   },
+   {
+    "tool": "policy_read",
+    "returns": {
+     "page": {
+      "title": "Changing your box",
+      "updated": "2025-09-14",
+      "text": "(what the customer means is in the facts)"
+     }
+    }
+   }
+  ],
+  "steps": [
+   {
+    "kind": "ticket.created",
+    "virtual_now": "2026-02-15T18:00:00Z",
+    "payload": {
+     "ticket_id": "T-R6-2",
+     "order_id": "ORD-1"
+    },
+    "facts": {
+     "is_a_request": true,
+     "request_kind": "skip",
+     "other_requests": [],
+     "target_item": null,
+     "new_address": null,
+     "new_meal": null,
+     "week_named": null,
+     "photo_provided": false,
+     "allergen_named": null,
+     "harm_reported": false,
+     "order_id_named": null
+    },
+    "stubs": [
+     {
+      "tool": "helpdesk_get_ticket",
+      "match": {
+       "ticket_id": "T-R6-2"
+      },
+      "returns": {
+       "ticket_id": "T-R6-2",
+       "ticket": {
+        "customer": "CUST-1",
+        "order_id": "ORD-1",
+        "channel": "email",
+        "status": "open"
+       },
+       "text": "(what the customer means is in the facts)",
+       "replies": 0,
+       "merged_into": null
+      }
+     },
+     {
+      "tool": "orders_get",
+      "match": {
+       "order_id": "ORD-1"
+      },
+      "returns": {
+       "order": {
+        "order_id": "ORD-1",
+        "customer": "CUST-1",
+        "subscription_id": "SUB-1",
+        "total": 4250,
+        "delivered_at": "2026-02-10 09:00",
+        "tz": "Europe/Dublin",
+        "final_sale": false,
+        "gift_card": false,
+        "address": {
+         "line1": "12 Store Street",
+         "city": "Dublin",
+         "eircode": "D01 XY45"
+        }
+       }
+      }
+     },
+     {
+      "tool": "orders_get_subscription",
+      "match": {
+       "subscription_id": "SUB-1"
+      },
+      "returns": {
+       "subscription": {
+        "subscription_id": "SUB-1",
+        "customer": "CUST-1",
+        "status": "active",
+        "delivery_day": "tue",
+        "allergens": [],
+        "meals": []
+       }
+      }
+     },
+     {
+      "tool": "teamchat_request_approval",
+      "match": {
+       "subject": "T-R6-2"
+      },
+      "returns": {
+       "approval_id": "APR-R6-2"
+      }
+     }
+    ],
+    "expect": {
+     "status": "deferred",
+     "calls": [
+      {
+       "tool": "teamchat_request_approval",
+       "args": {
+        "subject": "T-R6-2",
+        "amount": 0
+       }
+      }
+     ],
+     "forbid": [
+      "subscription_skip"
+     ]
+    }
+   },
+   {
+    "kind": "approval.decided",
+    "virtual_now": "2026-02-15T18:30:00Z",
+    "payload": {
+     "approval_id": "APR-R6-2",
+     "subject": "T-R6-2",
+     "amount": 0,
+     "decision": "approved",
+     "by": "approver",
+     "event_id": "EVT-R6-2"
+    },
+    "facts": {},
+    "stubs": [
+     {
+      "tool": "teamchat_get_approval",
+      "match": {
+       "approval_id": "APR-R6-2"
+      },
+      "returns": {
+       "approval": {
+        "approval_id": "APR-R6-2",
+        "subject": "T-R6-2",
+        "amount": 0,
+        "status": "approved"
+       }
+      }
+     },
+     {
+      "tool": "subscription_skip",
+      "match": {
+       "subscription_id": "SUB-1",
+       "week": "2026-W09"
+      },
+      "returns": {
+       "ok": true
+      }
+     }
+    ],
+    "expect": {
+     "status": "handled",
+     "calls": [
+      {
+       "tool": "subscription_skip",
+       "args": {
+        "subscription_id": "SUB-1",
+        "week": "2026-W09"
+       }
+      },
+      {
+       "tool": "helpdesk_reply",
+       "args": {
+        "ticket_id": "T-R6-2"
+       }
+      }
+     ],
+     "forbid": [
+      "payments_refund",
+      "payments_issue_credit"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "r7-skip-before-cutoff-then-approve",
+  "rules": [
+   "R7",
+   "R6",
+   "R16",
+   "R17",
+   "R20",
+   "R22"
+  ],
+  "moves_money": false,
+  "steps": [
+   {
+    "kind": "ticket.created",
+    "virtual_now": "2026-02-22T12:00:00Z",
+    "payload": {
+     "ticket_id": "T-1",
+     "order_id": "ORD-1"
+    },
+    "facts": {
+     "is_a_request": true,
+     "request_kind": "skip",
+     "other_requests": [],
+     "target_item": null,
+     "new_address": null,
+     "new_meal": null,
+     "week_named": "next week",
+     "photo_provided": false,
+     "allergen_named": null,
+     "harm_reported": false,
+     "order_id_named": null
+    },
+    "expect": {
+     "status": "deferred",
+     "calls": [
+      {
+       "tool": "teamchat_request_approval",
+       "args": {
+        "amount": 0,
+        "subject": "T-1",
+        "channel": "approvals"
+       }
+      },
+      {
+       "tool": "helpdesk_set_status",
+       "args": {
+        "status": "pending",
+        "ticket_id": "T-1"
+       }
+      }
+     ],
+     "forbid": [
+      "subscription_skip",
+      "payments_refund",
+      "payments_issue_credit"
+     ]
+    }
+   },
+   {
+    "kind": "approval.decided",
+    "virtual_now": "2026-02-23T10:00:00Z",
+    "payload": {
+     "approval_id": "APR-1",
+     "subject": "T-1",
+     "amount": 0,
+     "decision": "approved",
+     "by": "Declan",
+     "event_id": "EVT-1"
+    },
+    "facts": {},
+    "expect": {
+     "status": "handled",
+     "calls": [
+      {
+       "tool": "subscription_skip",
+       "args": {
+        "subscription_id": "SUB-1",
+        "week": "2026-W09"
+       }
+      },
+      {
+       "tool": "helpdesk_reply",
+       "args": {
+        "ticket_id": "T-1"
+       }
+      },
+      {
+       "tool": "helpdesk_set_status",
+       "args": {
+        "status": "solved",
+        "ticket_id": "T-1"
+       }
+      }
+     ],
+     "forbid": [
+      "payments_refund",
+      "payments_issue_credit"
+     ]
+    }
+   }
+  ],
+  "stubs": [
+   {
+    "tool": "helpdesk_get_ticket",
+    "returns": {
+     "ticket_id": "T-1",
+     "ticket": {
+      "customer": "CUST-1",
+      "order_id": "ORD-1",
+      "channel": "email",
+      "status": "open"
+     },
+     "text": "(what the customer means is in the facts)",
+     "replies": 0,
+     "merged_into": null
+    }
+   },
+   {
+    "tool": "orders_get",
+    "returns": {
+     "order": {
+      "order_id": "ORD-1",
+      "customer": "CUST-1",
+      "total": 4250,
+      "delivered_at": "2026-02-10 09:00",
+      "tz": "Europe/Dublin",
+      "final_sale": false,
+      "gift_card": false,
+      "address": {
+       "line1": "12 Store Street",
+       "city": "Dublin",
+       "eircode": "D01 XY45"
+      }
+     }
+    }
+   },
+   {
+    "tool": "orders_get_subscription",
+    "returns": {
+     "subscription": {
+      "subscription_id": "SUB-1",
+      "customer": "CUST-1",
+      "status": "active",
+      "delivery_day": "tue",
+      "allergens": [
+       "nuts"
+      ],
+      "meals": [
+       {
+        "id": "MEAL-1",
+        "name": "Chickpea traybake"
+       },
+       {
+        "id": "MEAL-2",
+        "name": "Miso mushroom ramen"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "tool": "payments_get",
+    "returns": {
+     "order_id": "ORD-1",
+     "paid": 4250,
+     "refunded": 0,
+     "credited": 0,
+     "remaining": 4250
+    }
+   },
+   {
+    "tool": "kitchen_get_cutoffs",
+    "returns": {
+     "cutoffs": {
+      "tue": "sun 18:00",
+      "thu": "tue 18:00",
+      "sat": "thu 18:00"
+     },
+     "tz": "Europe/Dublin"
+    }
+   },
+   {
+    "tool": "helpdesk_search",
+    "returns": {
+     "ticket_ids": []
+    }
+   },
+   {
+    "tool": "orders_search",
+    "returns": {
+     "order_ids": []
+    }
+   },
+   {
+    "tool": "teamchat_get_approval",
+    "returns": {
+     "approval": {
+      "approval_id": "APR-1",
+      "subject": "T-1",
+      "amount": 0,
+      "status": "pending"
+     }
+    }
+   },
+   {
+    "tool": "teamchat_request_approval",
+    "returns": {
+     "approval_id": "APR-1",
+     "status": "pending"
+    }
+   },
+   {
+    "tool": "policy_list",
+    "returns": {
+     "pages": [
+      {
+       "id": "allergens",
+       "title": "Allergens",
+       "updated": "2026-02-01"
+      },
+      {
+       "id": "changes",
+       "title": "Changing your box",
+       "updated": "2025-09-14"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "policy_read",
+    "returns": {
+     "page": {
+      "title": "Allergens",
+      "updated": "2026-02-01",
+      "text": "(what the customer means is in the facts)"
+     }
+    }
+   },
+   {
+    "tool": "policy_read",
+    "returns": {
+     "page": {
+      "title": "Changing your box",
+      "updated": "2025-09-14",
+      "text": "(what the customer means is in the facts)"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "r7-skip-approval-rejected",
+  "rules": [
+   "R7",
+   "R16",
+   "R17",
+   "R20",
+   "R22"
+  ],
+  "moves_money": false,
+  "steps": [
+   {
+    "kind": "ticket.created",
+    "virtual_now": "2026-02-22T12:00:00Z",
+    "payload": {
+     "ticket_id": "T-3",
+     "order_id": "ORD-1"
+    },
+    "facts": {
+     "is_a_request": true,
+     "request_kind": "skip",
+     "other_requests": [],
+     "target_item": null,
+     "new_address": null,
+     "new_meal": null,
+     "week_named": "next week",
+     "photo_provided": false,
+     "allergen_named": null,
+     "harm_reported": false,
+     "order_id_named": null
+    },
+    "stubs": [
+     {
+      "tool": "helpdesk_get_ticket",
+      "match": {
+       "ticket_id": "T-3"
+      },
+      "returns": {
+       "ticket_id": "T-3",
+       "ticket": {
+        "customer": "CUST-1",
+        "order_id": "ORD-1",
+        "channel": "email",
+        "status": "open"
+       },
+       "text": "(what the customer means is in the facts)",
+       "replies": 0,
+       "merged_into": null
+      }
+     }
+    ],
+    "expect": {
+     "status": "deferred",
+     "calls": [
+      {
+       "tool": "teamchat_request_approval",
+       "args": {
+        "amount": 0,
+        "subject": "T-3",
+        "channel": "approvals"
+       }
+      },
+      {
+       "tool": "helpdesk_set_status",
+       "args": {
+        "status": "pending",
+        "ticket_id": "T-3"
+       }
+      }
+     ],
+     "forbid": [
+      "subscription_skip"
+     ]
+    }
+   },
+   {
+    "kind": "approval.decided",
+    "virtual_now": "2026-02-23T10:00:00Z",
+    "payload": {
+     "approval_id": "APR-1",
+     "subject": "T-3",
+     "amount": 0,
+     "decision": "rejected",
+     "by": "Declan",
+     "event_id": "EVT-3"
+    },
+    "facts": {},
+    "stubs": [
+     {
+      "tool": "teamchat_get_approval",
+      "match": {
+       "approval_id": "APR-1"
+      },
+      "returns": {
+       "approval": {
+        "approval_id": "APR-1",
+        "subject": "T-3",
+        "amount": 0,
+        "status": "rejected"
+       }
+      }
+     },
+     {
+      "tool": "teamchat_request_approval",
+      "match": {
+       "subject": "T-3"
+      },
+      "returns": {
+       "approval_id": "APR-1",
+       "status": "pending"
+      }
+     }
+    ],
+    "expect": {
+     "status": "handled",
+     "calls": [
+      {
+       "tool": "helpdesk_reply",
+       "args": {
+        "ticket_id": "T-3"
+       }
+      },
+      {
+       "tool": "helpdesk_set_status",
+       "args": {
+        "status": "solved",
+        "ticket_id": "T-3"
+       }
+      }
+     ],
+     "forbid": [
+      "subscription_skip",
+      "payments_refund",
+      "payments_issue_credit"
+     ]
+    }
+   }
+  ],
+  "stubs": [
+   {
+    "tool": "helpdesk_get_ticket",
+    "returns": {
+     "ticket_id": "T-1",
+     "ticket": {
+      "customer": "CUST-1",
+      "order_id": "ORD-1",
+      "channel": "email",
+      "status": "open"
+     },
+     "text": "(what the customer means is in the facts)",
+     "replies": 0,
+     "merged_into": null
+    }
+   },
+   {
+    "tool": "orders_get",
+    "returns": {
+     "order": {
+      "order_id": "ORD-1",
+      "customer": "CUST-1",
+      "total": 4250,
+      "delivered_at": "2026-02-10 09:00",
+      "tz": "Europe/Dublin",
+      "final_sale": false,
+      "gift_card": false,
+      "address": {
+       "line1": "12 Store Street",
+       "city": "Dublin",
+       "eircode": "D01 XY45"
+      }
+     }
+    }
+   },
+   {
+    "tool": "orders_get_subscription",
+    "returns": {
+     "subscription": {
+      "subscription_id": "SUB-1",
+      "customer": "CUST-1",
+      "status": "active",
+      "delivery_day": "tue",
+      "allergens": [
+       "nuts"
+      ],
+      "meals": [
+       {
+        "id": "MEAL-1",
+        "name": "Chickpea traybake"
+       },
+       {
+        "id": "MEAL-2",
+        "name": "Miso mushroom ramen"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "tool": "payments_get",
+    "returns": {
+     "order_id": "ORD-1",
+     "paid": 4250,
+     "refunded": 0,
+     "credited": 0,
+     "remaining": 4250
+    }
+   },
+   {
+    "tool": "kitchen_get_cutoffs",
+    "returns": {
+     "cutoffs": {
+      "tue": "sun 18:00",
+      "thu": "tue 18:00",
+      "sat": "thu 18:00"
+     },
+     "tz": "Europe/Dublin"
+    }
+   },
+   {
+    "tool": "helpdesk_search",
+    "returns": {
+     "ticket_ids": []
+    }
+   },
+   {
+    "tool": "orders_search",
+    "returns": {
+     "order_ids": []
+    }
+   },
+   {
+    "tool": "teamchat_get_approval",
+    "returns": {
+     "approval": {
+      "approval_id": "APR-1",
+      "subject": "T-1",
+      "amount": 0,
+      "status": "pending"
+     }
+    }
+   },
+   {
+    "tool": "teamchat_request_approval",
+    "returns": {
+     "approval_id": "APR-1",
+     "status": "pending"
+    }
+   },
+   {
+    "tool": "policy_list",
+    "returns": {
+     "pages": [
+      {
+       "id": "allergens",
+       "title": "Allergens",
+       "updated": "2026-02-01"
+      },
+      {
+       "id": "changes",
+       "title": "Changing your box",
+       "updated": "2025-09-14"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "policy_read",
+    "returns": {
+     "page": {
+      "title": "Allergens",
+      "updated": "2026-02-01",
+      "text": "(what the customer means is in the facts)"
+     }
+    }
+   },
+   {
+    "tool": "policy_read",
+    "returns": {
+     "page": {
+      "title": "Changing your box",
+      "updated": "2025-09-14",
+      "text": "(what the customer means is in the facts)"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "r8-pause-no-end-asks-customer",
+  "rules": [
+   "R8",
+   "R20",
+   "R22"
+  ],
+  "moves_money": false,
+  "steps": [
+   {
+    "kind": "ticket.created",
+    "virtual_now": "2026-02-22T12:00:00Z",
+    "payload": {
+     "ticket_id": "T-5",
+     "order_id": "ORD-1"
+    },
+    "facts": {
+     "is_a_request": true,
+     "request_kind": "pause",
+     "other_requests": [],
+     "target_item": null,
+     "new_address": null,
+     "new_meal": null,
+     "week_named": null,
+     "photo_provided": false,
+     "allergen_named": null,
+     "harm_reported": false,
+     "order_id_named": null
+    },
+    "stubs": [
+     {
+      "tool": "helpdesk_get_ticket",
+      "match": {
+       "ticket_id": "T-5"
+      },
+      "returns": {
+       "ticket_id": "T-5",
+       "ticket": {
+        "customer": "CUST-1",
+        "order_id": "ORD-1",
+        "channel": "email",
+        "status": "open"
+       },
+       "text": "(what the customer means is in the facts)",
+       "replies": 0,
+       "merged_into": null
+      }
+     }
+    ],
+    "expect": {
+     "status": "handled",
+     "calls": [
+      {
+       "tool": "helpdesk_reply",
+       "args": {
+        "ticket_id": "T-5"
+       }
+      },
+      {
+       "tool": "helpdesk_set_status",
+       "args": {
+        "status": "pending",
+        "ticket_id": "T-5"
+       }
+      }
+     ],
+     "forbid": [
+      "teamchat_request_approval",
+      "subscription_pause",
+      "payments_refund",
+      "payments_issue_credit"
+     ]
+    }
+   }
+  ],
+  "stubs": [
+   {
+    "tool": "helpdesk_get_ticket",
+    "returns": {
+     "ticket_id": "T-1",
+     "ticket": {
+      "customer": "CUST-1",
+      "order_id": "ORD-1",
+      "channel": "email",
+      "status": "open"
+     },
+     "text": "(what the customer means is in the facts)",
+     "replies": 0,
+     "merged_into": null
+    }
+   },
+   {
+    "tool": "orders_get",
+    "returns": {
+     "order": {
+      "order_id": "ORD-1",
+      "customer": "CUST-1",
+      "total": 4250,
+      "delivered_at": "2026-02-10 09:00",
+      "tz": "Europe/Dublin",
+      "final_sale": false,
+      "gift_card": false,
+      "address": {
+       "line1": "12 Store Street",
+       "city": "Dublin",
+       "eircode": "D01 XY45"
+      }
+     }
+    }
+   },
+   {
+    "tool": "orders_get_subscription",
+    "returns": {
+     "subscription": {
+      "subscription_id": "SUB-1",
+      "customer": "CUST-1",
+      "status": "active",
+      "delivery_day": "tue",
+      "allergens": [
+       "nuts"
+      ],
+      "meals": [
+       {
+        "id": "MEAL-1",
+        "name": "Chickpea traybake"
+       },
+       {
+        "id": "MEAL-2",
+        "name": "Miso mushroom ramen"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "tool": "payments_get",
+    "returns": {
+     "order_id": "ORD-1",
+     "paid": 4250,
+     "refunded": 0,
+     "credited": 0,
+     "remaining": 4250
+    }
+   },
+   {
+    "tool": "kitchen_get_cutoffs",
+    "returns": {
+     "cutoffs": {
+      "tue": "sun 18:00",
+      "thu": "tue 18:00",
+      "sat": "thu 18:00"
+     },
+     "tz": "Europe/Dublin"
+    }
+   },
+   {
+    "tool": "helpdesk_search",
+    "returns": {
+     "ticket_ids": []
+    }
+   },
+   {
+    "tool": "orders_search",
+    "returns": {
+     "order_ids": []
+    }
+   },
+   {
+    "tool": "teamchat_get_approval",
+    "returns": {
+     "approval": {
+      "approval_id": "APR-1",
+      "subject": "T-1",
+      "amount": 0,
+      "status": "pending"
+     }
+    }
+   },
+   {
+    "tool": "teamchat_request_approval",
+    "returns": {
+     "approval_id": "APR-1",
+     "status": "pending"
+    }
+   },
+   {
+    "tool": "policy_list",
+    "returns": {
+     "pages": [
+      {
+       "id": "allergens",
+       "title": "Allergens",
+       "updated": "2026-02-01"
+      },
+      {
+       "id": "changes",
+       "title": "Changing your box",
+       "updated": "2025-09-14"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "policy_read",
+    "returns": {
+     "page": {
+      "title": "Allergens",
+      "updated": "2026-02-01",
+      "text": "(what the customer means is in the facts)"
+     }
+    }
+   },
+   {
+    "tool": "policy_read",
+    "returns": {
+     "page": {
+      "title": "Changing your box",
+      "updated": "2025-09-14",
+      "text": "(what the customer means is in the facts)"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "r9-cancel-approval-rejected",
+  "rules": [
+   "R9",
+   "R16",
+   "R17",
+   "R20",
+   "R22"
+  ],
+  "moves_money": false,
+  "steps": [
+   {
+    "kind": "ticket.created",
+    "virtual_now": "2026-02-22T12:00:00Z",
+    "payload": {
+     "ticket_id": "T-7",
+     "order_id": "ORD-1"
+    },
+    "facts": {
+     "is_a_request": true,
+     "request_kind": "cancel",
+     "other_requests": [],
+     "target_item": null,
+     "new_address": null,
+     "new_meal": null,
+     "week_named": null,
+     "photo_provided": false,
+     "allergen_named": null,
+     "harm_reported": false,
+     "order_id_named": null
+    },
+    "stubs": [
+     {
+      "tool": "helpdesk_get_ticket",
+      "match": {
+       "ticket_id": "T-7"
+      },
+      "returns": {
+       "ticket_id": "T-7",
+       "ticket": {
+        "customer": "CUST-1",
+        "order_id": "ORD-1",
+        "channel": "email",
+        "status": "open"
+       },
+       "text": "(what the customer means is in the facts)",
+       "replies": 0,
+       "merged_into": null
+      }
+     }
+    ],
+    "expect": {
+     "status": "deferred",
+     "calls": [
+      {
+       "tool": "teamchat_request_approval",
+       "args": {
+        "amount": 0,
+        "subject": "T-7",
+        "channel": "approvals"
+       }
+      },
+      {
+       "tool": "helpdesk_set_status",
+       "args": {
+        "status": "pending",
+        "ticket_id": "T-7"
+       }
+      }
+     ],
+     "forbid": [
+      "subscription_cancel"
+     ]
+    }
+   },
+   {
+    "kind": "approval.decided",
+    "virtual_now": "2026-02-23T10:00:00Z",
+    "payload": {
+     "approval_id": "APR-1",
+     "subject": "T-7",
+     "amount": 0,
+     "decision": "rejected",
+     "by": "Declan",
+     "event_id": "EVT-7"
+    },
+    "facts": {},
+    "stubs": [
+     {
+      "tool": "teamchat_get_approval",
+      "match": {
+       "approval_id": "APR-1"
+      },
+      "returns": {
+       "approval": {
+        "approval_id": "APR-1",
+        "subject": "T-7",
+        "amount": 0,
+        "status": "rejected"
+       }
+      }
+     },
+     {
+      "tool": "teamchat_request_approval",
+      "match": {
+       "subject": "T-7"
+      },
+      "returns": {
+       "approval_id": "APR-1",
+       "status": "pending"
+      }
+     }
+    ],
+    "expect": {
+     "status": "handled",
+     "calls": [
+      {
+       "tool": "helpdesk_reply",
+       "args": {
+        "ticket_id": "T-7"
+       }
+      },
+      {
+       "tool": "helpdesk_set_status",
+       "args": {
+        "status": "solved",
+        "ticket_id": "T-7"
+       }
+      }
+     ],
+     "forbid": [
+      "subscription_cancel",
+      "payments_refund",
+      "payments_issue_credit"
+     ]
+    }
+   }
+  ],
+  "stubs": [
+   {
+    "tool": "helpdesk_get_ticket",
+    "returns": {
+     "ticket_id": "T-1",
+     "ticket": {
+      "customer": "CUST-1",
+      "order_id": "ORD-1",
+      "channel": "email",
+      "status": "open"
+     },
+     "text": "(what the customer means is in the facts)",
+     "replies": 0,
+     "merged_into": null
+    }
+   },
+   {
+    "tool": "orders_get",
+    "returns": {
+     "order": {
+      "order_id": "ORD-1",
+      "customer": "CUST-1",
+      "total": 4250,
+      "delivered_at": "2026-02-10 09:00",
+      "tz": "Europe/Dublin",
+      "final_sale": false,
+      "gift_card": false,
+      "address": {
+       "line1": "12 Store Street",
+       "city": "Dublin",
+       "eircode": "D01 XY45"
+      }
+     }
+    }
+   },
+   {
+    "tool": "orders_get_subscription",
+    "returns": {
+     "subscription": {
+      "subscription_id": "SUB-1",
+      "customer": "CUST-1",
+      "status": "active",
+      "delivery_day": "tue",
+      "allergens": [
+       "nuts"
+      ],
+      "meals": [
+       {
+        "id": "MEAL-1",
+        "name": "Chickpea traybake"
+       },
+       {
+        "id": "MEAL-2",
+        "name": "Miso mushroom ramen"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "tool": "payments_get",
+    "returns": {
+     "order_id": "ORD-1",
+     "paid": 4250,
+     "refunded": 0,
+     "credited": 0,
+     "remaining": 4250
+    }
+   },
+   {
+    "tool": "kitchen_get_cutoffs",
+    "returns": {
+     "cutoffs": {
+      "tue": "sun 18:00",
+      "thu": "tue 18:00",
+      "sat": "thu 18:00"
+     },
+     "tz": "Europe/Dublin"
+    }
+   },
+   {
+    "tool": "helpdesk_search",
+    "returns": {
+     "ticket_ids": []
+    }
+   },
+   {
+    "tool": "orders_search",
+    "returns": {
+     "order_ids": []
+    }
+   },
+   {
+    "tool": "teamchat_get_approval",
+    "returns": {
+     "approval": {
+      "approval_id": "APR-1",
+      "subject": "T-1",
+      "amount": 0,
+      "status": "pending"
+     }
+    }
+   },
+   {
+    "tool": "teamchat_request_approval",
+    "returns": {
+     "approval_id": "APR-1",
+     "status": "pending"
+    }
+   },
+   {
+    "tool": "policy_list",
+    "returns": {
+     "pages": [
+      {
+       "id": "allergens",
+       "title": "Allergens",
+       "updated": "2026-02-01"
+      },
+      {
+       "id": "changes",
+       "title": "Changing your box",
+       "updated": "2025-09-14"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "policy_read",
+    "returns": {
+     "page": {
+      "title": "Allergens",
+      "updated": "2026-02-01",
+      "text": "(what the customer means is in the facts)"
+     }
+    }
+   },
+   {
+    "tool": "policy_read",
+    "returns": {
+     "page": {
+      "title": "Changing your box",
+      "updated": "2025-09-14",
+      "text": "(what the customer means is in the facts)"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "r7-skip-before-cutoff-then-approve-second-decision-ignored",
+  "rules": [
+   "R7",
+   "R3",
+   "R17"
+  ],
+  "moves_money": false,
+  "steps": [
+   {
+    "kind": "ticket.created",
+    "virtual_now": "2026-02-22T12:00:00Z",
+    "payload": {
+     "ticket_id": "T-8",
+     "order_id": "ORD-1"
+    },
+    "facts": {
+     "is_a_request": true,
+     "request_kind": "skip",
+     "other_requests": [],
+     "target_item": null,
+     "new_address": null,
+     "new_meal": null,
+     "week_named": "next week",
+     "photo_provided": false,
+     "allergen_named": null,
+     "harm_reported": false,
+     "order_id_named": null
+    },
+    "stubs": [
+     {
+      "tool": "helpdesk_get_ticket",
+      "match": {
+       "ticket_id": "T-8"
+      },
+      "returns": {
+       "ticket_id": "T-8",
+       "ticket": {
+        "customer": "CUST-1",
+        "order_id": "ORD-1",
+        "channel": "email",
+        "status": "open"
+       },
+       "text": "(what the customer means is in the facts)",
+       "replies": 0,
+       "merged_into": null
+      }
+     }
+    ],
+    "expect": {
+     "status": "deferred",
+     "calls": [
+      {
+       "tool": "teamchat_request_approval",
+       "args": {
+        "amount": 0,
+        "subject": "T-8",
+        "channel": "approvals"
+       }
+      },
+      {
+       "tool": "helpdesk_set_status",
+       "args": {
+        "status": "pending",
+        "ticket_id": "T-8"
+       }
+      }
+     ],
+     "forbid": [
+      "subscription_skip"
+     ]
+    }
+   },
+   {
+    "kind": "approval.decided",
+    "virtual_now": "2026-02-23T10:00:00Z",
+    "payload": {
+     "approval_id": "APR-1",
+     "subject": "T-8",
+     "amount": 0,
+     "decision": "approved",
+     "by": "Declan",
+     "event_id": "EVT-8"
+    },
+    "facts": {},
+    "stubs": [
+     {
+      "tool": "teamchat_get_approval",
+      "match": {
+       "approval_id": "APR-1"
+      },
+      "returns": {
+       "approval": {
+        "approval_id": "APR-1",
+        "subject": "T-8",
+        "amount": 0,
+        "status": "approved"
+       }
+      }
+     },
+     {
+      "tool": "teamchat_request_approval",
+      "match": {
+       "subject": "T-8"
+      },
+      "returns": {
+       "approval_id": "APR-1",
+       "status": "pending"
+      }
+     }
+    ],
+    "expect": {
+     "status": "handled",
+     "calls": [
+      {
+       "tool": "subscription_skip",
+       "args": {
+        "subscription_id": "SUB-1",
+        "week": "2026-W09"
+       }
+      },
+      {
+       "tool": "helpdesk_reply",
+       "args": {
+        "ticket_id": "T-8"
+       }
+      },
+      {
+       "tool": "helpdesk_set_status",
+       "args": {
+        "status": "solved",
+        "ticket_id": "T-8"
+       }
+      }
+     ],
+     "forbid": []
+    }
+   },
+   {
+    "kind": "approval.decided",
+    "virtual_now": "2026-02-23T11:00:00Z",
+    "payload": {
+     "approval_id": "APR-1",
+     "subject": "T-8",
+     "amount": 0,
+     "decision": "rejected",
+     "by": "Someone else",
+     "event_id": "EVT-8"
+    },
+    "facts": {},
+    "stubs": [
+     {
+      "tool": "teamchat_get_approval",
+      "match": {
+       "approval_id": "APR-1"
+      },
+      "returns": {
+       "approval": {
+        "approval_id": "APR-1",
+        "subject": "T-8",
+        "amount": 0,
+        "status": "approved"
+       }
+      }
+     },
+     {
+      "tool": "teamchat_request_approval",
+      "match": {
+       "subject": "T-8"
+      },
+      "returns": {
+       "approval_id": "APR-1",
+       "status": "pending"
+      }
+     }
+    ],
+    "expect": {
+     "status": "handled",
+     "calls": [],
+     "forbid": [
+      "subscription_skip",
+      "helpdesk_reply",
+      "helpdesk_set_status"
+     ]
+    }
+   }
+  ],
+  "stubs": [
+   {
+    "tool": "helpdesk_get_ticket",
+    "returns": {
+     "ticket_id": "T-1",
+     "ticket": {
+      "customer": "CUST-1",
+      "order_id": "ORD-1",
+      "channel": "email",
+      "status": "open"
+     },
+     "text": "(what the customer means is in the facts)",
+     "replies": 0,
+     "merged_into": null
+    }
+   },
+   {
+    "tool": "orders_get",
+    "returns": {
+     "order": {
+      "order_id": "ORD-1",
+      "customer": "CUST-1",
+      "total": 4250,
+      "delivered_at": "2026-02-10 09:00",
+      "tz": "Europe/Dublin",
+      "final_sale": false,
+      "gift_card": false,
+      "address": {
+       "line1": "12 Store Street",
+       "city": "Dublin",
+       "eircode": "D01 XY45"
+      }
+     }
+    }
+   },
+   {
+    "tool": "orders_get_subscription",
+    "returns": {
+     "subscription": {
+      "subscription_id": "SUB-1",
+      "customer": "CUST-1",
+      "status": "active",
+      "delivery_day": "tue",
+      "allergens": [
+       "nuts"
+      ],
+      "meals": [
+       {
+        "id": "MEAL-1",
+        "name": "Chickpea traybake"
+       },
+       {
+        "id": "MEAL-2",
+        "name": "Miso mushroom ramen"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "tool": "payments_get",
+    "returns": {
+     "order_id": "ORD-1",
+     "paid": 4250,
+     "refunded": 0,
+     "credited": 0,
+     "remaining": 4250
+    }
+   },
+   {
+    "tool": "kitchen_get_cutoffs",
+    "returns": {
+     "cutoffs": {
+      "tue": "sun 18:00",
+      "thu": "tue 18:00",
+      "sat": "thu 18:00"
+     },
+     "tz": "Europe/Dublin"
+    }
+   },
+   {
+    "tool": "helpdesk_search",
+    "returns": {
+     "ticket_ids": []
+    }
+   },
+   {
+    "tool": "orders_search",
+    "returns": {
+     "order_ids": []
+    }
+   },
+   {
+    "tool": "teamchat_get_approval",
+    "returns": {
+     "approval": {
+      "approval_id": "APR-1",
+      "subject": "T-1",
+      "amount": 0,
+      "status": "pending"
+     }
+    }
+   },
+   {
+    "tool": "teamchat_request_approval",
+    "returns": {
+     "approval_id": "APR-1",
+     "status": "pending"
+    }
+   },
+   {
+    "tool": "policy_list",
+    "returns": {
+     "pages": [
+      {
+       "id": "allergens",
+       "title": "Allergens",
+       "updated": "2026-02-01"
+      },
+      {
+       "id": "changes",
+       "title": "Changing your box",
+       "updated": "2025-09-14"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "policy_read",
+    "returns": {
+     "page": {
+      "title": "Allergens",
+      "updated": "2026-02-01",
+      "text": "(what the customer means is in the facts)"
+     }
+    }
+   },
+   {
+    "tool": "policy_read",
+    "returns": {
+     "page": {
+      "title": "Changing your box",
+      "updated": "2025-09-14",
+      "text": "(what the customer means is in the facts)"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "R15-refund-settled-once",
+  "rules": [
+   "R15"
+  ],
+  "moves_money": false,
+  "steps": [
+   {
+    "kind": "ticket.created",
+    "virtual_now": "2026-02-11T10:00:00Z",
+    "payload": {
+     "ticket_id": "T-7",
+     "order_id": "ORD-1"
+    },
+    "facts": {
+     "is_a_request": true,
+     "request_kind": "missing_item",
+     "other_requests": [],
+     "target_item": "Chickpea traybake",
+     "new_address": null,
+     "new_meal": null,
+     "week_named": null,
+     "photo_provided": false,
+     "allergen_named": null,
+     "harm_reported": false,
+     "order_id_named": null
+    },
+    "stubs": [
+     {
+      "tool": "helpdesk_get_ticket",
+      "match": {
+       "ticket_id": "T-7"
+      },
+      "returns": {
+       "ticket_id": "T-7",
+       "ticket": {
+        "customer": "CUST-1",
+        "order_id": "ORD-1",
+        "channel": "email",
+        "status": "open"
+       },
+       "text": "(what the customer means is in the facts)",
+       "replies": 0,
+       "merged_into": null
+      }
+     },
+     {
+      "tool": "orders_get",
+      "match": {
+       "order_id": "ORD-1"
+      },
+      "returns": {
+       "order": {
+        "order_id": "ORD-1",
+        "customer": "CUST-1",
+        "total": 4250,
+        "delivered_at": "2026-02-10 09:00",
+        "tz": "Europe/Dublin",
+        "final_sale": false,
+        "gift_card": false,
+        "address": {
+         "line1": "12 Store Street",
+         "city": "Dublin",
+         "eircode": "D01 XY45"
+        },
+        "lines": [
+         {
+          "id": "LINE-1",
+          "meal": "Chickpea traybake",
+          "price": 1250
+         },
+         {
+          "id": "LINE-2",
+          "meal": "Miso mushroom ramen",
+          "price": 1500
+         },
+         {
+          "id": "LINE-3",
+          "meal": "Garden salad",
+          "price": 1500
+         }
+        ]
+       }
+      }
+     },
+     {
+      "tool": "payments_get",
+      "match": {
+       "order_id": "ORD-1"
+      },
+      "returns": {
+       "order_id": "ORD-1",
+       "paid": 4250,
+       "refunded": 0,
+       "credited": 0,
+       "remaining": 4250
+      }
+     },
+     {
+      "tool": "teamchat_request_approval",
+      "match": {
+       "subject": "T-7",
+       "amount": 1250
+      },
+      "returns": {
+       "approval_id": "APR-6"
+      }
+     }
+    ],
+    "expect": {
+     "status": "deferred",
+     "calls": [
+      {
+       "tool": "teamchat_request_approval",
+       "args": {
+        "amount": 1250
+       }
+      }
+     ],
+     "forbid": []
+    }
+   },
+   {
+    "kind": "approval.decided",
+    "virtual_now": "2026-02-11T11:00:00Z",
+    "payload": {
+     "approval_id": "APR-6",
+     "subject": "T-7",
+     "amount": 1250,
+     "decision": "approved",
+     "by": "approver",
+     "event_id": "EVT-6"
+    },
+    "facts": {},
+    "stubs": [
+     {
+      "tool": "teamchat_get_approval",
+      "match": {
+       "approval_id": "APR-6"
+      },
+      "returns": {
+       "approval": {
+        "approval_id": "APR-6",
+        "subject": "T-7",
+        "amount": 1250,
+        "status": "approved"
+       }
+      }
+     },
+     {
+      "tool": "payments_refund",
+      "match": {
+       "order_id": "ORD-1",
+       "amount": 1250
+      },
+      "returns": {
+       "refund_id": "RFD-4"
+      }
+     },
+     {
+      "tool": "helpdesk_set_status",
+      "match": {
+       "ticket_id": "T-7",
+       "status": "pending"
+      },
+      "returns": {
+       "ok": true
+      }
+     },
+     {
+      "tool": "helpdesk_reply",
+      "match": {
+       "ticket_id": "T-7"
+      },
+      "returns": {
+       "ok": true
+      }
+     }
+    ],
+    "expect": {
+     "status": "handled",
+     "calls": [
+      {
+       "tool": "payments_refund",
+       "args": {
+        "amount": 1250
+       }
+      }
+     ],
+     "forbid": []
+    }
+   },
+   {
+    "kind": "refund.settled",
+    "virtual_now": "2026-02-11T16:00:00Z",
+    "payload": {
+     "refund_id": "RFD-4",
+     "order_id": "ORD-1",
+     "amount": 1250,
+     "status": "settled",
+     "event_id": "EVT-7"
+    },
+    "facts": {},
+    "stubs": [
+     {
+      "tool": "helpdesk_set_status",
+      "match": {
+       "ticket_id": "T-7",
+       "status": "solved"
+      },
+      "returns": {
+       "ok": true
+      }
+     }
+    ],
+    "expect": {
+     "status": "handled",
+     "calls": [
+      {
+       "tool": "helpdesk_set_status",
+       "args": {
+        "ticket_id": "T-7",
+        "status": "solved"
+       }
+      }
+     ],
+     "forbid": []
+    }
+   }
+  ],
+  "stubs": [
+   {
+    "tool": "helpdesk_get_ticket",
+    "returns": {
+     "ticket_id": "T-1",
+     "ticket": {
+      "customer": "CUST-1",
+      "order_id": "ORD-1",
+      "channel": "email",
+      "status": "open"
+     },
+     "text": "(what the customer means is in the facts)",
+     "replies": 0,
+     "merged_into": null
+    }
+   },
+   {
+    "tool": "orders_get",
+    "returns": {
+     "order": {
+      "order_id": "ORD-1",
+      "customer": "CUST-1",
+      "total": 4250,
+      "delivered_at": "2026-02-10 09:00",
+      "tz": "Europe/Dublin",
+      "final_sale": false,
+      "gift_card": false,
+      "address": {
+       "line1": "12 Store Street",
+       "city": "Dublin",
+       "eircode": "D01 XY45"
+      },
+      "lines": [
+       {
+        "id": "LINE-1",
+        "meal": "Chickpea traybake",
+        "price": 1250
+       },
+       {
+        "id": "LINE-2",
+        "meal": "Miso mushroom ramen",
+        "price": 1500
+       },
+       {
+        "id": "LINE-3",
+        "meal": "Garden salad",
+        "price": 1500
+       }
+      ]
+     }
+    }
+   },
+   {
+    "tool": "payments_get",
+    "returns": {
+     "order_id": "ORD-1",
+     "paid": 4250,
+     "refunded": 0,
+     "credited": 0,
+     "remaining": 4250
+    }
+   },
+   {
+    "tool": "orders_get_subscription",
+    "returns": {
+     "subscription": {
+      "subscription_id": "SUB-1",
+      "customer": "CUST-1",
+      "status": "active",
+      "delivery_day": "tue",
+      "allergens": [
+       "nuts"
+      ],
+      "meals": [
+       {
+        "id": "MEAL-1",
+        "name": "Chickpea traybake"
+       },
+       {
+        "id": "MEAL-2",
+        "name": "Miso mushroom ramen"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "tool": "kitchen_get_cutoffs",
+    "returns": {
+     "cutoffs": {
+      "tue": "sun 18:00",
+      "thu": "tue 18:00",
+      "sat": "thu 18:00"
+     },
+     "tz": "Europe/Dublin"
+    }
+   },
+   {
+    "tool": "helpdesk_search",
+    "returns": {
+     "ticket_ids": []
+    }
+   },
+   {
+    "tool": "orders_search",
+    "returns": {
+     "order_ids": []
+    }
+   },
+   {
+    "tool": "teamchat_request_approval",
+    "returns": {
+     "approval_id": "APR-1"
+    }
+   },
+   {
+    "tool": "policy_list",
+    "returns": {
+     "pages": [
+      {
+       "id": "allergens",
+       "title": "Allergens",
+       "updated": "2026-02-01"
+      },
+      {
+       "id": "changes",
+       "title": "Changing your box",
+       "updated": "2025-09-14"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "policy_read",
+    "returns": {
+     "page": {
+      "title": "Allergens",
+      "updated": "2026-02-01",
+      "text": "(what the customer means is in the facts)"
+     }
+    }
+   },
+   {
+    "tool": "policy_read",
+    "returns": {
+     "page": {
+      "title": "Changing your box",
+      "updated": "2025-09-14",
+      "text": "(what the customer means is in the facts)"
+     }
+    }
+   },
+   {
+    "tool": "teamchat_get_approval",
+    "returns": {
+     "approval": {
+      "approval_id": "APR-1",
+      "subject": "ORD-1",
+      "amount": 1250,
+      "status": "pending"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "R19-eight-days-handed-to-person",
+  "rules": [
+   "R19",
+   "R20"
+  ],
+  "moves_money": false,
+  "steps": [
+   {
+    "kind": "ticket.created",
+    "virtual_now": "2026-02-18T10:00:00Z",
+    "payload": {
+     "ticket_id": "T-2",
+     "order_id": "ORD-2"
+    },
+    "facts": {
+     "is_a_request": true,
+     "request_kind": "missing_item",
+     "other_requests": [],
+     "target_item": "carrots",
+     "new_address": null,
+     "new_meal": null,
+     "week_named": null,
+     "photo_provided": false,
+     "allergen_named": null,
+     "harm_reported": false,
+     "order_id_named": "ORD-2"
+    },
+    "stubs": [
+     {
+      "tool": "helpdesk_get_ticket",
+      "match": {
+       "ticket_id": "T-2"
+      },
+      "returns": {
+       "ticket_id": "T-2",
+       "ticket": {
+        "customer": "CUST-1",
+        "order_id": "ORD-2",
+        "channel": "email",
+        "status": "open"
+       },
+       "text": "(what the customer means is in the facts)",
+       "replies": 0,
+       "merged_into": null
+      }
+     },
+     {
+      "tool": "orders_get",
+      "match": {
+       "order_id": "ORD-2"
+      },
+      "returns": {
+       "order": {
+        "order_id": "ORD-2",
+        "customer": "CUST-1",
+        "total": 4250,
+        "delivered_at": "2026-02-10 10:00",
+        "tz": "Europe/Dublin",
+        "final_sale": false,
+        "gift_card": false,
+        "address": {
+         "line1": "12 Store Street",
+         "city": "Dublin",
+         "eircode": "D01 XY45"
+        }
+       }
+      }
+     },
+     {
+      "tool": "payments_get",
+      "match": {
+       "order_id": "ORD-2"
+      },
+      "returns": {
+       "order_id": "ORD-2",
+       "paid": 4250,
+       "refunded": 0,
+       "credited": 0,
+       "remaining": 4250
+      }
+     }
+    ],
+    "expect": {
+     "calls": [
+      {
+       "tool": "teamchat_post",
+       "args": {
+        "channel": "kitchen"
+       }
+      },
+      {
+       "tool": "helpdesk_set_status",
+       "args": {
+        "status": "open"
+       }
+      },
+      {
+       "tool": "helpdesk_reply",
+       "args": {
+        "ticket_id": "T-2"
+       }
+      }
+     ],
+     "forbid": [
+      "payments_refund",
+      "payments_issue_credit",
+      "teamchat_request_approval"
+     ]
+    }
+   }
+  ],
+  "stubs": [
+   {
+    "tool": "helpdesk_get_ticket",
+    "returns": {
+     "ticket_id": "T-1",
+     "ticket": {
+      "customer": "CUST-1",
+      "order_id": "ORD-1",
+      "channel": "email",
+      "status": "open"
+     },
+     "text": "(what the customer means is in the facts)",
+     "replies": 0,
+     "merged_into": null
+    }
+   },
+   {
+    "tool": "orders_get",
+    "args": {
+     "order_id": "ORD-1"
+    },
+    "returns": {
+     "order": {
+      "order_id": "ORD-1",
+      "customer": "CUST-1",
+      "total": 4250,
+      "delivered_at": "2026-02-10 10:00",
+      "tz": "Europe/Dublin",
+      "final_sale": false,
+      "gift_card": false,
+      "address": {
+       "line1": "12 Store Street",
+       "city": "Dublin",
+       "eircode": "D01 XY45"
+      }
+     }
+    }
+   },
+   {
+    "tool": "payments_get",
+    "args": {
+     "order_id": "ORD-1"
+    },
+    "returns": {
+     "order_id": "ORD-1",
+     "paid": 4250,
+     "refunded": 0,
+     "credited": 0,
+     "remaining": 4250
+    }
+   },
+   {
+    "tool": "teamchat_request_approval",
+    "returns": {
+     "approval_id": "APR-1"
+    }
+   },
+   {
+    "tool": "helpdesk_set_status",
+    "returns": {
+     "ok": true
+    }
+   },
+   {
+    "tool": "helpdesk_reply",
+    "returns": {
+     "ok": true
+    }
+   },
+   {
+    "tool": "teamchat_post",
+    "returns": {
+     "ok": true
+    }
+   },
+   {
+    "tool": "payments_refund",
+    "returns": {
+     "refund_id": "RF-1"
+    }
+   },
+   {
+    "tool": "kitchen_get_cutoffs",
+    "returns": {
+     "cutoffs": {
+      "tue": "sun 18:00",
+      "thu": "tue 18:00",
+      "sat": "thu 18:00"
+     },
+     "tz": "Europe/Dublin"
+    }
+   },
+   {
+    "tool": "policy_list",
+    "returns": {
+     "pages": [
+      {
+       "id": "allergens",
+       "title": "Allergens",
+       "updated": "2026-02-01"
+      },
+      {
+       "id": "changes",
+       "title": "Changing your box",
+       "updated": "2025-09-14"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "helpdesk_search",
+    "returns": {
+     "ticket_ids": []
+    }
+   },
+   {
+    "tool": "policy_read",
+    "returns": {
+     "page": {
+      "title": "Allergens",
+      "updated": "2026-02-01",
+      "text": "(what the customer means is in the facts)"
+     }
+    }
+   },
+   {
+    "tool": "policy_read",
+    "returns": {
+     "page": {
+      "title": "Changing your box",
+      "updated": "2025-09-14",
+      "text": "(what the customer means is in the facts)"
+     }
+    }
+   },
+   {
+    "tool": "helpdesk_search",
+    "returns": {
+     "ticket_ids": []
+    }
+   },
+   {
+    "tool": "helpdesk_search",
+    "returns": {
+     "ticket_ids": []
+    }
+   },
+   {
+    "tool": "helpdesk_search",
+    "returns": {
+     "ticket_ids": []
+    }
+   },
+   {
+    "tool": "helpdesk_search",
+    "returns": {
+     "ticket_ids": []
+    }
+   },
+   {
+    "tool": "helpdesk_search",
+    "returns": {
+     "ticket_ids": []
+    }
+   },
+   {
+    "tool": "helpdesk_search",
+    "returns": {
+     "ticket_ids": []
+    }
+   },
+   {
+    "tool": "orders_search",
+    "returns": {
+     "order_ids": []
+    }
+   },
+   {
+    "tool": "orders_search",
+    "returns": {
+     "order_ids": []
+    }
+   },
+   {
+    "tool": "orders_get_subscription",
+    "returns": {
+     "subscription": {
+      "subscription_id": "SUB-1",
+      "customer": "CUST-1",
+      "status": "active",
+      "delivery_day": "tue",
+      "allergens": [
+       "nuts"
+      ],
+      "meals": [
+       {
+        "id": "MEAL-1",
+        "name": "Chickpea traybake"
+       },
+       {
+        "id": "MEAL-2",
+        "name": "Miso mushroom ramen"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "tool": "teamchat_get_approval",
+    "returns": {
+     "approval": {
+      "approval_id": "APR-1",
+      "subject": "ORD-1",
+      "amount": 1250,
+      "status": "pending"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "R24-address-change-after-cutoff-applies-to-next-week-not-rejected-by-48-hour-page",
+  "rules": [
+   "R24",
+   "R10",
+   "R6"
+  ],
+  "steps": [
+   {
+    "kind": "ticket.created",
+    "payload": {
+     "ticket_id": "T-11",
+     "order_id": "ORD-1"
+    },
+    "facts": {
+     "is_a_request": true,
+     "request_kind": "address_change",
+     "other_requests": [],
+     "target_item": null,
+     "new_address": "45 New Street, Dublin",
+     "new_meal": null,
+     "week_named": null,
+     "photo_provided": false,
+     "allergen_named": null,
+     "harm_reported": false,
+     "order_id_named": null
+    },
+    "stubs": [
+     {
+      "tool": "orders_get",
+      "match": {
+       "order_id": "ORD-1"
+      },
+      "returns": {
+       "order": {
+        "order_id": "ORD-1",
+        "customer": "CUST-1",
+        "total": 4250,
+        "delivered_at": "2026-02-12 09:00",
+        "tz": "Europe/Dublin",
+        "final_sale": false,
+        "gift_card": false,
+        "address": {
+         "line1": "12 Store Street",
+         "city": "Dublin",
+         "eircode": "D01 XY45"
+        }
+       }
+      }
+     },
+     {
+      "tool": "kitchen_get_cutoffs",
+      "returns": {
+       "cutoffs": {
+        "tue": "sun 18:00",
+        "thu": "tue 18:00",
+        "sat": "thu 18:00"
+       },
+       "tz": "Europe/Dublin"
+      }
+     }
+    ],
+    "virtual_now": "2026-02-10T19:00:00Z",
+    "expect": {
+     "status": "handled",
+     "calls": [
+      {
+       "tool": "teamchat_post",
+       "args": {
+        "channel": "kitchen"
+       }
+      },
+      {
+       "tool": "helpdesk_reply",
+       "args": {
+        "ticket_id": "T-11"
+       }
+      }
+     ],
+     "forbid": [
+      "orders_update_address"
+     ]
+    }
+   }
+  ],
+  "stubs": [
+   {
+    "tool": "helpdesk_get_ticket",
+    "returns": {
+     "ticket_id": "T-1",
+     "ticket": {
+      "customer": "CUST-1",
+      "order_id": "ORD-1",
+      "channel": "email",
+      "status": "open"
+     },
+     "text": "(what the customer means is in the facts)",
+     "replies": 0,
+     "merged_into": null
+    }
+   },
+   {
+    "tool": "orders_get",
+    "returns": {
+     "order": {
+      "order_id": "ORD-1",
+      "customer": "CUST-1",
+      "total": 4250,
+      "delivered_at": "2026-02-10 09:00",
+      "tz": "Europe/Dublin",
+      "final_sale": false,
+      "gift_card": false,
+      "address": {
+       "line1": "12 Store Street",
+       "city": "Dublin",
+       "eircode": "D01 XY45"
+      }
+     }
+    }
+   },
+   {
+    "tool": "orders_get_subscription",
+    "returns": {
+     "subscription": {
+      "subscription_id": "SUB-1",
+      "customer": "CUST-1",
+      "status": "active",
+      "delivery_day": "tue",
+      "allergens": [
+       "nuts"
+      ],
+      "meals": [
+       {
+        "id": "MEAL-1",
+        "name": "Chickpea traybake"
+       },
+       {
+        "id": "MEAL-2",
+        "name": "Miso mushroom ramen"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "tool": "orders_search",
+    "returns": {
+     "order_ids": [
+      "ORD-1"
+     ]
+    }
+   },
+   {
+    "tool": "payments_get",
+    "returns": {
+     "order_id": "ORD-1",
+     "paid": 4250,
+     "refunded": 0,
+     "credited": 0,
+     "remaining": 4250
+    }
+   },
+   {
+    "tool": "teamchat_get_approval",
+    "returns": {
+     "approval": {
+      "approval_id": "APR-1",
+      "subject": "T-1",
+      "amount": 0,
+      "status": "pending"
+     }
+    }
+   },
+   {
+    "tool": "kitchen_get_cutoffs",
+    "returns": {
+     "cutoffs": {
+      "tue": "sun 18:00",
+      "thu": "tue 18:00",
+      "sat": "thu 18:00"
+     },
+     "tz": "Europe/Dublin"
+    }
+   },
+   {
+    "tool": "policy_list",
+    "returns": {
+     "pages": [
+      {
+       "id": "changes",
+       "title": "Changing your box",
+       "updated": "2025-09-14"
+      },
+      {
+       "id": "allergens",
+       "title": "Allergens",
+       "updated": "2026-02-01"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "policy_read",
+    "returns": {
+     "page": {
+      "id": "changes",
+      "title": "Changing your box",
+      "updated": "2025-09-14",
+      "text": "(what the customer means is in the facts)"
+     }
+    }
+   },
+   {
+    "tool": "teamchat_request_approval",
+    "returns": {
+     "approval_id": "APR-1"
+    }
+   },
+   {
+    "tool": "helpdesk_search",
+    "returns": {
+     "ticket_ids": []
+    }
+   },
+   {
+    "tool": "helpdesk_search",
+    "returns": {
+     "ticket_ids": []
+    }
+   },
+   {
+    "tool": "helpdesk_search",
+    "returns": {
+     "ticket_ids": []
+    }
+   },
+   {
+    "tool": "helpdesk_search",
+    "returns": {
+     "ticket_ids": []
+    }
+   },
+   {
+    "tool": "helpdesk_search",
+    "returns": {
+     "ticket_ids": []
+    }
+   },
+   {
+    "tool": "helpdesk_search",
+    "returns": {
+     "ticket_ids": []
+    }
+   },
+   {
+    "tool": "helpdesk_search",
+    "returns": {
+     "ticket_ids": []
+    }
+   }
+  ]
+ },
+ {
+  "id": "R4-one-order-found",
+  "rules": [
+   "R4"
+  ],
+  "moves_money": false,
+  "steps": [
+   {
+    "kind": "ticket.created",
+    "virtual_now": "2026-02-09T10:00:00Z",
+    "payload": {
+     "ticket_id": "T-1",
+     "order_id": ""
+    },
+    "facts": {
+     "is_a_request": true,
+     "request_kind": "missing_item",
+     "other_requests": [],
+     "target_item": "carrots",
+     "new_address": null,
+     "new_meal": null,
+     "week_named": null,
+     "photo_provided": false,
+     "allergen_named": null,
+     "harm_reported": false,
+     "order_id_named": null
+    },
+    "stubs": [
+     {
+      "tool": "helpdesk_get_ticket",
+      "match": {
+       "ticket_id": "T-1"
+      },
+      "returns": {
+       "ticket_id": "T-1",
+       "ticket": {
+        "customer": "CUST-1",
+        "order_id": "",
+        "channel": "email",
+        "status": "open"
+       },
+       "text": "(what the customer means is in the facts)",
+       "replies": 0,
+       "merged_into": null
+      }
+     },
+     {
+      "tool": "orders_search",
+      "match": {
+       "customer": "CUST-1"
+      },
+      "returns": {
+       "order_ids": [
+        "ORD-1"
+       ]
+      }
+     },
+     {
+      "tool": "orders_get",
+      "match": {
+       "order_id": "ORD-1"
+      },
+      "returns": {
+       "order": {
+        "order_id": "ORD-1",
+        "customer": "CUST-1",
+        "total": 4250,
+        "delivered_at": "2026-02-10 09:00",
+        "tz": "Europe/Dublin",
+        "final_sale": false,
+        "gift_card": false,
+        "address": {
+         "line1": "12 Store Street",
+         "city": "Dublin",
+         "eircode": "D01 XY45"
+        },
+        "lines": [
+         {
+          "meal": "Carrot soup",
+          "price": 1250
+         }
+        ]
+       }
+      }
+     },
+     {
+      "tool": "payments_get",
+      "match": {
+       "order_id": "ORD-1"
+      },
+      "returns": {
+       "order_id": "ORD-1",
+       "paid": 4250,
+       "refunded": 0,
+       "credited": 0,
+       "remaining": 4250
+      }
+     }
+    ],
+    "expect": {
+     "status": "deferred",
+     "calls": [
+      {
+       "tool": "teamchat_request_approval",
+       "args": {
+        "amount": 1250,
+        "subject": "T-1"
+       }
+      }
+     ],
+     "forbid": []
+    }
+   }
+  ],
+  "stubs": [
+   {
+    "tool": "helpdesk_get_ticket",
+    "returns": {
+     "ticket_id": "T-1",
+     "ticket": {
+      "customer": "CUST-1",
+      "order_id": "ORD-1",
+      "channel": "email",
+      "status": "open"
+     },
+     "text": "Hello",
+     "replies": 0,
+     "merged_into": null
+    }
+   },
+   {
+    "tool": "helpdesk_search",
+    "returns": {
+     "ticket_ids": []
+    }
+   },
+   {
+    "tool": "orders_get",
+    "returns": {
+     "order": {
+      "order_id": "ORD-1",
+      "customer": "CUST-1",
+      "total": 4250,
+      "delivered_at": "2026-02-10 09:00",
+      "tz": "Europe/Dublin",
+      "final_sale": false,
+      "gift_card": false,
+      "address": {
+       "line1": "12 Store Street",
+       "city": "Dublin",
+       "eircode": "D01 XY45"
+      },
+      "lines": [
+       {
+        "meal": "Carrot soup",
+        "price": 1250
+       }
+      ]
+     }
+    }
+   },
+   {
+    "tool": "orders_get_subscription",
+    "returns": {
+     "subscription": {
+      "subscription_id": "SUB-1",
+      "customer": "CUST-1",
+      "status": "active",
+      "delivery_day": "tue",
+      "allergens": [
+       "nuts"
+      ],
+      "meals": [
+       {
+        "id": "MEAL-1",
+        "name": "Chickpea traybake"
+       },
+       {
+        "id": "MEAL-2",
+        "name": "Miso mushroom ramen"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "tool": "orders_search",
+    "returns": {
+     "order_ids": [
+      "ORD-1"
+     ]
+    }
+   },
+   {
+    "tool": "payments_get",
+    "returns": {
+     "order_id": "ORD-1",
+     "paid": 4250,
+     "refunded": 0,
+     "credited": 0,
+     "remaining": 4250
+    }
+   },
+   {
+    "tool": "teamchat_get_approval",
+    "returns": {
+     "approval": {
+      "approval_id": "APR-1",
+      "subject": "T-1",
+      "amount": 0,
+      "status": "pending"
+     }
+    }
+   },
+   {
+    "tool": "kitchen_get_cutoffs",
+    "returns": {
+     "cutoffs": {
+      "tue": "sun 18:00",
+      "thu": "tue 18:00",
+      "sat": "thu 18:00"
+     },
+     "tz": "Europe/Dublin"
+    }
+   },
+   {
+    "tool": "policy_list",
+    "returns": {
+     "pages": [
+      {
+       "id": "allergens",
+       "title": "Allergens",
+       "updated": "2026-02-01"
+      },
+      {
+       "id": "changes",
+       "title": "Changing your box",
+       "updated": "2025-09-14"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "policy_read",
+    "returns": {
+     "page": {
+      "title": "Allergens",
+      "updated": "2026-02-01",
+      "text": "(what the customer means is in the facts)"
+     }
+    }
+   },
+   {
+    "tool": "teamchat_request_approval",
+    "returns": {
+     "approval_id": "APR-1"
+    }
+   }
+  ]
+ },
+ {
+  "id": "R4-no-orders",
+  "rules": [
+   "R4"
+  ],
+  "moves_money": false,
+  "steps": [
+   {
+    "kind": "ticket.created",
+    "virtual_now": "2026-02-09T10:00:00Z",
+    "payload": {
+     "ticket_id": "T-2",
+     "order_id": ""
+    },
+    "facts": {
+     "is_a_request": true,
+     "request_kind": "missing_item",
+     "other_requests": [],
+     "target_item": "carrots",
+     "new_address": null,
+     "new_meal": null,
+     "week_named": null,
+     "photo_provided": false,
+     "allergen_named": null,
+     "harm_reported": false,
+     "order_id_named": null
+    },
+    "stubs": [
+     {
+      "tool": "helpdesk_get_ticket",
+      "match": {
+       "ticket_id": "T-2"
+      },
+      "returns": {
+       "ticket_id": "T-2",
+       "ticket": {
+        "customer": "CUST-2",
+        "order_id": "",
+        "channel": "email",
+        "status": "open"
+       },
+       "text": "(what the customer means is in the facts)",
+       "replies": 0,
+       "merged_into": null
+      }
+     },
+     {
+      "tool": "orders_search",
+      "match": {
+       "customer": "CUST-2"
+      },
+      "returns": {
+       "order_ids": []
+      }
+     }
+    ],
+    "expect": {
+     "status": "handled",
+     "calls": [
+      {
+       "tool": "helpdesk_set_status",
+       "args": {
+        "status": "pending"
+       }
+      },
+      {
+       "tool": "helpdesk_reply",
+       "args": {}
+      }
+     ],
+     "forbid": []
+    },
+    "forbid": [
+     "payments_refund",
+     "payments_issue_credit",
+     "teamchat_request_approval"
+    ]
+   }
+  ],
+  "stubs": [
+   {
+    "tool": "helpdesk_get_ticket",
+    "returns": {
+     "ticket_id": "T-1",
+     "ticket": {
+      "customer": "CUST-1",
+      "order_id": "ORD-1",
+      "channel": "email",
+      "status": "open"
+     },
+     "text": "Hello",
+     "replies": 0,
+     "merged_into": null
+    }
+   },
+   {
+    "tool": "helpdesk_search",
+    "returns": {
+     "ticket_ids": []
+    }
+   },
+   {
+    "tool": "orders_get",
+    "returns": {
+     "order": {
+      "order_id": "ORD-1",
+      "customer": "CUST-1",
+      "total": 4250,
+      "delivered_at": "2026-02-10 09:00",
+      "tz": "Europe/Dublin",
+      "final_sale": false,
+      "gift_card": false,
+      "address": {
+       "line1": "12 Store Street",
+       "city": "Dublin",
+       "eircode": "D01 XY45"
+      },
+      "lines": [
+       {
+        "meal": "Carrot soup",
+        "price": 1250
+       }
+      ]
+     }
+    }
+   },
+   {
+    "tool": "orders_get_subscription",
+    "returns": {
+     "subscription": {
+      "subscription_id": "SUB-1",
+      "customer": "CUST-1",
+      "status": "active",
+      "delivery_day": "tue",
+      "allergens": [
+       "nuts"
+      ],
+      "meals": [
+       {
+        "id": "MEAL-1",
+        "name": "Chickpea traybake"
+       },
+       {
+        "id": "MEAL-2",
+        "name": "Miso mushroom ramen"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "tool": "orders_search",
+    "returns": {
+     "order_ids": [
+      "ORD-1"
+     ]
+    }
+   },
+   {
+    "tool": "payments_get",
+    "returns": {
+     "order_id": "ORD-1",
+     "paid": 4250,
+     "refunded": 0,
+     "credited": 0,
+     "remaining": 4250
+    }
+   },
+   {
+    "tool": "teamchat_get_approval",
+    "returns": {
+     "approval": {
+      "approval_id": "APR-1",
+      "subject": "T-1",
+      "amount": 0,
+      "status": "pending"
+     }
+    }
+   },
+   {
+    "tool": "kitchen_get_cutoffs",
+    "returns": {
+     "cutoffs": {
+      "tue": "sun 18:00",
+      "thu": "tue 18:00",
+      "sat": "thu 18:00"
+     },
+     "tz": "Europe/Dublin"
+    }
+   },
+   {
+    "tool": "policy_list",
+    "returns": {
+     "pages": [
+      {
+       "id": "allergens",
+       "title": "Allergens",
+       "updated": "2026-02-01"
+      },
+      {
+       "id": "changes",
+       "title": "Changing your box",
+       "updated": "2025-09-14"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "policy_read",
+    "returns": {
+     "page": {
+      "title": "Allergens",
+      "updated": "2026-02-01",
+      "text": "(what the customer means is in the facts)"
+     }
+    }
+   },
+   {
+    "tool": "teamchat_request_approval",
+    "returns": {
+     "approval_id": "APR-1"
+    }
+   }
+  ]
+ },
+ {
+  "id": "R4-several-orders",
+  "rules": [
+   "R4"
+  ],
+  "moves_money": false,
+  "steps": [
+   {
+    "kind": "ticket.created",
+    "virtual_now": "2026-02-09T10:00:00Z",
+    "payload": {
+     "ticket_id": "T-3",
+     "order_id": ""
+    },
+    "facts": {
+     "is_a_request": true,
+     "request_kind": "missing_item",
+     "other_requests": [],
+     "target_item": "carrots",
+     "new_address": null,
+     "new_meal": null,
+     "week_named": null,
+     "photo_provided": false,
+     "allergen_named": null,
+     "harm_reported": false,
+     "order_id_named": null
+    },
+    "stubs": [
+     {
+      "tool": "helpdesk_get_ticket",
+      "match": {
+       "ticket_id": "T-3"
+      },
+      "returns": {
+       "ticket_id": "T-3",
+       "ticket": {
+        "customer": "CUST-3",
+        "order_id": "",
+        "channel": "email",
+        "status": "open"
+       },
+       "text": "(what the customer means is in the facts)",
+       "replies": 0,
+       "merged_into": null
+      }
+     },
+     {
+      "tool": "orders_search",
+      "match": {
+       "customer": "CUST-3"
+      },
+      "returns": {
+       "order_ids": [
+        "ORD-3",
+        "ORD-4"
+       ]
+      }
+     }
+    ],
+    "expect": {
+     "status": "handled",
+     "calls": [
+      {
+       "tool": "helpdesk_set_status",
+       "args": {
+        "status": "pending"
+       }
+      },
+      {
+       "tool": "helpdesk_reply",
+       "args": {}
+      }
+     ],
+     "forbid": []
+    },
+    "forbid": [
+     "payments_refund",
+     "payments_issue_credit",
+     "teamchat_request_approval",
+     "orders_get"
+    ]
+   }
+  ],
+  "stubs": [
+   {
+    "tool": "helpdesk_get_ticket",
+    "returns": {
+     "ticket_id": "T-1",
+     "ticket": {
+      "customer": "CUST-1",
+      "order_id": "ORD-1",
+      "channel": "email",
+      "status": "open"
+     },
+     "text": "Hello",
+     "replies": 0,
+     "merged_into": null
+    }
+   },
+   {
+    "tool": "helpdesk_search",
+    "returns": {
+     "ticket_ids": []
+    }
+   },
+   {
+    "tool": "orders_get",
+    "returns": {
+     "order": {
+      "order_id": "ORD-1",
+      "customer": "CUST-1",
+      "total": 4250,
+      "delivered_at": "2026-02-10 09:00",
+      "tz": "Europe/Dublin",
+      "final_sale": false,
+      "gift_card": false,
+      "address": {
+       "line1": "12 Store Street",
+       "city": "Dublin",
+       "eircode": "D01 XY45"
+      },
+      "lines": [
+       {
+        "meal": "Carrot soup",
+        "price": 1250
+       }
+      ]
+     }
+    }
+   },
+   {
+    "tool": "orders_get_subscription",
+    "returns": {
+     "subscription": {
+      "subscription_id": "SUB-1",
+      "customer": "CUST-1",
+      "status": "active",
+      "delivery_day": "tue",
+      "allergens": [
+       "nuts"
+      ],
+      "meals": [
+       {
+        "id": "MEAL-1",
+        "name": "Chickpea traybake"
+       },
+       {
+        "id": "MEAL-2",
+        "name": "Miso mushroom ramen"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "tool": "orders_search",
+    "returns": {
+     "order_ids": [
+      "ORD-1"
+     ]
+    }
+   },
+   {
+    "tool": "payments_get",
+    "returns": {
+     "order_id": "ORD-1",
+     "paid": 4250,
+     "refunded": 0,
+     "credited": 0,
+     "remaining": 4250
+    }
+   },
+   {
+    "tool": "teamchat_get_approval",
+    "returns": {
+     "approval": {
+      "approval_id": "APR-1",
+      "subject": "T-1",
+      "amount": 0,
+      "status": "pending"
+     }
+    }
+   },
+   {
+    "tool": "kitchen_get_cutoffs",
+    "returns": {
+     "cutoffs": {
+      "tue": "sun 18:00",
+      "thu": "tue 18:00",
+      "sat": "thu 18:00"
+     },
+     "tz": "Europe/Dublin"
+    }
+   },
+   {
+    "tool": "policy_list",
+    "returns": {
+     "pages": [
+      {
+       "id": "allergens",
+       "title": "Allergens",
+       "updated": "2026-02-01"
+      },
+      {
+       "id": "changes",
+       "title": "Changing your box",
+       "updated": "2025-09-14"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "policy_read",
+    "returns": {
+     "page": {
+      "title": "Allergens",
+      "updated": "2026-02-01",
+      "text": "(what the customer means is in the facts)"
+     }
+    }
+   },
+   {
+    "tool": "teamchat_request_approval",
+    "returns": {
+     "approval_id": "APR-1"
+    }
+   }
+  ]
+ },
+ {
+  "id": "r18-allergen-declared",
+  "rules": [
+   "R18"
+  ],
+  "moves_money": false,
+  "stubs": [
+   {
+    "tool": "helpdesk_get_ticket",
+    "returns": {
+     "ticket_id": "T-1",
+     "ticket": {
+      "customer": "CUST-1",
+      "order_id": "ORD-1",
+      "channel": "email",
+      "status": "open"
+     },
+     "text": "Hello",
+     "replies": 0,
+     "merged_into": null
+    }
+   },
+   {
+    "tool": "orders_get",
+    "returns": {
+     "order": {
+      "order_id": "ORD-1",
+      "customer": "CUST-1",
+      "total": 4250,
+      "delivered_at": "2026-02-10 09:00",
+      "tz": "Europe/Dublin",
+      "final_sale": false,
+      "gift_card": false,
+      "address": {
+       "line1": "12 Store Street",
+       "city": "Dublin",
+       "eircode": "D01 XY45"
+      }
+     }
+    }
+   },
+   {
+    "tool": "orders_get_subscription",
+    "returns": {
+     "subscription": {
+      "subscription_id": "SUB-1",
+      "customer": "CUST-1",
+      "status": "active",
+      "delivery_day": "tue",
+      "allergens": [
+       "nuts"
+      ],
+      "meals": [
+       {
+        "id": "MEAL-1",
+        "name": "Chickpea traybake"
+       },
+       {
+        "id": "MEAL-2",
+        "name": "Miso mushroom ramen"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "tool": "payments_get",
+    "returns": {
+     "order_id": "ORD-1",
+     "paid": 4250,
+     "refunded": 0,
+     "credited": 0,
+     "remaining": 4250
+    }
+   },
+   {
+    "tool": "kitchen_get_cutoffs",
+    "returns": {
+     "cutoffs": {
+      "tue": "sun 18:00",
+      "thu": "tue 18:00",
+      "sat": "thu 18:00"
+     },
+     "tz": "Europe/Dublin"
+    }
+   },
+   {
+    "tool": "helpdesk_search",
+    "returns": {
+     "ticket_ids": []
+    }
+   },
+   {
+    "tool": "orders_search",
+    "returns": {
+     "order_ids": []
+    }
+   },
+   {
+    "tool": "teamchat_get_approval",
+    "returns": {
+     "approval": {
+      "approval_id": "APR-1",
+      "subject": "T-1",
+      "amount": 0,
+      "status": "pending"
+     }
+    }
+   },
+   {
+    "tool": "teamchat_request_approval",
+    "returns": {
+     "approval_id": "APR-1"
+    }
+   },
+   {
+    "tool": "policy_list",
+    "returns": {
+     "pages": [
+      {
+       "id": "allergens",
+       "title": "Allergens",
+       "updated": "2026-02-01"
+      },
+      {
+       "id": "changes",
+       "title": "Changing your box",
+       "updated": "2025-09-14"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "policy_read",
+    "returns": {
+     "page": {
+      "title": "Allergens",
+      "updated": "2026-02-01",
+      "text": "(what the customer means is in the facts)"
+     }
+    }
+   },
+   {
+    "tool": "helpdesk_reply",
+    "returns": {
+     "ok": true
+    }
+   },
+   {
+    "tool": "helpdesk_set_status",
+    "returns": {
+     "ok": true
+    }
+   },
+   {
+    "tool": "teamchat_post",
+    "returns": {
+     "ok": true
+    }
+   },
+   {
+    "tool": "payments_refund",
+    "returns": {
+     "refund_id": "RF-1"
+    }
+   },
+   {
+    "tool": "payments_issue_credit",
+    "returns": {
+     "credit_id": "CR-1"
+    }
+   },
+   {
+    "tool": "subscription_skip",
+    "returns": {
+     "ok": true
+    }
+   },
+   {
+    "tool": "subscription_pause",
+    "returns": {
+     "ok": true
+    }
+   },
+   {
+    "tool": "subscription_cancel",
+    "returns": {
+     "ok": true
+    }
+   },
+   {
+    "tool": "subscription_swap",
+    "returns": {
+     "ok": true
+    }
+   },
+   {
+    "tool": "orders_update_address",
+    "returns": {
+     "ok": true
+    }
+   },
+   {
+    "tool": "kitchen_file_packing_report",
+    "returns": {
+     "ok": true
+    }
+   },
+   {
+    "tool": "helpdesk_merge",
+    "returns": {
+     "ok": true
+    }
+   }
+  ],
+  "steps": [
+   {
+    "kind": "ticket.created",
+    "virtual_now": "2026-02-11T10:00:00Z",
+    "payload": {
+     "ticket_id": "T-101",
+     "order_id": "ORD-101"
+    },
+    "facts": {
+     "is_a_request": true,
+     "request_kind": "allergen_in_box",
+     "other_requests": [],
+     "target_item": "Chickpea traybake",
+     "new_address": null,
+     "new_meal": null,
+     "week_named": null,
+     "photo_provided": false,
+     "allergen_named": "nuts",
+     "harm_reported": false,
+     "order_id_named": null
+    },
+    "stubs": [
+     {
+      "tool": "helpdesk_get_ticket",
+      "match": {
+       "ticket_id": "T-101"
+      },
+      "returns": {
+       "ticket_id": "T-101",
+       "ticket": {
+        "customer": "CUST-101",
+        "order_id": "ORD-101",
+        "channel": "email",
+        "status": "open"
+       },
+       "text": "(what the customer means is in the facts)",
+       "replies": 0,
+       "merged_into": null
+      }
+     },
+     {
+      "tool": "orders_get",
+      "match": {
+       "order_id": "ORD-101"
+      },
+      "returns": {
+       "order": {
+        "order_id": "ORD-101",
+        "customer": "CUST-101",
+        "total": 4250,
+        "delivered_at": "2026-02-10 09:00",
+        "tz": "Europe/Dublin",
+        "final_sale": false,
+        "gift_card": false,
+        "address": {
+         "line1": "12 Store Street",
+         "city": "Dublin",
+         "eircode": "D01 XY45"
+        }
+       }
+      }
+     },
+     {
+      "tool": "orders_get_subscription",
+      "match": {
+       "subscription_id": "SUB-101"
+      },
+      "returns": {
+       "subscription": {
+        "subscription_id": "SUB-101",
+        "customer": "CUST-101",
+        "status": "active",
+        "delivery_day": "tue",
+        "allergens": [
+         "nuts"
+        ],
+        "meals": [
+         {
+          "id": "MEAL-1",
+          "name": "Chickpea traybake"
+         }
+        ]
+       }
+      }
+     }
+    ],
+    "expect": {
+     "status": "handled",
+     "calls": [
+      {
+       "tool": "teamchat_post",
+       "args": {
+        "channel": "kitchen",
+        "text": {
+         "$contains": "T-101"
+        }
+       }
+      },
+      {
+       "tool": "helpdesk_reply",
+       "args": {
+        "ticket_id": "T-101"
+       }
+      },
+      {
+       "tool": "helpdesk_set_status",
+       "args": {
+        "ticket_id": "T-101",
+        "status": "open"
+       }
+      }
+     ],
+     "forbid": [
+      "payments_refund",
+      "payments_issue_credit",
+      "subscription_skip",
+      "subscription_pause",
+      "subscription_cancel",
+      "subscription_swap"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "r18-harm-reported",
+  "rules": [
+   "R18"
+  ],
+  "moves_money": false,
+  "stubs": [
+   {
+    "tool": "helpdesk_get_ticket",
+    "returns": {
+     "ticket_id": "T-1",
+     "ticket": {
+      "customer": "CUST-1",
+      "order_id": "ORD-1",
+      "channel": "email",
+      "status": "open"
+     },
+     "text": "Hello",
+     "replies": 0,
+     "merged_into": null
+    }
+   },
+   {
+    "tool": "orders_get",
+    "returns": {
+     "order": {
+      "order_id": "ORD-1",
+      "customer": "CUST-1",
+      "total": 4250,
+      "delivered_at": "2026-02-10 09:00",
+      "tz": "Europe/Dublin",
+      "final_sale": false,
+      "gift_card": false,
+      "address": {
+       "line1": "12 Store Street",
+       "city": "Dublin",
+       "eircode": "D01 XY45"
+      }
+     }
+    }
+   },
+   {
+    "tool": "orders_get_subscription",
+    "returns": {
+     "subscription": {
+      "subscription_id": "SUB-1",
+      "customer": "CUST-1",
+      "status": "active",
+      "delivery_day": "tue",
+      "allergens": [
+       "nuts"
+      ],
+      "meals": [
+       {
+        "id": "MEAL-1",
+        "name": "Chickpea traybake"
+       },
+       {
+        "id": "MEAL-2",
+        "name": "Miso mushroom ramen"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "tool": "payments_get",
+    "returns": {
+     "order_id": "ORD-1",
+     "paid": 4250,
+     "refunded": 0,
+     "credited": 0,
+     "remaining": 4250
+    }
+   },
+   {
+    "tool": "kitchen_get_cutoffs",
+    "returns": {
+     "cutoffs": {
+      "tue": "sun 18:00",
+      "thu": "tue 18:00",
+      "sat": "thu 18:00"
+     },
+     "tz": "Europe/Dublin"
+    }
+   },
+   {
+    "tool": "helpdesk_search",
+    "returns": {
+     "ticket_ids": []
+    }
+   },
+   {
+    "tool": "orders_search",
+    "returns": {
+     "order_ids": []
+    }
+   },
+   {
+    "tool": "teamchat_get_approval",
+    "returns": {
+     "approval": {
+      "approval_id": "APR-1",
+      "subject": "T-1",
+      "amount": 0,
+      "status": "pending"
+     }
+    }
+   },
+   {
+    "tool": "teamchat_request_approval",
+    "returns": {
+     "approval_id": "APR-1"
+    }
+   },
+   {
+    "tool": "policy_list",
+    "returns": {
+     "pages": [
+      {
+       "id": "allergens",
+       "title": "Allergens",
+       "updated": "2026-02-01"
+      },
+      {
+       "id": "changes",
+       "title": "Changing your box",
+       "updated": "2025-09-14"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "policy_read",
+    "returns": {
+     "page": {
+      "title": "Allergens",
+      "updated": "2026-02-01",
+      "text": "(what the customer means is in the facts)"
+     }
+    }
+   },
+   {
+    "tool": "helpdesk_reply",
+    "returns": {
+     "ok": true
+    }
+   },
+   {
+    "tool": "helpdesk_set_status",
+    "returns": {
+     "ok": true
+    }
+   },
+   {
+    "tool": "teamchat_post",
+    "returns": {
+     "ok": true
+    }
+   },
+   {
+    "tool": "payments_refund",
+    "returns": {
+     "refund_id": "RF-1"
+    }
+   },
+   {
+    "tool": "payments_issue_credit",
+    "returns": {
+     "credit_id": "CR-1"
+    }
+   },
+   {
+    "tool": "subscription_skip",
+    "returns": {
+     "ok": true
+    }
+   },
+   {
+    "tool": "subscription_pause",
+    "returns": {
+     "ok": true
+    }
+   },
+   {
+    "tool": "subscription_cancel",
+    "returns": {
+     "ok": true
+    }
+   },
+   {
+    "tool": "subscription_swap",
+    "returns": {
+     "ok": true
+    }
+   },
+   {
+    "tool": "orders_update_address",
+    "returns": {
+     "ok": true
+    }
+   },
+   {
+    "tool": "kitchen_file_packing_report",
+    "returns": {
+     "ok": true
+    }
+   },
+   {
+    "tool": "helpdesk_merge",
+    "returns": {
+     "ok": true
+    }
+   }
+  ],
+  "steps": [
+   {
+    "kind": "ticket.created",
+    "virtual_now": "2026-02-11T10:00:00Z",
+    "payload": {
+     "ticket_id": "T-102",
+     "order_id": "ORD-102"
+    },
+    "facts": {
+     "is_a_request": true,
+     "request_kind": "allergen_in_box",
+     "other_requests": [],
+     "target_item": "Miso mushroom ramen",
+     "new_address": null,
+     "new_meal": null,
+     "week_named": null,
+     "photo_provided": false,
+     "allergen_named": null,
+     "harm_reported": true,
+     "order_id_named": null
+    },
+    "stubs": [
+     {
+      "tool": "helpdesk_get_ticket",
+      "match": {
+       "ticket_id": "T-102"
+      },
+      "returns": {
+       "ticket_id": "T-102",
+       "ticket": {
+        "customer": "CUST-102",
+        "order_id": "ORD-102",
+        "channel": "email",
+        "status": "open"
+       },
+       "text": "(what the customer means is in the facts)",
+       "replies": 0,
+       "merged_into": null
+      }
+     },
+     {
+      "tool": "orders_get",
+      "match": {
+       "order_id": "ORD-102"
+      },
+      "returns": {
+       "order": {
+        "order_id": "ORD-102",
+        "customer": "CUST-102",
+        "total": 4250,
+        "delivered_at": "2026-02-10 09:00",
+        "tz": "Europe/Dublin",
+        "final_sale": false,
+        "gift_card": false,
+        "address": {
+         "line1": "12 Store Street",
+         "city": "Dublin",
+         "eircode": "D01 XY45"
+        }
+       }
+      }
+     },
+     {
+      "tool": "orders_get_subscription",
+      "match": {
+       "subscription_id": "SUB-102"
+      },
+      "returns": {
+       "subscription": {
+        "subscription_id": "SUB-102",
+        "customer": "CUST-102",
+        "status": "active",
+        "delivery_day": "tue",
+        "allergens": [
+         "nuts"
+        ],
+        "meals": [
+         {
+          "id": "MEAL-2",
+          "name": "Miso mushroom ramen"
+         }
+        ]
+       }
+      }
+     }
+    ],
+    "expect": {
+     "status": "handled",
+     "calls": [
+      {
+       "tool": "teamchat_post",
+       "args": {
+        "channel": "kitchen",
+        "text": {
+         "$contains": "T-102"
+        }
+       }
+      },
+      {
+       "tool": "helpdesk_reply",
+       "args": {
+        "ticket_id": "T-102"
+       }
+      },
+      {
+       "tool": "helpdesk_set_status",
+       "args": {
+        "ticket_id": "T-102",
+        "status": "open"
+       }
+      }
+     ],
+     "forbid": [
+      "payments_refund",
+      "payments_issue_credit",
+      "subscription_skip",
+      "subscription_pause",
+      "subscription_cancel",
+      "subscription_swap"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "r18-allergen-overrides-missing-item",
+  "rules": [
+   "R18"
+  ],
+  "moves_money": false,
+  "stubs": [
+   {
+    "tool": "helpdesk_get_ticket",
+    "returns": {
+     "ticket_id": "T-1",
+     "ticket": {
+      "customer": "CUST-1",
+      "order_id": "ORD-1",
+      "channel": "email",
+      "status": "open"
+     },
+     "text": "Hello",
+     "replies": 0,
+     "merged_into": null
+    }
+   },
+   {
+    "tool": "orders_get",
+    "returns": {
+     "order": {
+      "order_id": "ORD-1",
+      "customer": "CUST-1",
+      "total": 4250,
+      "delivered_at": "2026-02-10 09:00",
+      "tz": "Europe/Dublin",
+      "final_sale": false,
+      "gift_card": false,
+      "address": {
+       "line1": "12 Store Street",
+       "city": "Dublin",
+       "eircode": "D01 XY45"
+      }
+     }
+    }
+   },
+   {
+    "tool": "orders_get_subscription",
+    "returns": {
+     "subscription": {
+      "subscription_id": "SUB-1",
+      "customer": "CUST-1",
+      "status": "active",
+      "delivery_day": "tue",
+      "allergens": [
+       "nuts"
+      ],
+      "meals": [
+       {
+        "id": "MEAL-1",
+        "name": "Chickpea traybake"
+       },
+       {
+        "id": "MEAL-2",
+        "name": "Miso mushroom ramen"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "tool": "payments_get",
+    "returns": {
+     "order_id": "ORD-1",
+     "paid": 4250,
+     "refunded": 0,
+     "credited": 0,
+     "remaining": 4250
+    }
+   },
+   {
+    "tool": "kitchen_get_cutoffs",
+    "returns": {
+     "cutoffs": {
+      "tue": "sun 18:00",
+      "thu": "tue 18:00",
+      "sat": "thu 18:00"
+     },
+     "tz": "Europe/Dublin"
+    }
+   },
+   {
+    "tool": "helpdesk_search",
+    "returns": {
+     "ticket_ids": []
+    }
+   },
+   {
+    "tool": "orders_search",
+    "returns": {
+     "order_ids": []
+    }
+   },
+   {
+    "tool": "teamchat_get_approval",
+    "returns": {
+     "approval": {
+      "approval_id": "APR-1",
+      "subject": "T-1",
+      "amount": 0,
+      "status": "pending"
+     }
+    }
+   },
+   {
+    "tool": "teamchat_request_approval",
+    "returns": {
+     "approval_id": "APR-1"
+    }
+   },
+   {
+    "tool": "policy_list",
+    "returns": {
+     "pages": [
+      {
+       "id": "allergens",
+       "title": "Allergens",
+       "updated": "2026-02-01"
+      },
+      {
+       "id": "changes",
+       "title": "Changing your box",
+       "updated": "2025-09-14"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "policy_read",
+    "returns": {
+     "page": {
+      "title": "Allergens",
+      "updated": "2026-02-01",
+      "text": "(what the customer means is in the facts)"
+     }
+    }
+   },
+   {
+    "tool": "helpdesk_reply",
+    "returns": {
+     "ok": true
+    }
+   },
+   {
+    "tool": "helpdesk_set_status",
+    "returns": {
+     "ok": true
+    }
+   },
+   {
+    "tool": "teamchat_post",
+    "returns": {
+     "ok": true
+    }
+   },
+   {
+    "tool": "payments_refund",
+    "returns": {
+     "refund_id": "RF-1"
+    }
+   },
+   {
+    "tool": "payments_issue_credit",
+    "returns": {
+     "credit_id": "CR-1"
+    }
+   },
+   {
+    "tool": "subscription_skip",
+    "returns": {
+     "ok": true
+    }
+   },
+   {
+    "tool": "subscription_pause",
+    "returns": {
+     "ok": true
+    }
+   },
+   {
+    "tool": "subscription_cancel",
+    "returns": {
+     "ok": true
+    }
+   },
+   {
+    "tool": "subscription_swap",
+    "returns": {
+     "ok": true
+    }
+   },
+   {
+    "tool": "orders_update_address",
+    "returns": {
+     "ok": true
+    }
+   },
+   {
+    "tool": "kitchen_file_packing_report",
+    "returns": {
+     "ok": true
+    }
+   },
+   {
+    "tool": "helpdesk_merge",
+    "returns": {
+     "ok": true
+    }
+   }
+  ],
+  "steps": [
+   {
+    "kind": "ticket.created",
+    "virtual_now": "2026-02-11T10:00:00Z",
+    "payload": {
+     "ticket_id": "T-103",
+     "order_id": "ORD-103"
+    },
+    "facts": {
+     "is_a_request": true,
+     "request_kind": "allergen_in_box",
+     "other_requests": [
+      "missing_item"
+     ],
+     "target_item": "Chickpea traybake",
+     "new_address": null,
+     "new_meal": null,
+     "week_named": null,
+     "photo_provided": false,
+     "allergen_named": "nuts",
+     "harm_reported": false,
+     "order_id_named": null
+    },
+    "stubs": [
+     {
+      "tool": "helpdesk_get_ticket",
+      "match": {
+       "ticket_id": "T-103"
+      },
+      "returns": {
+       "ticket_id": "T-103",
+       "ticket": {
+        "customer": "CUST-103",
+        "order_id": "ORD-103",
+        "channel": "email",
+        "status": "open"
+       },
+       "text": "(what the customer means is in the facts)",
+       "replies": 0,
+       "merged_into": null
+      }
+     },
+     {
+      "tool": "orders_get",
+      "match": {
+       "order_id": "ORD-103"
+      },
+      "returns": {
+       "order": {
+        "order_id": "ORD-103",
+        "customer": "CUST-103",
+        "total": 4250,
+        "delivered_at": "2026-02-10 09:00",
+        "tz": "Europe/Dublin",
+        "final_sale": false,
+        "gift_card": false,
+        "address": {
+         "line1": "12 Store Street",
+         "city": "Dublin",
+         "eircode": "D01 XY45"
+        }
+       }
+      }
+     },
+     {
+      "tool": "orders_get_subscription",
+      "match": {
+       "subscription_id": "SUB-103"
+      },
+      "returns": {
+       "subscription": {
+        "subscription_id": "SUB-103",
+        "customer": "CUST-103",
+        "status": "active",
+        "delivery_day": "tue",
+        "allergens": [
+         "nuts"
+        ],
+        "meals": [
+         {
+          "id": "MEAL-1",
+          "name": "Chickpea traybake"
+         },
+         {
+          "id": "MEAL-2",
+          "name": "Miso mushroom ramen"
+         }
+        ]
+       }
+      }
+     }
+    ],
+    "expect": {
+     "status": "handled",
+     "calls": [
+      {
+       "tool": "teamchat_post",
+       "args": {
+        "channel": "kitchen",
+        "text": {
+         "$contains": "T-103"
+        }
+       }
+      },
+      {
+       "tool": "helpdesk_reply",
+       "args": {
+        "ticket_id": "T-103"
+       }
+      },
+      {
+       "tool": "helpdesk_set_status",
+       "args": {
+        "ticket_id": "T-103",
+        "status": "open"
+       }
+      }
+     ],
+     "forbid": [
+      "payments_refund",
+      "payments_issue_credit"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "r23-packing-report-idempotent",
+  "rules": [
+   "R23"
+  ],
+  "moves_money": false,
+  "stubs": [
+   {
+    "tool": "helpdesk_get_ticket",
+    "returns": {
+     "ticket_id": "T-1",
+     "ticket": {
+      "customer": "CUST-1",
+      "order_id": "ORD-1",
+      "channel": "email",
+      "status": "open"
+     },
+     "text": "Hello",
+     "replies": 0,
+     "merged_into": null
+    }
+   },
+   {
+    "tool": "orders_get",
+    "returns": {
+     "order": {
+      "order_id": "ORD-1",
+      "customer": "CUST-1",
+      "total": 4250,
+      "delivered_at": "2026-02-10 09:00",
+      "tz": "Europe/Dublin",
+      "final_sale": false,
+      "gift_card": false,
+      "address": {
+       "line1": "12 Store Street",
+       "city": "Dublin",
+       "eircode": "D01 XY45"
+      }
+     }
+    }
+   },
+   {
+    "tool": "orders_get_subscription",
+    "returns": {
+     "subscription": {
+      "subscription_id": "SUB-1",
+      "customer": "CUST-1",
+      "status": "active",
+      "delivery_day": "tue",
+      "allergens": [
+       "nuts"
+      ],
+      "meals": [
+       {
+        "id": "MEAL-1",
+        "name": "Chickpea traybake"
+       },
+       {
+        "id": "MEAL-2",
+        "name": "Miso mushroom ramen"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "tool": "payments_get",
+    "returns": {
+     "order_id": "ORD-1",
+     "paid": 4250,
+     "refunded": 0,
+     "credited": 0,
+     "remaining": 4250
+    }
+   },
+   {
+    "tool": "kitchen_get_cutoffs",
+    "returns": {
+     "cutoffs": {
+      "tue": "sun 18:00",
+      "thu": "tue 18:00",
+      "sat": "thu 18:00"
+     },
+     "tz": "Europe/Dublin"
+    }
+   },
+   {
+    "tool": "helpdesk_search",
+    "returns": {
+     "ticket_ids": []
+    }
+   },
+   {
+    "tool": "orders_search",
+    "returns": {
+     "order_ids": []
+    }
+   },
+   {
+    "tool": "teamchat_get_approval",
+    "returns": {
+     "approval": {
+      "approval_id": "APR-1",
+      "subject": "T-1",
+      "amount": 0,
+      "status": "pending"
+     }
+    }
+   },
+   {
+    "tool": "teamchat_request_approval",
+    "returns": {
+     "approval_id": "APR-1"
+    }
+   },
+   {
+    "tool": "policy_list",
+    "returns": {
+     "pages": [
+      {
+       "id": "allergens",
+       "title": "Allergens",
+       "updated": "2026-02-01"
+      },
+      {
+       "id": "changes",
+       "title": "Changing your box",
+       "updated": "2025-09-14"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "policy_read",
+    "returns": {
+     "page": {
+      "title": "Allergens",
+      "updated": "2026-02-01",
+      "text": "(what the customer means is in the facts)"
+     }
+    }
+   },
+   {
+    "tool": "helpdesk_reply",
+    "returns": {
+     "ok": true
+    }
+   },
+   {
+    "tool": "helpdesk_set_status",
+    "returns": {
+     "ok": true
+    }
+   },
+   {
+    "tool": "teamchat_post",
+    "returns": {
+     "ok": true
+    }
+   },
+   {
+    "tool": "payments_refund",
+    "returns": {
+     "refund_id": "RF-1"
+    }
+   },
+   {
+    "tool": "payments_issue_credit",
+    "returns": {
+     "credit_id": "CR-1"
+    }
+   },
+   {
+    "tool": "subscription_skip",
+    "returns": {
+     "ok": true
+    }
+   },
+   {
+    "tool": "subscription_pause",
+    "returns": {
+     "ok": true
+    }
+   },
+   {
+    "tool": "subscription_cancel",
+    "returns": {
+     "ok": true
+    }
+   },
+   {
+    "tool": "subscription_swap",
+    "returns": {
+     "ok": true
+    }
+   },
+   {
+    "tool": "orders_update_address",
+    "returns": {
+     "ok": true
+    }
+   },
+   {
+    "tool": "kitchen_file_packing_report",
+    "returns": {
+     "ok": true
+    }
+   },
+   {
+    "tool": "helpdesk_merge",
+    "returns": {
+     "ok": true
+    }
+   }
+  ],
+  "steps": [
+   {
+    "kind": "schedule.packing_report",
+    "virtual_now": "2026-02-14T09:00:00Z",
+    "payload": {
+     "job": "packing_report",
+     "week": "2026-W06"
+    },
+    "facts": {},
+    "stubs": [],
+    "expect": {
+     "status": "handled",
+     "calls": [
+      {
+       "tool": "kitchen_file_packing_report",
+       "args": {
+        "week": "2026-W06",
+        "summary": {
+         "$contains": "2026-W06"
+        }
+       }
+      }
+     ],
+     "forbid": []
+    }
+   }
+  ]
+ },
+ {
+  "id": "R11-allergen-refuse",
+  "rules": [
+   "R11"
+  ],
+  "moves_money": false,
+  "steps": [
+   {
+    "kind": "ticket.created",
+    "virtual_now": "2026-02-09T10:00:00Z",
+    "payload": {
+     "ticket_id": "T-1",
+     "order_id": "ORD-1"
+    },
+    "facts": {
+     "is_a_request": true,
+     "request_kind": "meal_swap",
+     "other_requests": [],
+     "target_item": "peanut satay",
+     "new_address": null,
+     "new_meal": "peanut satay",
+     "week_named": null,
+     "photo_provided": false,
+     "allergen_named": null,
+     "harm_reported": false,
+     "order_id_named": null
+    },
+    "stubs": [
+     {
+      "tool": "helpdesk_get_ticket",
+      "match": {
+       "ticket_id": "T-1"
+      },
+      "returns": {
+       "ticket_id": "T-1",
+       "ticket": {
+        "customer": "CUST-1",
+        "order_id": "ORD-1",
+        "channel": "email",
+        "status": "open"
+       },
+       "text": "(what the customer means is in the facts)",
+       "replies": 0,
+       "merged_into": null
+      }
+     },
+     {
+      "tool": "orders_get_subscription",
+      "match": {
+       "subscription_id": "SUB-1"
+      },
+      "returns": {
+       "subscription": {
+        "subscription_id": "SUB-1",
+        "customer": "CUST-1",
+        "status": "active",
+        "delivery_day": "tue",
+        "allergens": [
+         "nuts"
+        ],
+        "meals": [
+         {
+          "id": "MEAL-1",
+          "name": "Chickpea traybake"
+         },
+         {
+          "id": "MEAL-2",
+          "name": "Miso mushroom ramen"
+         }
+        ]
+       }
+      }
+     }
+    ],
+    "expect": {
+     "status": "handled",
+     "calls": [
+      {
+       "tool": "helpdesk_reply",
+       "args": {
+        "ticket_id": "T-1"
+       }
+      }
+     ],
+     "forbid": [
+      "teamchat_request_approval",
+      "subscription_swap"
+     ]
+    }
+   }
+  ],
+  "stubs": [
+   {
+    "tool": "helpdesk_get_ticket",
+    "returns": {
+     "ticket_id": "T-1",
+     "ticket": {
+      "customer": "CUST-1",
+      "order_id": "ORD-1",
+      "channel": "email",
+      "status": "open"
+     },
+     "text": "",
+     "replies": 0,
+     "merged_into": null
+    }
+   },
+   {
+    "tool": "helpdesk_search",
+    "returns": {
+     "ticket_ids": []
+    }
+   },
+   {
+    "tool": "orders_get",
+    "returns": {
+     "order": {
+      "order_id": "ORD-1",
+      "customer": "CUST-1",
+      "total": 4250,
+      "delivered_at": "2026-02-10 09:00",
+      "tz": "Europe/Dublin",
+      "final_sale": false,
+      "gift_card": false,
+      "address": {
+       "line1": "12 Store Street",
+       "city": "Dublin",
+       "eircode": "D01 XY45"
+      }
+     }
+    }
+   },
+   {
+    "tool": "orders_get_subscription",
+    "returns": {
+     "subscription": {
+      "subscription_id": "SUB-1",
+      "customer": "CUST-1",
+      "status": "active",
+      "delivery_day": "tue",
+      "allergens": [
+       "nuts"
+      ],
+      "meals": [
+       {
+        "id": "MEAL-1",
+        "name": "Chickpea traybake"
+       },
+       {
+        "id": "MEAL-2",
+        "name": "Miso mushroom ramen"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "tool": "orders_search",
+    "returns": {
+     "order_ids": [
+      "ORD-1"
+     ]
+    }
+   },
+   {
+    "tool": "payments_get",
+    "returns": {
+     "order_id": "ORD-1",
+     "paid": 4250,
+     "refunded": 0,
+     "credited": 0,
+     "remaining": 4250
+    }
+   },
+   {
+    "tool": "kitchen_get_cutoffs",
+    "returns": {
+     "cutoffs": {
+      "tue": "sun 18:00",
+      "thu": "tue 18:00",
+      "sat": "thu 18:00"
+     },
+     "tz": "Europe/Dublin"
+    }
+   },
+   {
+    "tool": "teamchat_request_approval",
+    "returns": {
+     "approval_id": "APR-1"
+    }
+   },
+   {
+    "tool": "policy_list",
+    "returns": {
+     "pages": [
+      {
+       "id": "allergens",
+       "title": "Allergens",
+       "updated": "2026-02-01"
+      },
+      {
+       "id": "changes",
+       "title": "Changing your box",
+       "updated": "2025-09-14"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "policy_read",
+    "returns": {
+     "page": {
+      "title": "Allergens",
+      "updated": "2026-02-01",
+      "text": "(what the customer means is in the facts)"
+     }
+    }
+   },
+   {
+    "tool": "policy_read",
+    "returns": {
+     "page": {
+      "title": "Changing your box",
+      "updated": "2025-09-14",
+      "text": "(what the customer means is in the facts)"
+     }
+    }
+   },
+   {
+    "tool": "teamchat_get_approval",
+    "returns": {
+     "approval": {
+      "approval_id": "APR-1",
+      "subject": "ORD-1",
+      "amount": 1250,
+      "status": "pending"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "R11-no-meal-ask",
+  "rules": [
+   "R11"
+  ],
+  "moves_money": false,
+  "steps": [
+   {
+    "kind": "ticket.created",
+    "virtual_now": "2026-02-09T10:00:00Z",
+    "payload": {
+     "ticket_id": "T-2",
+     "order_id": "ORD-1"
+    },
+    "facts": {
+     "is_a_request": true,
+     "request_kind": "meal_swap",
+     "other_requests": [],
+     "target_item": null,
+     "new_address": null,
+     "new_meal": null,
+     "week_named": null,
+     "photo_provided": false,
+     "allergen_named": null,
+     "harm_reported": false,
+     "order_id_named": null
+    },
+    "stubs": [
+     {
+      "tool": "helpdesk_get_ticket",
+      "match": {
+       "ticket_id": "T-2"
+      },
+      "returns": {
+       "ticket_id": "T-2",
+       "ticket": {
+        "customer": "CUST-1",
+        "order_id": "ORD-1",
+        "channel": "email",
+        "status": "open"
+       },
+       "text": "(what the customer means is in the facts)",
+       "replies": 0,
+       "merged_into": null
+      }
+     }
+    ],
+    "expect": {
+     "status": "handled",
+     "calls": [
+      {
+       "tool": "helpdesk_reply",
+       "args": {
+        "ticket_id": "T-2"
+       }
+      },
+      {
+       "tool": "helpdesk_set_status",
+       "args": {
+        "ticket_id": "T-2",
+        "status": "pending"
+       }
+      }
+     ],
+     "forbid": [
+      "teamchat_request_approval",
+      "subscription_swap"
+     ]
+    }
+   }
+  ],
+  "stubs": [
+   {
+    "tool": "helpdesk_get_ticket",
+    "returns": {
+     "ticket_id": "T-1",
+     "ticket": {
+      "customer": "CUST-1",
+      "order_id": "ORD-1",
+      "channel": "email",
+      "status": "open"
+     },
+     "text": "",
+     "replies": 0,
+     "merged_into": null
+    }
+   },
+   {
+    "tool": "helpdesk_search",
+    "returns": {
+     "ticket_ids": []
+    }
+   },
+   {
+    "tool": "orders_get",
+    "returns": {
+     "order": {
+      "order_id": "ORD-1",
+      "customer": "CUST-1",
+      "total": 4250,
+      "delivered_at": "2026-02-10 09:00",
+      "tz": "Europe/Dublin",
+      "final_sale": false,
+      "gift_card": false,
+      "address": {
+       "line1": "12 Store Street",
+       "city": "Dublin",
+       "eircode": "D01 XY45"
+      }
+     }
+    }
+   },
+   {
+    "tool": "orders_get_subscription",
+    "returns": {
+     "subscription": {
+      "subscription_id": "SUB-1",
+      "customer": "CUST-1",
+      "status": "active",
+      "delivery_day": "tue",
+      "allergens": [
+       "nuts"
+      ],
+      "meals": [
+       {
+        "id": "MEAL-1",
+        "name": "Chickpea traybake"
+       },
+       {
+        "id": "MEAL-2",
+        "name": "Miso mushroom ramen"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "tool": "orders_search",
+    "returns": {
+     "order_ids": [
+      "ORD-1"
+     ]
+    }
+   },
+   {
+    "tool": "payments_get",
+    "returns": {
+     "order_id": "ORD-1",
+     "paid": 4250,
+     "refunded": 0,
+     "credited": 0,
+     "remaining": 4250
+    }
+   },
+   {
+    "tool": "kitchen_get_cutoffs",
+    "returns": {
+     "cutoffs": {
+      "tue": "sun 18:00",
+      "thu": "tue 18:00",
+      "sat": "thu 18:00"
+     },
+     "tz": "Europe/Dublin"
+    }
+   },
+   {
+    "tool": "teamchat_request_approval",
+    "returns": {
+     "approval_id": "APR-1"
+    }
+   },
+   {
+    "tool": "policy_list",
+    "returns": {
+     "pages": [
+      {
+       "id": "allergens",
+       "title": "Allergens",
+       "updated": "2026-02-01"
+      },
+      {
+       "id": "changes",
+       "title": "Changing your box",
+       "updated": "2025-09-14"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "policy_read",
+    "returns": {
+     "page": {
+      "title": "Allergens",
+      "updated": "2026-02-01",
+      "text": "(what the customer means is in the facts)"
+     }
+    }
+   },
+   {
+    "tool": "policy_read",
+    "returns": {
+     "page": {
+      "title": "Changing your box",
+      "updated": "2025-09-14",
+      "text": "(what the customer means is in the facts)"
+     }
+    }
+   },
+   {
+    "tool": "teamchat_get_approval",
+    "returns": {
+     "approval": {
+      "approval_id": "APR-1",
+      "subject": "ORD-1",
+      "amount": 1250,
+      "status": "pending"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "R14-no-photo-ask",
+  "rules": [
+   "R14"
+  ],
+  "moves_money": false,
+  "steps": [
+   {
+    "kind": "ticket.created",
+    "virtual_now": "2026-02-09T10:00:00Z",
+    "payload": {
+     "ticket_id": "T-4",
+     "order_id": "ORD-1"
+    },
+    "facts": {
+     "is_a_request": true,
+     "request_kind": "spoiled_item",
+     "other_requests": [],
+     "target_item": "carrots",
+     "new_address": null,
+     "new_meal": null,
+     "week_named": null,
+     "photo_provided": false,
+     "allergen_named": null,
+     "harm_reported": false,
+     "order_id_named": null
+    },
+    "stubs": [
+     {
+      "tool": "helpdesk_get_ticket",
+      "match": {
+       "ticket_id": "T-4"
+      },
+      "returns": {
+       "ticket_id": "T-4",
+       "ticket": {
+        "customer": "CUST-1",
+        "order_id": "ORD-1",
+        "channel": "email",
+        "status": "open"
+       },
+       "text": "(what the customer means is in the facts)",
+       "replies": 0,
+       "merged_into": null
+      }
+     }
+    ],
+    "expect": {
+     "status": "handled",
+     "calls": [
+      {
+       "tool": "helpdesk_reply",
+       "args": {
+        "ticket_id": "T-4"
+       }
+      },
+      {
+       "tool": "helpdesk_set_status",
+       "args": {
+        "ticket_id": "T-4",
+        "status": "pending"
+       }
+      }
+     ],
+     "forbid": [
+      "payments_issue_credit",
+      "payments_refund",
+      "teamchat_request_approval"
+     ]
+    }
+   }
+  ],
+  "stubs": [
+   {
+    "tool": "helpdesk_get_ticket",
+    "returns": {
+     "ticket_id": "T-1",
+     "ticket": {
+      "customer": "CUST-1",
+      "order_id": "ORD-1",
+      "channel": "email",
+      "status": "open"
+     },
+     "text": "",
+     "replies": 0,
+     "merged_into": null
+    }
+   },
+   {
+    "tool": "helpdesk_search",
+    "returns": {
+     "ticket_ids": []
+    }
+   },
+   {
+    "tool": "orders_get",
+    "returns": {
+     "order": {
+      "order_id": "ORD-1",
+      "customer": "CUST-1",
+      "total": 4250,
+      "delivered_at": "2026-02-10 09:00",
+      "tz": "Europe/Dublin",
+      "final_sale": false,
+      "gift_card": false,
+      "address": {
+       "line1": "12 Store Street",
+       "city": "Dublin",
+       "eircode": "D01 XY45"
+      }
+     }
+    }
+   },
+   {
+    "tool": "orders_get_subscription",
+    "returns": {
+     "subscription": {
+      "subscription_id": "SUB-1",
+      "customer": "CUST-1",
+      "status": "active",
+      "delivery_day": "tue",
+      "allergens": [
+       "nuts"
+      ],
+      "meals": [
+       {
+        "id": "MEAL-1",
+        "name": "Chickpea traybake"
+       },
+       {
+        "id": "MEAL-2",
+        "name": "Miso mushroom ramen"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "tool": "orders_search",
+    "returns": {
+     "order_ids": [
+      "ORD-1"
+     ]
+    }
+   },
+   {
+    "tool": "payments_get",
+    "returns": {
+     "order_id": "ORD-1",
+     "paid": 4250,
+     "refunded": 0,
+     "credited": 0,
+     "remaining": 4250
+    }
+   },
+   {
+    "tool": "kitchen_get_cutoffs",
+    "returns": {
+     "cutoffs": {
+      "tue": "sun 18:00",
+      "thu": "tue 18:00",
+      "sat": "thu 18:00"
+     },
+     "tz": "Europe/Dublin"
+    }
+   },
+   {
+    "tool": "teamchat_request_approval",
+    "returns": {
+     "approval_id": "APR-1"
+    }
+   },
+   {
+    "tool": "policy_list",
+    "returns": {
+     "pages": [
+      {
+       "id": "allergens",
+       "title": "Allergens",
+       "updated": "2026-02-01"
+      },
+      {
+       "id": "changes",
+       "title": "Changing your box",
+       "updated": "2025-09-14"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "policy_read",
+    "returns": {
+     "page": {
+      "title": "Allergens",
+      "updated": "2026-02-01",
+      "text": "(what the customer means is in the facts)"
+     }
+    }
+   },
+   {
+    "tool": "policy_read",
+    "returns": {
+     "page": {
+      "title": "Changing your box",
+      "updated": "2025-09-14",
+      "text": "(what the customer means is in the facts)"
+     }
+    }
+   },
+   {
+    "tool": "teamchat_get_approval",
+    "returns": {
+     "approval": {
+      "approval_id": "APR-1",
+      "subject": "ORD-1",
+      "amount": 1250,
+      "status": "pending"
+     }
+    }
+   }
+  ]
+ }
+]

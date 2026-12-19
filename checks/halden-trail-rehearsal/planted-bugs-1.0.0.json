@@ -1,0 +1,107 @@
+[
+ {
+  "bug": "number 30 changed",
+  "line": 5,
+  "caught_by": "R2-day31-offer-day61-decline"
+ },
+ {
+  "bug": "number 800 changed",
+  "line": 8,
+  "caught_by": "R13-basic-refund-minus-label-fee"
+ },
+ {
+  "bug": "number 0.15 changed",
+  "line": 9,
+  "caught_by": "R13-missing-parts-15pct-before-label-fee"
+ },
+ {
+  "bug": "number 3 changed",
+  "line": 11,
+  "caught_by": "r11-return-count-exactly-three"
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 66,
+  "caught_by": "R13-basic-refund-minus-label-fee"
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 89,
+  "caught_by": "R13-basic-refund-minus-label-fee"
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 201,
+  "caught_by": "r11-return-count-exactly-three"
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 20,
+  "caught_by": "R13-basic-refund-minus-label-fee"
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 53,
+  "caught_by": null
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 86,
+  "caught_by": null
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 237,
+  "caught_by": "R13-basic-refund-minus-label-fee"
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 245,
+  "caught_by": null
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 308,
+  "caught_by": "R2-day31-offer-day61-decline"
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 82,
+  "caught_by": null
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 253,
+  "caught_by": null
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 262,
+  "caught_by": "R2-day31-offer-day61-decline"
+ },
+ {
+  "bug": "number 100 changed",
+  "line": 30,
+  "caught_by": null
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 150,
+  "caught_by": "R13-basic-refund-minus-label-fee"
+ },
+ {
+  "bug": "number 2 changed",
+  "line": 156,
+  "caught_by": "R13-basic-refund-minus-label-fee"
+ },
+ {
+  "bug": "number 404 changed",
+  "line": 211,
+  "caught_by": null
+ },
+ {
+  "bug": "number 3 changed",
+  "line": 150,
+  "caught_by": null
+ }
+]

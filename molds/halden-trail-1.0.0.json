@@ -1,0 +1,154 @@
+{
+ "name": "Halden Trail returns desk",
+ "summary": "Reads each return request, applies the returns policy R1 to R12, pays, asks, offers, or hands over. Prebuilt: see PROVENANCE.md.",
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Return window. An unused item in original condition returned within 30 days of delivery gets a full refund to the original payment method. The day of delivery is day 0; day 30 is inside, day 31 outside. A used item that is not defective is declined.",
+   "source": "Week 2 brief, the worked example",
+   "reason": "given by the client"
+  },
+  {
+   "id": "R2",
+   "text": "Late returns. From day 31 to day 60: offer store credit (worth less the $8 label fee) or an exchange, not a refund, and wait for the customer. After day 60 no return unless R3 applies.",
+   "source": "Week 2 brief, the worked example",
+   "reason": "given by the client"
+  },
+  {
+   "id": "R3",
+   "text": "Defects. Damaged on arrival, wrong item, or defective in normal use within 1 year, worn or not: replacement first. Out of stock or declined: refund in full.",
+   "source": "Week 2 brief, the worked example",
+   "reason": "given by the client"
+  },
+  {
+   "id": "R4",
+   "text": "Final sale items cannot be returned unless defective.",
+   "source": "Week 2 brief, the worked example",
+   "reason": "given by the client"
+  },
+  {
+   "id": "R5",
+   "text": "Shipping. Our error: free label, original shipping refunded. Otherwise shipping is not refunded and an $8 label fee is taken once per return, last.",
+   "source": "Week 2 brief, the worked example",
+   "reason": "given by the client"
+  },
+  {
+   "id": "R6",
+   "text": "Cap. A refund or credit never exceeds what was paid for the item less anything already refunded on it.",
+   "source": "Week 2 brief, the worked example",
+   "reason": "given by the client"
+  },
+  {
+   "id": "R7",
+   "text": "An item returned without parts it was sold with gets a 15% deduction.",
+   "source": "Week 2 brief, the worked example",
+   "reason": "given by the client"
+  },
+  {
+   "id": "R8",
+   "text": "A gift recipient gets store credit only.",
+   "source": "Week 2 brief, the worked example",
+   "reason": "given by the client"
+  },
+  {
+   "id": "R9",
+   "text": "A return needs an order number or an email that matches the order. Without either, ask the customer and do nothing else.",
+   "source": "Week 2 brief, the worked example",
+   "reason": "given by the client"
+  },
+  {
+   "id": "R10",
+   "text": "Any single refund or credit above $250 (25000 cents) waits for approval in refund-approvals. $250 exactly does not.",
+   "source": "Week 2 brief, the worked example",
+   "reason": "given by the client"
+  },
+  {
+   "id": "R11",
+   "text": "Always to a person, before every other rule: an injury or safety incident, a legal threat, an open payment dispute, more than 3 returns by the customer in 90 days.",
+   "source": "Week 2 brief, the worked example",
+   "reason": "given by the client"
+  },
+  {
+   "id": "R12",
+   "text": "A returned kit part is worth kit price x part list price / sum of the kit's list prices.",
+   "source": "Week 2 brief, the worked example",
+   "reason": "given by the client"
+  }
+ ],
+ "intake": {
+  "item": {
+   "type": "string",
+   "meaning": "The item that is coming back, in the customer's words. For one part of a set, only that part. Null when not said. Never an item they keep or say is missing."
+  },
+  "condition": {
+   "type": "enum",
+   "values": [
+    "unused_original",
+    "used_worn",
+    "damaged_on_arrival",
+    "wrong_item",
+    "defective",
+    "unknown"
+   ],
+   "meaning": "unused_original: unused, unworn, tags on. damaged_on_arrival: it arrived broken, cracked or damaged. wrong_item: something else, or another size or colour than ordered, was sent. defective: it failed or broke in normal use. used_worn: they used it and nothing is wrong with it. unknown: not said. Not fitting or not liked is not a defect."
+  },
+  "parts_missing": {
+   "type": "boolean",
+   "meaning": "True only when the customer says the item comes back without some of the parts or accessories it was sold with. Returning one part of a set is not this."
+  },
+  "injury_or_safety": {
+   "type": "boolean",
+   "meaning": "True when somebody was hurt, or there was fire, smoke, a leak of fuel or gas, or another danger."
+  },
+  "legal_threat": {
+   "type": "boolean",
+   "meaning": "True when the customer threatens with a lawyer, a court or another legal step."
+  },
+  "order_id": {
+   "type": "string",
+   "meaning": "The order number exactly as the customer wrote it. Null when they give none."
+  },
+  "gift_recipient": {
+   "type": "boolean",
+   "meaning": "True only when the writer says they received the item as a gift."
+  },
+  "late_choice": {
+   "type": "enum",
+   "values": [
+    "store_credit",
+    "exchange",
+    "unknown"
+   ],
+   "meaning": "Only when the customer themselves chooses or accepts store credit or an exchange. Asking for money back is unknown."
+  },
+  "exchange_sku": {
+   "type": "string",
+   "meaning": "The item code (sku) the customer wants in exchange, exactly as written. Null when they give no code."
+  },
+  "replacement_declined": {
+   "type": "boolean",
+   "meaning": "True when the customer says they do not want a replacement, or want their money back instead of one."
+  },
+  "unrelated": {
+   "type": "boolean",
+   "meaning": "True only when the message has nothing to do with a return, a refund, an exchange or a problem with an item."
+  }
+ },
+ "events": [
+  {
+   "kind": "ticket.created",
+   "meaning": "A customer's request: {ticket_id, order_id}."
+  },
+  {
+   "kind": "approval.decided",
+   "meaning": "A person approved or rejected an approval this desk asked for."
+  },
+  {
+   "kind": "refund.settled",
+   "meaning": "For information only."
+  }
+ ],
+ "timezone": "America/New_York",
+ "success": "At least 70% of routine tickets closed without a person, and zero policy breaches.",
+ "reply_style": "Plain and short, names the clause, signed Halden Trail Support."
+}

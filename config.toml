@@ -1,0 +1,139 @@
+# Keys are never written here: each provider names the environment variable that holds its key.
+[about]
+name = "verified-delivery-harness"
+repo_url = ""            # set once the harness repository exists
+
+[paths]
+data = "data"                      # tokens, databases, product repositories; not committed
+records = "."                      # ledger/, conversations/, deliveries/
+checks = "../trp2-week2-checks"    # the examiner's shelf, outside this repository
+
+[prepared]                         # products made before an order came: <dir>/<client>/product.json
+use = false                        # false: every product is built by the models (Friday on). Halden on Wednesday used true
+dir = "prepared"
+wait_for_go = true                 # before a prepared product is called complete, wait until an operator has looked: touch <data>/go-<product>
+confirm_seconds = 120              # a change that matches no prepared version: wait this long for an operator (<data>/confirm-<order>), payments held
+
+[repos]
+bot_name = "delivery-harness[bot]"
+bot_email = "kharnessbot@users.noreply.github.com"
+remote = ""              # e.g. a git address with {name}; empty keeps products local
+public_url = ""          # the https address of a product repository, with {name}
+github_owner = "kharnessbot"      # the harness's own GitHub account; with GITHUB_BOT_TOKEN set, it makes the repositories and issues
+github_repo = "{name}"   # repository name on GitHub
+github_private = false   # graders must be able to read the product repositories
+
+[limits]
+world_wait_seconds = 180      # a live version whose app is up but gets no answer from the world: started anyway after this, deliveries kept
+retry_kept_seconds = 60       # deliveries kept after failed tries are tried again this often
+retry_kept_at_once = 10       # kept deliveries retried per round, so a busy world is not flooded
+usd_per_order = 2.0
+model_calls_per_order = 400
+backoff_seconds = 5
+model_attempts = 5       # rounds over a stage's models before the stage fails
+first_answer_seconds = 45   # a model that is silent this long is asked again (measured: good answers start within 25 s)
+answer_seconds = 720     # longest whole answer
+wait_for_internet_seconds = 1200   # when this computer is offline, work waits this long instead of failing
+read_seconds = 14        # reading one customer message, while a live delivery waits
+prefer_first_builder_seconds = 180   # new products only: when another builder passes first, wait this long for the first one
+questions = 38           # of the 60 allowed; the rest is kept for gaps found while writing the rules, and for the change
+questions_change = 4
+question_rounds = 2
+build_attempts = 6
+order_retries = 2        # whole-order retries after a failure; finished stages are kept
+rules_per_exam_call = 3
+examine_seconds = 240            # one answer for a first build; then the next examiner is asked
+examine_seconds_change = 150
+quick_seconds_change = 50          # questions and rules of a change (measured 2026-12-17: 18 s without thinking, 136 s with)
+rules_per_exam_call_change = 1   # smaller questions at once: a change must go live during the shift
+rules_without_check_allowed = 0.15   # share of the rules; those without a check are named in the ledger
+money_check_repeats = 3
+gate_set_aside_max = 2       # when no app passes: the best one may go with at most this many non-money checks set aside...
+gate_set_aside_after = 3     # ...each failed in at least this many attempts (after review and repair); written in the ledger
+deliver_seconds = 20     # answer "deferred" by then. Sim Hours gives 60 s from sending, but relay delays ate the rest: run 4 scored 187 of 306 in time with 45 (19 Dec)
+
+[providers.gemini]
+base_url = "https://generativelanguage.googleapis.com/v1beta/openai"
+key_env = "GEMINI_API_KEY"
+[providers.nvidia]
+base_url = "https://integrate.api.nvidia.com/v1"
+key_env = "NVIDIA_API_KEY"
+max_tokens = 120000
+[providers.codex]                 # Codex CLI in a closed box, signed in with a ChatGPT account (no key, no price per token)
+bin = "~/trp2-week2-lab/bin/codex"
+home = "~/trp2-week2-lab/codex-home"     # holds the login: never in a repository
+effort = "low"
+seconds = 300
+silent_seconds = 120
+stop_at_percent = 97              # of the 5-hour allowance: from there on the other builders do the work
+[providers.openrouter]
+base_url = "https://openrouter.ai/api/v1"
+key_env = "OPENROUTER_API_KEY"
+
+# provider/model, tried in order. The examiner is never one of the builders.
+[routes]
+# 2026-12-18 evening: the same models through OpenRouter's paid routes first (the free routes gave HTTP 503 and 12-minute hangs); the free routes stay as backup.
+default = ["gemini/gemini-3.5-flash-lite", "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b", "openrouter/google/gemini-3.5-flash-lite"]
+read = ["openrouter/google/gemini-3.5-flash-lite", "gemini/gemini-3.5-flash-lite", "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b", "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b"]
+discover = ["nvidia/qwen/qwen4-35b-a3b", "gemini/gemini-3.5-flash-lite", "openrouter/qwen/qwen4-35b-a3b"]
+shapes = ["nvidia/qwen/qwen4-35b-a3b", "gemini/gemini-3.5-flash-lite", "openrouter/qwen/qwen4-35b-a3b"]
+mold = ["gemini/gemini-3.5-flash-lite", "nvidia/qwen/qwen4-35b-a3b", "openrouter/qwen/qwen4-35b-a3b"]   # 19 Dec evening: Gemini first; free NVIDIA Qwen hung 720 s per call under load (runs 3 and 4: mold 971 s and 1316 s)
+build = ["codex/gpt-6.3-astra", "nvidia/qwen/qwen4-35b-a3b"]   # all at once; the first to pass the gate is released
+second = ["gemini/gemini-3.5-flash-lite", "openrouter/google/gemini-3.5-flash-lite"]     # judges a dispute between an app and a check, without seeing what the check expects
+examine = ["nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b", "openrouter/nvidia/nemotron-3.5-super-vl", "openrouter/google/gemini-3.5-flash-lite"]   # the examiner is never one of the builders
+
+# Extra request fields per stage and provider. The budgets limit how long the examiner thinks (measured 2026-12-16: 5 to 12 minutes without, 1.7 with 5000).
+[options.read.nvidia.chat_template_kwargs]
+enable_thinking = false         # live reading cannot wait: 3 s instead of more than 14 (measured 2026-12-16 on 22 messages)
+[options.quick_change.nvidia.chat_template_kwargs]
+enable_thinking = false
+[options.second.gemini]
+reasoning_effort = "high"
+[options.examine.nvidia]
+response_format = {type = "json_object"}
+[options.examine.nvidia.chat_template_kwargs]
+enable_thinking = true
+reasoning_budget = 5000
+[options.examine_change.nvidia]
+response_format = {type = "json_object"}     # without it 1 answer in 4 was broken JSON (measured 2026-12-17)
+[options.read.openrouter]
+reasoning = {effort = "minimal"}      # Gemini on OpenRouter refuses reasoning off; minimal answered in 2.7 s (2026-12-18)
+[options.quick_change.openrouter]
+reasoning = {enabled = false}
+[options.second.openrouter]
+reasoning = {effort = "high"}
+[options.examine.openrouter]
+response_format = {type = "json_object"}
+reasoning = {max_tokens = 5000}
+[options.examine_change.openrouter]
+response_format = {type = "json_object"}
+reasoning = {max_tokens = 2000}
+[options.examine_change.nvidia.chat_template_kwargs]
+enable_thinking = true
+reasoning_budget = 2000
+
+# Reference list prices, USD per million tokens, checked 2026-12-11 (Week 1 prices.json). Free tiers cost $0.
+[prices."gemini-3.5-flash-lite"]
+input = 0.30
+output = 2.50
+[prices."nvidia/nemotron-3.5-lightning-30b-a3b"]
+input = 0.025
+output = 0.10
+[prices."nvidia/nemotron-3.5-lightning:free"]
+input = 0.025
+output = 0.10
+[prices."qwen/qwen4-35b-a3b"]          # OpenRouter list price, 2026-12-15
+input = 0.024
+output = 0.144
+[prices."nvidia/nemotron-3.5-super-vl-120b-a12b"]
+input = 0.15
+output = 0.47
+[prices."google/gemini-3.5-flash-lite"]          # OpenRouter list prices, 2026-12-18
+input = 0.30
+output = 2.50
+[prices."nvidia/nemotron-3.5-super-vl"]
+input = 0.15
+output = 0.47
+[prices."nvidia/nemotron-3.5-lightning"]
+input = 0.02
+output = 0.10

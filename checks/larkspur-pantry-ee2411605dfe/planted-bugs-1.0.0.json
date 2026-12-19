@@ -1,0 +1,117 @@
+[
+ {
+  "bug": "number 7 changed",
+  "line": 8,
+  "caught_by": null
+ },
+ {
+  "bug": "number 18 changed",
+  "line": 7,
+  "caught_by": "R6-at-cutoff-following-week"
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 62,
+  "caught_by": "R5-single-line-used"
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 124,
+  "caught_by": "R5-single-line-used"
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 81,
+  "caught_by": "R5-single-line-used"
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 174,
+  "caught_by": "R4-one-order-found"
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 207,
+  "caught_by": null
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 45,
+  "caught_by": null
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 341,
+  "caught_by": "R5-multi-line-no-item-ask"
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 368,
+  "caught_by": "R6-before-cutoff-this-week"
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 377,
+  "caught_by": "r7-skip-before-cutoff-then-approve"
+ },
+ {
+  "bug": "number 2 changed",
+  "line": 29,
+  "caught_by": null
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 42,
+  "caught_by": null
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 257,
+  "caught_by": "R5-single-line-used"
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 317,
+  "caught_by": null
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 421,
+  "caught_by": "R6-before-cutoff-this-week"
+ },
+ {
+  "bug": "number 2000 changed",
+  "line": 213,
+  "caught_by": null
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 345,
+  "caught_by": "R5-multi-line-named-used"
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 412,
+  "caught_by": null
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 409,
+  "caught_by": null
+ },
+ {
+  "bug": "number 14 changed",
+  "line": 34,
+  "caught_by": null
+ },
+ {
+  "bug": "number 100 changed",
+  "line": 364,
+  "caught_by": null
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 280,
+  "caught_by": null
+ }
+]

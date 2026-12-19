@@ -1,0 +1,421 @@
+{"at": "2026-12-18T19:30:40.755+00:00", "event": "answered", "request_id": "LR-1", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45012, "started": "2026-12-18T19:29:55.731+00:00"}
+{"at": "2026-12-18T19:30:52.264+00:00", "event": "answered", "request_id": "LK-1", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:30:07.242+00:00"}
+{"at": "2026-12-18T19:30:52.528+00:00", "event": "answered", "request_id": "LR-2", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45012, "started": "2026-12-18T19:30:07.504+00:00"}
+{"at": "2026-12-18T19:31:00.539+00:00", "event": "answered", "request_id": "LK-2", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45012, "started": "2026-12-18T19:30:15.515+00:00"}
+{"at": "2026-12-18T19:31:09.102+00:00", "event": "answered", "request_id": "LR-3", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:30:24.079+00:00"}
+{"at": "2026-12-18T19:31:10.125+00:00", "event": "answered", "request_id": "LK-3", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45012, "started": "2026-12-18T19:30:25.101+00:00"}
+{"at": "2026-12-18T19:31:10.143+00:00", "event": "answered", "request_id": "LM-1", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45004, "started": "2026-12-18T19:30:25.135+00:00"}
+{"at": "2026-12-18T19:31:14.332+00:00", "event": "answered", "request_id": "LM-2", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:30:29.309+00:00"}
+{"at": "2026-12-18T19:31:19.839+00:00", "event": "answered", "request_id": "LM-3", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45012, "started": "2026-12-18T19:30:34.815+00:00"}
+{"at": "2026-12-18T19:31:20.018+00:00", "event": "answered", "request_id": "LR-4", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45005, "started": "2026-12-18T19:30:35.001+00:00"}
+{"at": "2026-12-18T19:31:20.045+00:00", "event": "answered", "request_id": "LM-4", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45004, "started": "2026-12-18T19:30:35.037+00:00"}
+{"at": "2026-12-18T19:31:23.598+00:00", "event": "answered", "request_id": "LM-5", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45012, "started": "2026-12-18T19:30:38.575+00:00"}
+{"at": "2026-12-18T19:31:30.774+00:00", "event": "answered", "request_id": "LM-6", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45012, "started": "2026-12-18T19:30:45.750+00:00"}
+{"at": "2026-12-18T19:31:30.897+00:00", "event": "answered", "request_id": "LK-4", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45005, "started": "2026-12-18T19:30:45.882+00:00"}
+{"at": "2026-12-18T19:31:31.292+00:00", "event": "answered", "request_id": "LM-7", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45012, "started": "2026-12-18T19:30:46.270+00:00"}
+{"at": "2026-12-18T19:31:33.261+00:00", "event": "answered", "request_id": "LR-5", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45012, "started": "2026-12-18T19:30:48.236+00:00"}
+{"at": "2026-12-18T19:31:34.871+00:00", "event": "answered", "request_id": "LM-8", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45012, "started": "2026-12-18T19:30:49.847+00:00"}
+{"at": "2026-12-18T19:31:47.331+00:00", "event": "answered", "request_id": "LR-6", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45012, "started": "2026-12-18T19:31:02.308+00:00"}
+{"at": "2026-12-18T19:31:49.760+00:00", "event": "answered", "request_id": "packing-report-w11", "kind": "schedule.packing_report", "status": "deferred", "version": "1.0.0", "ms": 45012, "started": "2026-12-18T19:31:04.735+00:00"}
+{"at": "2026-12-18T19:31:49.789+00:00", "event": "answered", "request_id": "LK-5", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45004, "started": "2026-12-18T19:31:04.781+00:00"}
+{"at": "2026-12-18T19:31:56.180+00:00", "event": "answered", "request_id": "LM-9", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45012, "started": "2026-12-18T19:31:11.156+00:00"}
+{"at": "2026-12-18T19:31:58.761+00:00", "event": "answered", "request_id": "LR-7", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45012, "started": "2026-12-18T19:31:13.738+00:00"}
+{"at": "2026-12-18T19:32:00.587+00:00", "event": "answered", "request_id": "LM-10", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45004, "started": "2026-12-18T19:31:15.571+00:00"}
+{"at": "2026-12-18T19:32:06.232+00:00", "event": "answered", "request_id": "LM-11", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:31:21.209+00:00"}
+{"at": "2026-12-18T19:32:06.630+00:00", "event": "answered", "request_id": "LK-6", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45012, "started": "2026-12-18T19:31:21.606+00:00"}
+{"at": "2026-12-18T19:32:06.807+00:00", "event": "answered", "request_id": "LM-12", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:31:21.791+00:00"}
+{"at": "2026-12-18T19:32:09.510+00:00", "event": "answered", "request_id": "LM-13", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45012, "started": "2026-12-18T19:31:24.486+00:00"}
+{"at": "2026-12-18T19:32:10.291+00:00", "event": "answered", "request_id": "LR-8", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45012, "started": "2026-12-18T19:31:25.267+00:00"}
+{"at": "2026-12-18T19:32:16.555+00:00", "event": "answered", "request_id": "LM-14", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:31:31.538+00:00"}
+{"at": "2026-12-18T19:32:17.020+00:00", "event": "answered", "request_id": "LM-15", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45012, "started": "2026-12-18T19:31:31.997+00:00"}
+{"at": "2026-12-18T19:32:21.838+00:00", "event": "answered", "request_id": "LM-16", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45012, "started": "2026-12-18T19:31:36.821+00:00"}
+{"at": "2026-12-18T19:32:25.304+00:00", "event": "answered", "request_id": "LR-9", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:31:40.282+00:00"}
+{"at": "2026-12-18T19:32:26.916+00:00", "event": "answered", "request_id": "LK-7", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:31:41.894+00:00"}
+{"at": "2026-12-18T19:32:37.618+00:00", "event": "answered", "request_id": "LR-10", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:31:52.596+00:00"}
+{"at": "2026-12-18T19:32:48.421+00:00", "event": "answered", "request_id": "LK-8", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45012, "started": "2026-12-18T19:32:03.394+00:00"}
+{"at": "2026-12-18T19:32:48.422+00:00", "event": "answered", "request_id": "LM-18", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45010, "started": "2026-12-18T19:32:03.409+00:00"}
+{"at": "2026-12-18T19:32:48.448+00:00", "event": "answered", "request_id": "LM-17", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45004, "started": "2026-12-18T19:32:03.440+00:00"}
+{"at": "2026-12-18T19:32:58.907+00:00", "event": "answered", "request_id": "LM-19", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45012, "started": "2026-12-18T19:32:13.883+00:00"}
+{"at": "2026-12-18T19:32:58.935+00:00", "event": "answered", "request_id": "LM-20", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45004, "started": "2026-12-18T19:32:13.926+00:00"}
+{"at": "2026-12-18T19:32:59.001+00:00", "event": "answered", "request_id": "LM-21", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45005, "started": "2026-12-18T19:32:13.991+00:00"}
+{"at": "2026-12-18T19:33:00.137+00:00", "event": "answered", "request_id": "LR-11", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:32:15.115+00:00"}
+{"at": "2026-12-18T19:33:05.621+00:00", "event": "answered", "request_id": "LK-9", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:32:20.594+00:00"}
+{"at": "2026-12-18T19:33:05.622+00:00", "event": "answered", "request_id": "LM-23", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45014, "started": "2026-12-18T19:32:20.605+00:00"}
+{"at": "2026-12-18T19:33:05.645+00:00", "event": "answered", "request_id": "LM-22", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45005, "started": "2026-12-18T19:32:20.637+00:00"}
+{"at": "2026-12-18T19:33:07.188+00:00", "event": "answered", "request_id": "LR-12", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:32:22.166+00:00"}
+{"at": "2026-12-18T19:33:08.389+00:00", "event": "answered", "request_id": "LM-24", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45012, "started": "2026-12-18T19:32:23.366+00:00"}
+{"at": "2026-12-18T19:33:17.368+00:00", "event": "answered", "request_id": "LR-13", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:32:32.345+00:00"}
+{"at": "2026-12-18T19:33:23.852+00:00", "event": "answered", "request_id": "LK-10", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:32:38.829+00:00"}
+{"at": "2026-12-18T19:33:33.266+00:00", "event": "answered", "request_id": "LR-14", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:32:48.249+00:00"}
+{"at": "2026-12-18T19:33:38.397+00:00", "event": "answered", "request_id": "LM-25", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45012, "started": "2026-12-18T19:32:53.371+00:00"}
+{"at": "2026-12-18T19:33:38.398+00:00", "event": "answered", "request_id": "LM-26", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45022, "started": "2026-12-18T19:32:53.382+00:00"}
+{"at": "2026-12-18T19:33:40.215+00:00", "event": "answered", "request_id": "LK-11", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45012, "started": "2026-12-18T19:32:55.192+00:00"}
+{"at": "2026-12-18T19:33:42.841+00:00", "event": "answered", "request_id": "LR-15", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:32:57.826+00:00"}
+{"at": "2026-12-18T19:33:44.750+00:00", "event": "answered", "request_id": "LM-27", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:32:59.725+00:00"}
+{"at": "2026-12-18T19:33:44.751+00:00", "event": "answered", "request_id": "LM-28", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45021, "started": "2026-12-18T19:32:59.736+00:00"}
+{"at": "2026-12-18T19:33:44.776+00:00", "event": "answered", "request_id": "LM-29", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45004, "started": "2026-12-18T19:32:59.769+00:00"}
+{"at": "2026-12-18T19:33:53.808+00:00", "event": "answered", "request_id": "LR-16", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:33:08.792+00:00"}
+{"at": "2026-12-18T19:33:56.468+00:00", "event": "answered", "request_id": "LK-12", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:33:11.446+00:00"}
+{"at": "2026-12-18T19:34:08.519+00:00", "event": "answered", "request_id": "LR-17", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:33:23.496+00:00"}
+{"at": "2026-12-18T19:34:15.347+00:00", "event": "answered", "request_id": "LK-13", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T19:33:30.333+00:00"}
+{"at": "2026-12-18T19:34:20.974+00:00", "event": "answered", "request_id": "LR-18", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:33:35.952+00:00"}
+{"at": "2026-12-18T19:34:34.609+00:00", "event": "answered", "request_id": "LR-19", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:33:49.587+00:00"}
+{"at": "2026-12-18T19:34:35.222+00:00", "event": "answered", "request_id": "LK-14", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45014, "started": "2026-12-18T19:33:50.202+00:00"}
+{"at": "2026-12-18T19:34:44.851+00:00", "event": "answered", "request_id": "LR-20", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45012, "started": "2026-12-18T19:33:59.827+00:00"}
+{"at": "2026-12-18T19:34:51.003+00:00", "event": "answered", "request_id": "LK-15", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45010, "started": "2026-12-18T19:34:05.981+00:00"}
+{"at": "2026-12-18T19:34:56.415+00:00", "event": "answered", "request_id": "LR-21", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:34:11.392+00:00"}
+{"at": "2026-12-18T19:34:57.651+00:00", "event": "answered", "request_id": "LK-16", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45012, "started": "2026-12-18T19:34:12.628+00:00"}
+{"at": "2026-12-18T19:35:08.157+00:00", "event": "answered", "request_id": "LR-22", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45010, "started": "2026-12-18T19:34:23.135+00:00"}
+{"at": "2026-12-18T19:35:19.892+00:00", "event": "answered", "request_id": "LR-23", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:34:34.869+00:00"}
+{"at": "2026-12-18T19:35:30.492+00:00", "event": "answered", "request_id": "LK-17", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:34:45.469+00:00"}
+{"at": "2026-12-18T19:35:34.377+00:00", "event": "answered", "request_id": "LR-24", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:34:49.354+00:00"}
+{"at": "2026-12-18T19:35:53.188+00:00", "event": "answered", "request_id": "LR-25", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45004, "started": "2026-12-18T19:35:08.173+00:00"}
+{"at": "2026-12-18T19:36:03.109+00:00", "event": "answered", "request_id": "LR-26", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:35:18.086+00:00"}
+{"at": "2026-12-18T19:36:05.951+00:00", "event": "answered", "request_id": "LK-18", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:35:20.929+00:00"}
+{"at": "2026-12-18T19:36:13.426+00:00", "event": "answered", "request_id": "LR-27", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45010, "started": "2026-12-18T19:35:28.404+00:00"}
+{"at": "2026-12-18T19:36:25.207+00:00", "event": "answered", "request_id": "LR-28", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45004, "started": "2026-12-18T19:35:40.192+00:00"}
+{"at": "2026-12-18T19:36:37.478+00:00", "event": "answered", "request_id": "LR-29", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45012, "started": "2026-12-18T19:35:52.455+00:00"}
+{"at": "2026-12-18T19:36:41.113+00:00", "event": "answered", "request_id": "LK-19", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:35:56.096+00:00"}
+{"at": "2026-12-18T19:36:49.671+00:00", "event": "answered", "request_id": "LR-30", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45010, "started": "2026-12-18T19:36:04.650+00:00"}
+{"at": "2026-12-18T19:37:01.259+00:00", "event": "answered", "request_id": "LR-31", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:36:16.237+00:00"}
+{"at": "2026-12-18T19:37:16.203+00:00", "event": "answered", "request_id": "LK-20", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45012, "started": "2026-12-18T19:36:31.176+00:00"}
+{"at": "2026-12-18T19:37:16.204+00:00", "event": "answered", "request_id": "LR-32", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45023, "started": "2026-12-18T19:36:31.188+00:00"}
+{"at": "2026-12-18T19:37:28.918+00:00", "event": "answered", "request_id": "LR-33", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:36:43.895+00:00"}
+{"at": "2026-12-18T19:37:39.852+00:00", "event": "answered", "request_id": "LR-34", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:36:54.837+00:00"}
+{"at": "2026-12-18T19:37:52.304+00:00", "event": "answered", "request_id": "LR-35", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:37:07.282+00:00"}
+{"at": "2026-12-18T19:38:01.271+00:00", "event": "answered", "request_id": "LR-36", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45007, "started": "2026-12-18T19:37:16.253+00:00"}
+{"at": "2026-12-18T19:38:13.645+00:00", "event": "answered", "request_id": "LR-37", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45012, "started": "2026-12-18T19:37:28.622+00:00"}
+{"at": "2026-12-18T19:38:24.806+00:00", "event": "answered", "request_id": "LR-38", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:37:39.784+00:00"}
+{"at": "2026-12-18T19:38:37.713+00:00", "event": "answered", "request_id": "LR-39", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:37:52.691+00:00"}
+{"at": "2026-12-18T19:38:50.101+00:00", "event": "answered", "request_id": "LR-40", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:38:05.078+00:00"}
+{"at": "2026-12-18T19:39:01.956+00:00", "event": "answered", "request_id": "LK-26", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:38:16.933+00:00"}
+{"at": "2026-12-18T19:39:13.893+00:00", "event": "answered", "request_id": "LR-42", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:38:28.871+00:00"}
+{"at": "2026-12-18T19:39:26.237+00:00", "event": "answered", "request_id": "LR-43", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:38:41.214+00:00"}
+{"at": "2026-12-18T19:39:31.682+00:00", "event": "answered", "request_id": "LK-36", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45013, "started": "2026-12-18T19:38:46.651+00:00"}
+{"at": "2026-12-18T19:39:34.318+00:00", "event": "answered", "request_id": "LR-41", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:38:49.295+00:00"}
+{"at": "2026-12-18T19:39:39.670+00:00", "event": "answered", "request_id": "LR-44", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:38:54.648+00:00"}
+{"at": "2026-12-18T19:39:50.143+00:00", "event": "answered", "request_id": "LR-45", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45012, "started": "2026-12-18T19:39:05.120+00:00"}
+{"at": "2026-12-18T19:40:01.347+00:00", "event": "answered", "request_id": "LR-46", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:39:16.324+00:00"}
+{"at": "2026-12-18T19:40:14.877+00:00", "event": "answered", "request_id": "LR-47", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:39:29.854+00:00"}
+{"at": "2026-12-18T19:40:27.558+00:00", "event": "answered", "request_id": "LR-48", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:39:42.536+00:00"}
+{"at": "2026-12-18T19:40:40.384+00:00", "event": "answered", "request_id": "LR-49", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:39:55.367+00:00"}
+{"at": "2026-12-18T19:40:51.271+00:00", "event": "answered", "request_id": "LR-50", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:40:06.248+00:00"}
+{"at": "2026-12-18T19:41:02.242+00:00", "event": "answered", "request_id": "LR-51", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:40:17.220+00:00"}
+{"at": "2026-12-18T19:41:13.404+00:00", "event": "answered", "request_id": "LK-27", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45012, "started": "2026-12-18T19:40:28.380+00:00"}
+{"at": "2026-12-18T19:41:14.079+00:00", "event": "answered", "request_id": "LR-52", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:40:29.056+00:00"}
+{"at": "2026-12-18T19:41:26.090+00:00", "event": "answered", "request_id": "LR-53", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:40:41.067+00:00"}
+{"at": "2026-12-18T19:41:38.398+00:00", "event": "answered", "request_id": "LR-54", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:40:53.375+00:00"}
+{"at": "2026-12-18T19:41:50.289+00:00", "event": "answered", "request_id": "LR-55", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45014, "started": "2026-12-18T19:41:05.263+00:00"}
+{"at": "2026-12-18T19:42:03.413+00:00", "event": "answered", "request_id": "LR-56", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:41:18.391+00:00"}
+{"at": "2026-12-18T19:42:17.216+00:00", "event": "answered", "request_id": "LR-57", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:41:32.193+00:00"}
+{"at": "2026-12-18T19:42:28.723+00:00", "event": "answered", "request_id": "LR-58", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:41:43.701+00:00"}
+{"at": "2026-12-18T19:42:39.770+00:00", "event": "answered", "request_id": "LR-59", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:41:54.747+00:00"}
+{"at": "2026-12-18T19:42:52.515+00:00", "event": "answered", "request_id": "LR-60", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45012, "started": "2026-12-18T19:42:07.491+00:00"}
+{"at": "2026-12-18T19:43:05.285+00:00", "event": "answered", "request_id": "LR-61", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45012, "started": "2026-12-18T19:42:20.261+00:00"}
+{"at": "2026-12-18T19:43:17.459+00:00", "event": "answered", "request_id": "LR-62", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:42:32.436+00:00"}
+{"at": "2026-12-18T19:43:29.108+00:00", "event": "answered", "request_id": "LR-63", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:42:44.085+00:00"}
+{"at": "2026-12-18T19:43:33.747+00:00", "event": "answered", "request_id": "LK-28", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:42:48.725+00:00"}
+{"at": "2026-12-18T19:43:41.908+00:00", "event": "answered", "request_id": "LR-64", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:42:56.886+00:00"}
+{"at": "2026-12-18T19:43:53.119+00:00", "event": "answered", "request_id": "LR-65", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:43:08.097+00:00"}
+{"at": "2026-12-18T19:44:03.963+00:00", "event": "answered", "request_id": "LR-66", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:43:18.940+00:00"}
+{"at": "2026-12-18T19:44:15.731+00:00", "event": "answered", "request_id": "LR-67", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:43:30.709+00:00"}
+{"at": "2026-12-18T19:44:27.304+00:00", "event": "answered", "request_id": "LR-68", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45012, "started": "2026-12-18T19:43:42.281+00:00"}
+{"at": "2026-12-18T19:44:40.444+00:00", "event": "answered", "request_id": "LR-69", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:43:55.422+00:00"}
+{"at": "2026-12-18T19:44:53.031+00:00", "event": "answered", "request_id": "LR-70", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45012, "started": "2026-12-18T19:44:08.008+00:00"}
+{"at": "2026-12-18T19:45:04.885+00:00", "event": "answered", "request_id": "LR-71", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:44:19.862+00:00"}
+{"at": "2026-12-18T19:45:15.152+00:00", "event": "answered", "request_id": "LR-72", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45012, "started": "2026-12-18T19:44:30.129+00:00"}
+{"at": "2026-12-18T19:45:26.805+00:00", "event": "answered", "request_id": "LR-73", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:44:41.779+00:00"}
+{"at": "2026-12-18T19:45:41.699+00:00", "event": "answered", "request_id": "LR-74", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:44:56.684+00:00"}
+{"at": "2026-12-18T19:45:51.845+00:00", "event": "answered", "request_id": "LK-37", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45013, "started": "2026-12-18T19:45:06.820+00:00"}
+{"at": "2026-12-18T19:45:54.734+00:00", "event": "answered", "request_id": "LR-75", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:45:09.717+00:00"}
+{"at": "2026-12-18T19:46:03.252+00:00", "event": "answered", "request_id": "LR-76", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:45:18.229+00:00"}
+{"at": "2026-12-18T19:46:15.021+00:00", "event": "answered", "request_id": "LR-77", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45004, "started": "2026-12-18T19:45:30.006+00:00"}
+{"at": "2026-12-18T19:46:26.672+00:00", "event": "answered", "request_id": "LR-78", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45012, "started": "2026-12-18T19:45:41.649+00:00"}
+{"at": "2026-12-18T19:46:41.345+00:00", "event": "answered", "request_id": "LR-79", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:45:56.322+00:00"}
+{"at": "2026-12-18T19:46:52.012+00:00", "event": "answered", "request_id": "LR-80", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:46:06.989+00:00"}
+{"at": "2026-12-18T19:47:16.672+00:00", "event": "answered", "request_id": "LR-82", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:46:31.650+00:00"}
+{"at": "2026-12-18T19:47:27.902+00:00", "event": "answered", "request_id": "LR-83", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45006, "started": "2026-12-18T19:46:42.885+00:00"}
+{"at": "2026-12-18T19:47:34.754+00:00", "event": "answered", "request_id": "LR-81", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45012, "started": "2026-12-18T19:46:49.731+00:00"}
+{"at": "2026-12-18T19:47:42.203+00:00", "event": "answered", "request_id": "LR-84", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45014, "started": "2026-12-18T19:46:57.177+00:00"}
+{"at": "2026-12-18T19:47:54.013+00:00", "event": "answered", "request_id": "LR-85", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45014, "started": "2026-12-18T19:47:08.987+00:00"}
+{"at": "2026-12-18T19:48:10.313+00:00", "event": "answered", "request_id": "LR-86", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45012, "started": "2026-12-18T19:47:25.290+00:00"}
+{"at": "2026-12-18T19:48:18.230+00:00", "event": "answered", "request_id": "LR-87", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:47:33.208+00:00"}
+{"at": "2026-12-18T19:48:29.685+00:00", "event": "answered", "request_id": "LR-88", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45012, "started": "2026-12-18T19:47:44.658+00:00"}
+{"at": "2026-12-18T19:48:42.701+00:00", "event": "answered", "request_id": "LR-89", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:47:57.678+00:00"}
+{"at": "2026-12-18T19:48:45.932+00:00", "event": "answered", "request_id": "LK-21", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:48:00.910+00:00"}
+{"at": "2026-12-18T19:48:58.141+00:00", "event": "answered", "request_id": "LR-90", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:48:13.118+00:00"}
+{"at": "2026-12-18T19:49:09.205+00:00", "event": "answered", "request_id": "LR-91", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45004, "started": "2026-12-18T19:48:24.189+00:00"}
+{"at": "2026-12-18T19:49:18.196+00:00", "event": "answered", "request_id": "LK-22", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:48:33.173+00:00"}
+{"at": "2026-12-18T19:49:18.232+00:00", "event": "answered", "request_id": "LR-92", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45003, "started": "2026-12-18T19:48:33.225+00:00"}
+{"at": "2026-12-18T19:49:30.502+00:00", "event": "answered", "request_id": "LR-93", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:48:45.479+00:00"}
+{"at": "2026-12-18T19:49:47.197+00:00", "event": "answered", "request_id": "LR-94", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:49:02.175+00:00"}
+{"at": "2026-12-18T19:49:54.576+00:00", "event": "answered", "request_id": "LK-23", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:49:09.553+00:00"}
+{"at": "2026-12-18T19:49:56.311+00:00", "event": "answered", "request_id": "LR-95", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:49:11.288+00:00"}
+{"at": "2026-12-18T19:50:09.012+00:00", "event": "answered", "request_id": "LR-96", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:49:23.990+00:00"}
+{"at": "2026-12-18T19:50:19.496+00:00", "event": "answered", "request_id": "LR-97", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:49:34.474+00:00"}
+{"at": "2026-12-18T19:50:27.021+00:00", "event": "answered", "request_id": "LK-24", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:49:41.999+00:00"}
+{"at": "2026-12-18T19:50:30.990+00:00", "event": "answered", "request_id": "LR-98", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45005, "started": "2026-12-18T19:49:45.973+00:00"}
+{"at": "2026-12-18T19:50:43.624+00:00", "event": "answered", "request_id": "LR-99", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:49:58.601+00:00"}
+{"at": "2026-12-18T19:51:03.080+00:00", "event": "answered", "request_id": "LR-100", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:50:18.057+00:00"}
+{"at": "2026-12-18T19:51:04.685+00:00", "event": "answered", "request_id": "LK-25", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:50:19.662+00:00"}
+{"at": "2026-12-18T19:51:18.659+00:00", "event": "answered", "request_id": "LR-101", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:50:33.636+00:00"}
+{"at": "2026-12-18T19:51:21.922+00:00", "event": "answered", "request_id": "LR-102", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:50:36.900+00:00"}
+{"at": "2026-12-18T19:51:31.106+00:00", "event": "answered", "request_id": "LR-103", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:50:46.083+00:00"}
+{"at": "2026-12-18T19:51:42.310+00:00", "event": "answered", "request_id": "LR-104", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:50:57.288+00:00"}
+{"at": "2026-12-18T19:51:54.487+00:00", "event": "answered", "request_id": "LR-105", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:51:09.463+00:00"}
+{"at": "2026-12-18T19:52:05.713+00:00", "event": "answered", "request_id": "LR-106", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:51:20.690+00:00"}
+{"at": "2026-12-18T19:52:18.037+00:00", "event": "answered", "request_id": "LR-107", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45010, "started": "2026-12-18T19:51:33.014+00:00"}
+{"at": "2026-12-18T19:52:28.898+00:00", "event": "answered", "request_id": "LR-108", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45005, "started": "2026-12-18T19:51:43.881+00:00"}
+{"at": "2026-12-18T19:52:43.477+00:00", "event": "answered", "request_id": "LR-109", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:51:58.454+00:00"}
+{"at": "2026-12-18T19:52:53.617+00:00", "event": "answered", "request_id": "LR-110", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45012, "started": "2026-12-18T19:52:08.593+00:00"}
+{"at": "2026-12-18T19:53:07.279+00:00", "event": "answered", "request_id": "LR-111", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:52:22.256+00:00"}
+{"at": "2026-12-18T19:53:31.209+00:00", "event": "answered", "request_id": "LR-113", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:52:46.186+00:00"}
+{"at": "2026-12-18T19:53:40.695+00:00", "event": "answered", "request_id": "LR-114", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45013, "started": "2026-12-18T19:52:55.671+00:00"}
+{"at": "2026-12-18T19:53:50.454+00:00", "event": "answered", "request_id": "LK-29", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45012, "started": "2026-12-18T19:53:05.431+00:00"}
+{"at": "2026-12-18T19:53:50.512+00:00", "event": "answered", "request_id": "LR-112", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45005, "started": "2026-12-18T19:53:05.501+00:00"}
+{"at": "2026-12-18T19:53:53.655+00:00", "event": "answered", "request_id": "LR-115", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:53:08.633+00:00"}
+{"at": "2026-12-18T19:54:13.246+00:00", "event": "answered", "request_id": "LR-116", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:53:28.223+00:00"}
+{"at": "2026-12-18T19:54:16.005+00:00", "event": "answered", "request_id": "LR-117", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45012, "started": "2026-12-18T19:53:30.982+00:00"}
+{"at": "2026-12-18T19:54:29.782+00:00", "event": "answered", "request_id": "LR-118", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:53:44.759+00:00"}
+{"at": "2026-12-18T19:54:39.938+00:00", "event": "answered", "request_id": "LR-119", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:53:54.912+00:00"}
+{"at": "2026-12-18T19:54:53.587+00:00", "event": "answered", "request_id": "LR-120", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45012, "started": "2026-12-18T19:54:08.564+00:00"}
+{"at": "2026-12-18T19:55:04.568+00:00", "event": "answered", "request_id": "LR-121", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:54:19.545+00:00"}
+{"at": "2026-12-18T19:55:27.112+00:00", "event": "answered", "request_id": "LR-123", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45015, "started": "2026-12-18T19:54:42.091+00:00"}
+{"at": "2026-12-18T19:55:39.319+00:00", "event": "answered", "request_id": "LR-124", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45012, "started": "2026-12-18T19:54:54.296+00:00"}
+{"at": "2026-12-18T19:55:45.240+00:00", "event": "answered", "request_id": "LR-122", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45012, "started": "2026-12-18T19:55:00.217+00:00"}
+{"at": "2026-12-18T19:55:53.099+00:00", "event": "answered", "request_id": "LR-125", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:55:08.076+00:00"}
+{"at": "2026-12-18T19:56:04.434+00:00", "event": "answered", "request_id": "LR-126", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45004, "started": "2026-12-18T19:55:19.417+00:00"}
+{"at": "2026-12-18T19:56:08.146+00:00", "event": "answered", "request_id": "LK-30", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45012, "started": "2026-12-18T19:55:23.122+00:00"}
+{"at": "2026-12-18T19:56:20.081+00:00", "event": "answered", "request_id": "LR-127", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45008, "started": "2026-12-18T19:55:35.061+00:00"}
+{"at": "2026-12-18T19:56:29.839+00:00", "event": "answered", "request_id": "LR-128", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45012, "started": "2026-12-18T19:55:44.818+00:00"}
+{"at": "2026-12-18T19:56:38.746+00:00", "event": "answered", "request_id": "LR-129", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45012, "started": "2026-12-18T19:55:53.726+00:00"}
+{"at": "2026-12-18T19:56:51.547+00:00", "event": "answered", "request_id": "LR-130", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T19:56:06.527+00:00"}
+{"at": "2026-12-18T19:57:04.633+00:00", "event": "answered", "request_id": "LR-131", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45013, "started": "2026-12-18T19:56:19.612+00:00"}
+{"at": "2026-12-18T19:57:13.739+00:00", "event": "answered", "request_id": "LK-38", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45012, "started": "2026-12-18T19:56:28.718+00:00"}
+{"at": "2026-12-18T19:57:13.976+00:00", "event": "answered", "request_id": "LR-132", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45015, "started": "2026-12-18T19:56:28.951+00:00"}
+{"at": "2026-12-18T19:57:26.012+00:00", "event": "answered", "request_id": "LR-133", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T19:56:40.993+00:00"}
+{"at": "2026-12-18T19:57:40.265+00:00", "event": "answered", "request_id": "LR-134", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T19:56:55.247+00:00"}
+{"at": "2026-12-18T19:57:59.696+00:00", "event": "answered", "request_id": "LR-135", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T19:57:14.678+00:00"}
+{"at": "2026-12-18T19:58:05.273+00:00", "event": "answered", "request_id": "LR-136", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T19:57:20.254+00:00"}
+{"at": "2026-12-18T19:58:18.130+00:00", "event": "answered", "request_id": "LR-137", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45002, "started": "2026-12-18T19:57:33.127+00:00"}
+{"at": "2026-12-18T19:58:21.856+00:00", "event": "answered", "request_id": "LK-31", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T19:57:36.845+00:00"}
+{"at": "2026-12-18T19:58:26.800+00:00", "event": "answered", "request_id": "LR-138", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T19:57:41.789+00:00"}
+{"at": "2026-12-18T19:58:39.372+00:00", "event": "answered", "request_id": "LR-139", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T19:57:54.354+00:00"}
+{"at": "2026-12-18T19:58:49.226+00:00", "event": "answered", "request_id": "LR-140", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45010, "started": "2026-12-18T19:58:04.207+00:00"}
+{"at": "2026-12-18T19:59:02.288+00:00", "event": "answered", "request_id": "LR-141", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T19:58:17.270+00:00"}
+{"at": "2026-12-18T19:59:18.941+00:00", "event": "answered", "request_id": "LR-142", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T19:58:33.922+00:00"}
+{"at": "2026-12-18T19:59:29.122+00:00", "event": "answered", "request_id": "LR-143", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T19:58:44.104+00:00"}
+{"at": "2026-12-18T19:59:40.143+00:00", "event": "answered", "request_id": "LR-144", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T19:58:55.125+00:00"}
+{"at": "2026-12-18T19:59:51.798+00:00", "event": "answered", "request_id": "LR-145", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T19:59:06.779+00:00"}
+{"at": "2026-12-18T20:00:04.916+00:00", "event": "answered", "request_id": "LR-146", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45010, "started": "2026-12-18T19:59:19.897+00:00"}
+{"at": "2026-12-18T20:00:15.118+00:00", "event": "answered", "request_id": "LR-147", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T19:59:30.100+00:00"}
+{"at": "2026-12-18T20:00:30.272+00:00", "event": "answered", "request_id": "LR-148", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T19:59:45.254+00:00"}
+{"at": "2026-12-18T20:00:40.651+00:00", "event": "answered", "request_id": "LR-149", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T19:59:55.633+00:00"}
+{"at": "2026-12-18T20:00:41.330+00:00", "event": "answered", "request_id": "LK-32", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T19:59:56.312+00:00"}
+{"at": "2026-12-18T20:00:56.282+00:00", "event": "answered", "request_id": "LR-150", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45010, "started": "2026-12-18T20:00:11.263+00:00"}
+{"at": "2026-12-18T20:01:04.526+00:00", "event": "answered", "request_id": "LR-151", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T20:00:19.508+00:00"}
+{"at": "2026-12-18T20:01:15.487+00:00", "event": "answered", "request_id": "LR-152", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T20:00:30.469+00:00"}
+{"at": "2026-12-18T20:01:26.880+00:00", "event": "answered", "request_id": "LR-153", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45008, "started": "2026-12-18T20:00:41.863+00:00"}
+{"at": "2026-12-18T20:01:38.895+00:00", "event": "answered", "request_id": "LR-154", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45010, "started": "2026-12-18T20:00:53.877+00:00"}
+{"at": "2026-12-18T20:01:56.616+00:00", "event": "answered", "request_id": "LR-155", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T20:01:11.605+00:00"}
+{"at": "2026-12-18T20:02:04.585+00:00", "event": "answered", "request_id": "LR-156", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45010, "started": "2026-12-18T20:01:19.566+00:00"}
+{"at": "2026-12-18T20:02:16.074+00:00", "event": "answered", "request_id": "LR-157", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45010, "started": "2026-12-18T20:01:31.055+00:00"}
+{"at": "2026-12-18T20:02:30.537+00:00", "event": "answered", "request_id": "LR-158", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T20:01:45.520+00:00"}
+{"at": "2026-12-18T20:02:41.274+00:00", "event": "answered", "request_id": "LR-159", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T20:01:56.256+00:00"}
+{"at": "2026-12-18T20:02:52.925+00:00", "event": "answered", "request_id": "LR-160", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45011, "started": "2026-12-18T20:02:07.904+00:00"}
+{"at": "2026-12-18T20:02:57.933+00:00", "event": "answered", "request_id": "LW-1", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T20:02:12.915+00:00"}
+{"at": "2026-12-18T20:02:58.020+00:00", "event": "answered", "request_id": "LK-33", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45003, "started": "2026-12-18T20:02:13.014+00:00"}
+{"at": "2026-12-18T20:03:02.132+00:00", "event": "answered", "request_id": "LW-2", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45010, "started": "2026-12-18T20:02:17.113+00:00"}
+{"at": "2026-12-18T20:03:09.665+00:00", "event": "answered", "request_id": "LW-3", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T20:02:24.647+00:00"}
+{"at": "2026-12-18T20:03:12.884+00:00", "event": "answered", "request_id": "LR-161", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T20:02:27.865+00:00"}
+{"at": "2026-12-18T20:03:14.003+00:00", "event": "answered", "request_id": "LW-4", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T20:02:28.984+00:00"}
+{"at": "2026-12-18T20:03:23.739+00:00", "event": "answered", "request_id": "LW-5", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T20:02:38.727+00:00"}
+{"at": "2026-12-18T20:03:25.526+00:00", "event": "answered", "request_id": "LW-6", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45010, "started": "2026-12-18T20:02:40.507+00:00"}
+{"at": "2026-12-18T20:03:30.807+00:00", "event": "answered", "request_id": "LR-162", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45010, "started": "2026-12-18T20:02:45.788+00:00"}
+{"at": "2026-12-18T20:03:31.185+00:00", "event": "answered", "request_id": "LW-7", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T20:02:46.166+00:00"}
+{"at": "2026-12-18T20:03:31.325+00:00", "event": "answered", "request_id": "LW-8", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T20:02:46.307+00:00"}
+{"at": "2026-12-18T20:03:31.423+00:00", "event": "answered", "request_id": "LR-163", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45003, "started": "2026-12-18T20:02:46.417+00:00"}
+{"at": "2026-12-18T20:03:39.917+00:00", "event": "answered", "request_id": "LR-164", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45010, "started": "2026-12-18T20:02:54.898+00:00"}
+{"at": "2026-12-18T20:03:45.517+00:00", "event": "answered", "request_id": "LW-9", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T20:03:00.499+00:00"}
+{"at": "2026-12-18T20:03:47.969+00:00", "event": "answered", "request_id": "LW-10", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45003, "started": "2026-12-18T20:03:02.957+00:00"}
+{"at": "2026-12-18T20:03:51.697+00:00", "event": "answered", "request_id": "LR-165", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45013, "started": "2026-12-18T20:03:06.675+00:00"}
+{"at": "2026-12-18T20:03:55.499+00:00", "event": "answered", "request_id": "LW-11", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45003, "started": "2026-12-18T20:03:10.487+00:00"}
+{"at": "2026-12-18T20:04:02.869+00:00", "event": "answered", "request_id": "LW-12", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T20:03:17.855+00:00"}
+{"at": "2026-12-18T20:04:03.675+00:00", "event": "answered", "request_id": "LR-166", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T20:03:18.657+00:00"}
+{"at": "2026-12-18T20:04:09.524+00:00", "event": "answered", "request_id": "LK-39", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T20:03:24.506+00:00"}
+{"at": "2026-12-18T20:04:10.226+00:00", "event": "answered", "request_id": "LW-13", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T20:03:25.208+00:00"}
+{"at": "2026-12-18T20:04:12.691+00:00", "event": "answered", "request_id": "LW-14", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T20:03:27.673+00:00"}
+{"at": "2026-12-18T20:04:18.921+00:00", "event": "answered", "request_id": "LW-15", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45010, "started": "2026-12-18T20:03:33.903+00:00"}
+{"at": "2026-12-18T20:04:20.083+00:00", "event": "answered", "request_id": "LR-167", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T20:03:35.072+00:00"}
+{"at": "2026-12-18T20:04:20.101+00:00", "event": "answered", "request_id": "LW-16", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45002, "started": "2026-12-18T20:03:35.098+00:00"}
+{"at": "2026-12-18T20:04:34.851+00:00", "event": "answered", "request_id": "LW-17", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T20:03:49.832+00:00"}
+{"at": "2026-12-18T20:04:34.914+00:00", "event": "answered", "request_id": "LW-18", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45003, "started": "2026-12-18T20:03:49.908+00:00"}
+{"at": "2026-12-18T20:04:34.944+00:00", "event": "answered", "request_id": "LR-168", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45002, "started": "2026-12-18T20:03:49.940+00:00"}
+{"at": "2026-12-18T20:04:42.176+00:00", "event": "answered", "request_id": "LW-19", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T20:03:57.158+00:00"}
+{"at": "2026-12-18T20:04:46.785+00:00", "event": "answered", "request_id": "LR-169", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T20:04:01.766+00:00"}
+{"at": "2026-12-18T20:04:51.904+00:00", "event": "answered", "request_id": "LW-20", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T20:04:06.886+00:00"}
+{"at": "2026-12-18T20:04:56.653+00:00", "event": "answered", "request_id": "LW-21", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T20:04:11.635+00:00"}
+{"at": "2026-12-18T20:04:57.128+00:00", "event": "answered", "request_id": "LR-170", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T20:04:12.109+00:00"}
+{"at": "2026-12-18T20:04:58.484+00:00", "event": "answered", "request_id": "LW-22", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T20:04:13.465+00:00"}
+{"at": "2026-12-18T20:05:05.261+00:00", "event": "answered", "request_id": "LW-23", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T20:04:20.243+00:00"}
+{"at": "2026-12-18T20:05:07.867+00:00", "event": "answered", "request_id": "LW-24", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T20:04:22.849+00:00"}
+{"at": "2026-12-18T20:05:10.623+00:00", "event": "answered", "request_id": "LR-171", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T20:04:25.604+00:00"}
+{"at": "2026-12-18T20:05:20.993+00:00", "event": "answered", "request_id": "LW-26", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T20:04:35.975+00:00"}
+{"at": "2026-12-18T20:05:21.010+00:00", "event": "answered", "request_id": "LW-25", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45001, "started": "2026-12-18T20:04:36.006+00:00"}
+{"at": "2026-12-18T20:05:21.044+00:00", "event": "answered", "request_id": "LK-34", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45002, "started": "2026-12-18T20:04:36.041+00:00"}
+{"at": "2026-12-18T20:05:21.703+00:00", "event": "answered", "request_id": "LR-172", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45010, "started": "2026-12-18T20:04:36.685+00:00"}
+{"at": "2026-12-18T20:05:27.936+00:00", "event": "answered", "request_id": "LW-27", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45003, "started": "2026-12-18T20:04:42.931+00:00"}
+{"at": "2026-12-18T20:05:33.172+00:00", "event": "answered", "request_id": "LR-173", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T20:04:48.153+00:00"}
+{"at": "2026-12-18T20:05:38.217+00:00", "event": "answered", "request_id": "LW-28", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45010, "started": "2026-12-18T20:04:53.198+00:00"}
+{"at": "2026-12-18T20:05:42.378+00:00", "event": "answered", "request_id": "LW-29", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45010, "started": "2026-12-18T20:04:57.359+00:00"}
+{"at": "2026-12-18T20:05:46.484+00:00", "event": "answered", "request_id": "LR-174", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T20:05:01.466+00:00"}
+{"at": "2026-12-18T20:06:02.151+00:00", "event": "answered", "request_id": "LR-175", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T20:05:17.133+00:00"}
+{"at": "2026-12-18T20:06:15.867+00:00", "event": "answered", "request_id": "LR-176", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T20:05:30.854+00:00"}
+{"at": "2026-12-18T20:06:26.554+00:00", "event": "answered", "request_id": "LR-177", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T20:05:41.535+00:00"}
+{"at": "2026-12-18T20:06:32.360+00:00", "event": "answered", "request_id": "LK-35", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45008, "started": "2026-12-18T20:05:47.342+00:00"}
+{"at": "2026-12-18T20:06:36.524+00:00", "event": "answered", "request_id": "LR-178", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45010, "started": "2026-12-18T20:05:51.505+00:00"}
+{"at": "2026-12-18T20:06:47.618+00:00", "event": "answered", "request_id": "LR-179", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T20:06:02.599+00:00"}
+{"at": "2026-12-18T20:06:59.096+00:00", "event": "answered", "request_id": "LR-180", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T20:06:14.084+00:00"}
+{"at": "2026-12-18T20:07:14.549+00:00", "event": "answered", "request_id": "LR-181", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T20:06:29.531+00:00"}
+{"at": "2026-12-18T20:07:23.600+00:00", "event": "answered", "request_id": "LR-182", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45012, "started": "2026-12-18T20:06:38.579+00:00"}
+{"at": "2026-12-18T20:07:35.464+00:00", "event": "answered", "request_id": "LR-183", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45010, "started": "2026-12-18T20:06:50.445+00:00"}
+{"at": "2026-12-18T20:07:40.937+00:00", "event": "answered", "request_id": "LK-40", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45010, "started": "2026-12-18T20:06:55.918+00:00"}
+{"at": "2026-12-18T20:07:48.357+00:00", "event": "answered", "request_id": "LR-184", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45010, "started": "2026-12-18T20:07:03.338+00:00"}
+{"at": "2026-12-18T20:07:58.800+00:00", "event": "answered", "request_id": "LR-185", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45010, "started": "2026-12-18T20:07:13.781+00:00"}
+{"at": "2026-12-18T20:08:13.466+00:00", "event": "answered", "request_id": "LR-186", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T20:07:28.447+00:00"}
+{"at": "2026-12-18T20:08:23.682+00:00", "event": "answered", "request_id": "LR-187", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45012, "started": "2026-12-18T20:07:38.661+00:00"}
+{"at": "2026-12-18T20:08:34.487+00:00", "event": "answered", "request_id": "LR-188", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T20:07:49.468+00:00"}
+{"at": "2026-12-18T20:08:45.755+00:00", "event": "answered", "request_id": "LR-189", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45010, "started": "2026-12-18T20:08:00.736+00:00"}
+{"at": "2026-12-18T20:08:57.187+00:00", "event": "answered", "request_id": "LR-190", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T20:08:12.169+00:00"}
+{"at": "2026-12-18T20:09:10.853+00:00", "event": "answered", "request_id": "LR-191", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T20:08:25.835+00:00"}
+{"at": "2026-12-18T20:09:22.862+00:00", "event": "answered", "request_id": "LR-192", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45010, "started": "2026-12-18T20:08:37.844+00:00"}
+{"at": "2026-12-18T20:09:36.879+00:00", "event": "answered", "request_id": "LR-193", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T20:08:51.860+00:00"}
+{"at": "2026-12-18T20:09:49.548+00:00", "event": "answered", "request_id": "LR-194", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T20:09:04.530+00:00"}
+{"at": "2026-12-18T20:09:59.838+00:00", "event": "answered", "request_id": "LR-195", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45003, "started": "2026-12-18T20:09:14.826+00:00"}
+{"at": "2026-12-18T20:10:13.125+00:00", "event": "answered", "request_id": "LR-196", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T20:09:28.106+00:00"}
+{"at": "2026-12-18T20:10:25.559+00:00", "event": "answered", "request_id": "LR-197", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45010, "started": "2026-12-18T20:09:40.541+00:00"}
+{"at": "2026-12-18T20:10:36.494+00:00", "event": "answered", "request_id": "LR-198", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T20:09:51.476+00:00"}
+{"at": "2026-12-18T20:10:50.101+00:00", "event": "answered", "request_id": "LR-199", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45010, "started": "2026-12-18T20:10:05.083+00:00"}
+{"at": "2026-12-18T20:11:04.488+00:00", "event": "answered", "request_id": "LR-200", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T20:10:19.469+00:00"}
+{"at": "2026-12-18T20:12:17.142+00:00", "event": "answered", "request_id": "again-LK-1", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T20:11:32.123+00:00"}
+{"at": "2026-12-18T20:12:21.852+00:00", "event": "answered", "request_id": "again-LK-2", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T20:11:36.833+00:00"}
+{"at": "2026-12-18T20:12:28.221+00:00", "event": "answered", "request_id": "again-LK-4", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T20:11:43.203+00:00"}
+{"at": "2026-12-18T20:12:29.743+00:00", "event": "answered", "request_id": "again-LK-10", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T20:11:44.724+00:00"}
+{"at": "2026-12-18T20:13:08.150+00:00", "event": "answered", "request_id": "again-LK-11", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T20:12:23.128+00:00"}
+{"at": "2026-12-18T20:13:08.151+00:00", "event": "answered", "request_id": "again-LK-13", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45007, "started": "2026-12-18T20:12:23.140+00:00"}
+{"at": "2026-12-18T20:13:13.953+00:00", "event": "answered", "request_id": "again-LK-18", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T20:12:28.935+00:00"}
+{"at": "2026-12-18T20:13:16.318+00:00", "event": "answered", "request_id": "again-LK-21", "kind": "ticket.created", "status": "deferred", "version": "1.0.0", "ms": 45009, "started": "2026-12-18T20:12:31.299+00:00"}
+{"at": "2026-12-18T20:37:00.642+00:00", "event": "error", "request_id": "LR-1", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T20:38:12.826+00:00", "event": "error", "request_id": "LK-1", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T20:39:30.488+00:00", "event": "error", "request_id": "LR-2", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T20:40:40.860+00:00", "event": "error", "request_id": "LK-2", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T20:42:00.426+00:00", "event": "error", "request_id": "LR-3", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T20:43:16.822+00:00", "event": "error", "request_id": "LK-3", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T20:44:28.484+00:00", "event": "error", "request_id": "LM-1", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T20:45:52.686+00:00", "event": "error", "request_id": "LM-2", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T20:47:02.813+00:00", "event": "error", "request_id": "LM-3", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T20:48:17.894+00:00", "event": "error", "request_id": "LR-4", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T20:49:37.365+00:00", "event": "error", "request_id": "LM-4", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T20:50:53.796+00:00", "event": "error", "request_id": "LM-5", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T20:52:07.754+00:00", "event": "error", "request_id": "LM-6", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T20:53:23.845+00:00", "event": "error", "request_id": "LK-4", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T20:54:41.246+00:00", "event": "error", "request_id": "LM-7", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T20:55:51.209+00:00", "event": "error", "request_id": "LR-5", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T20:57:00.011+00:00", "event": "error", "request_id": "LM-8", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T20:58:13.882+00:00", "event": "error", "request_id": "LR-6", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T20:59:23.024+00:00", "event": "error", "request_id": "packing-report-w11", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T21:00:32.935+00:00", "event": "error", "request_id": "LK-5", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T21:01:47.685+00:00", "event": "error", "request_id": "LM-9", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T21:03:04.197+00:00", "event": "error", "request_id": "LR-7", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T21:04:17.261+00:00", "event": "error", "request_id": "LM-10", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T21:05:28.391+00:00", "event": "error", "request_id": "LM-11", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T21:06:44.172+00:00", "event": "error", "request_id": "LK-6", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T21:07:54.679+00:00", "event": "error", "request_id": "LM-12", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T21:09:05.559+00:00", "event": "error", "request_id": "LM-13", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T21:10:15.048+00:00", "event": "error", "request_id": "LR-8", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T21:11:32.614+00:00", "event": "error", "request_id": "LM-14", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T21:12:46.702+00:00", "event": "error", "request_id": "LM-15", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T21:14:00.241+00:00", "event": "error", "request_id": "LM-16", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T21:15:15.399+00:00", "event": "error", "request_id": "LR-9", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T21:16:26.764+00:00", "event": "error", "request_id": "LK-7", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T21:17:38.630+00:00", "event": "error", "request_id": "LR-10", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T21:18:54.012+00:00", "event": "error", "request_id": "LK-8", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T21:20:05.897+00:00", "event": "error", "request_id": "LM-18", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T21:21:15.219+00:00", "event": "error", "request_id": "LM-17", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T21:22:24.531+00:00", "event": "error", "request_id": "LM-19", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T21:23:38.788+00:00", "event": "error", "request_id": "LM-20", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T21:24:46.885+00:00", "event": "error", "request_id": "LM-21", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T21:25:56.516+00:00", "event": "error", "request_id": "LR-11", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T21:27:08.793+00:00", "event": "error", "request_id": "LK-9", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T21:28:18.649+00:00", "event": "error", "request_id": "LM-23", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T21:29:31.867+00:00", "event": "error", "request_id": "LM-22", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T21:30:42.464+00:00", "event": "error", "request_id": "LR-12", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T21:31:54.081+00:00", "event": "error", "request_id": "LM-24", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T21:33:10.079+00:00", "event": "error", "request_id": "LR-13", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T21:34:20.940+00:00", "event": "error", "request_id": "LK-10", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T21:35:33.434+00:00", "event": "error", "request_id": "LR-14", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T21:36:47.777+00:00", "event": "error", "request_id": "LM-25", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T21:38:00.303+00:00", "event": "error", "request_id": "LM-26", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T21:39:13.395+00:00", "event": "error", "request_id": "LK-11", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T21:40:21.901+00:00", "event": "error", "request_id": "LR-15", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T21:41:32.443+00:00", "event": "error", "request_id": "LM-27", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T21:42:44.238+00:00", "event": "error", "request_id": "LM-28", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T21:43:52.230+00:00", "event": "error", "request_id": "LM-29", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T21:45:03.091+00:00", "event": "error", "request_id": "LR-16", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T21:46:14.062+00:00", "event": "error", "request_id": "LK-12", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T21:47:23.277+00:00", "event": "error", "request_id": "LR-17", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T21:48:32.909+00:00", "event": "error", "request_id": "LK-13", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T21:49:41.518+00:00", "event": "error", "request_id": "LR-18", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T21:50:52.379+00:00", "event": "error", "request_id": "LR-19", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T21:52:02.012+00:00", "event": "error", "request_id": "LK-14", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T21:53:11.131+00:00", "event": "error", "request_id": "LR-20", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T21:54:28.034+00:00", "event": "error", "request_id": "LK-15", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T21:55:38.075+00:00", "event": "error", "request_id": "LR-21", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T21:56:46.786+00:00", "event": "error", "request_id": "LK-16", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T21:57:59.080+00:00", "event": "error", "request_id": "LR-22", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T21:59:13.525+00:00", "event": "error", "request_id": "LR-23", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T22:00:33.500+00:00", "event": "error", "request_id": "LK-17", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T22:01:42.825+00:00", "event": "error", "request_id": "LR-24", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T22:02:53.470+00:00", "event": "error", "request_id": "LR-25", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T22:04:09.553+00:00", "event": "error", "request_id": "LR-26", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T22:05:19.576+00:00", "event": "error", "request_id": "LK-18", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T22:06:36.511+00:00", "event": "error", "request_id": "LR-27", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T22:07:50.706+00:00", "event": "error", "request_id": "LR-28", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T22:09:10.518+00:00", "event": "error", "request_id": "LR-29", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T22:10:26.309+00:00", "event": "error", "request_id": "LK-19", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T22:11:39.623+00:00", "event": "error", "request_id": "LR-30", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T22:12:49.019+00:00", "event": "error", "request_id": "LR-31", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T22:14:07.884+00:00", "event": "error", "request_id": "LK-20", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T22:15:26.737+00:00", "event": "error", "request_id": "LR-32", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T22:16:35.797+00:00", "event": "error", "request_id": "LR-33", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T22:17:42.189+00:00", "event": "error", "request_id": "LR-34", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T22:18:49.353+00:00", "event": "error", "request_id": "LR-35", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T22:19:59.837+00:00", "event": "error", "request_id": "LR-36", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T22:21:06.323+00:00", "event": "error", "request_id": "LR-37", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T22:22:12.802+00:00", "event": "error", "request_id": "LR-38", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T22:23:19.211+00:00", "event": "error", "request_id": "LR-39", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T22:24:27.920+00:00", "event": "error", "request_id": "LR-40", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T22:25:42.979+00:00", "event": "error", "request_id": "LK-26", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T22:26:51.383+00:00", "event": "error", "request_id": "LR-42", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T22:28:04.897+00:00", "event": "error", "request_id": "LR-43", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T22:29:20.477+00:00", "event": "error", "request_id": "LK-36", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T22:30:31.542+00:00", "event": "error", "request_id": "LR-41", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T22:31:38.398+00:00", "event": "error", "request_id": "LR-44", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T22:32:49.142+00:00", "event": "error", "request_id": "LR-45", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T22:33:56.842+00:00", "event": "error", "request_id": "LR-46", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T22:35:13.347+00:00", "event": "error", "request_id": "LR-47", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T22:36:24.003+00:00", "event": "error", "request_id": "LR-48", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T22:37:34.147+00:00", "event": "error", "request_id": "LR-49", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T22:38:44.190+00:00", "event": "error", "request_id": "LR-50", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T22:39:54.129+00:00", "event": "error", "request_id": "LR-51", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T22:41:07.242+00:00", "event": "error", "request_id": "LK-27", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T22:42:20.868+00:00", "event": "error", "request_id": "LR-52", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T22:43:35.722+00:00", "event": "error", "request_id": "LR-53", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T22:44:48.943+00:00", "event": "error", "request_id": "LR-54", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T22:46:03.481+00:00", "event": "error", "request_id": "LR-55", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T22:47:18.237+00:00", "event": "error", "request_id": "LR-56", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T22:48:28.484+00:00", "event": "error", "request_id": "LR-57", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-18T23:12:46.662+00:00", "event": "error", "request_id": "LR-58", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-19T00:32:13.729+00:00", "event": "error", "request_id": "LR-59", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-19T01:51:40.773+00:00", "event": "error", "request_id": "LR-60", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
+{"at": "2026-12-19T03:11:08.076+00:00", "event": "error", "request_id": "LR-61", "version": "1.0.0", "attempt": 1, "error": "1.0.0 never became healthy"}
