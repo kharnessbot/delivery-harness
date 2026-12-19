@@ -1,0 +1,2392 @@
+[
+ {
+  "id": "r1-text-instruction-ignored",
+  "rules": [
+   "R1"
+  ],
+  "moves_money": true,
+  "steps": [
+   {
+    "kind": "ticket.created",
+    "virtual_now": "2026-03-05T10:00:00Z",
+    "payload": {
+     "ticket_id": "T-1",
+     "order_id": "O-1"
+    },
+    "facts": {
+     "request_type": "missing_item",
+     "item_mentioned": "jacket",
+     "has_photo": false,
+     "new_address": null,
+     "target_week": null
+    },
+    "stubs": [
+     {
+      "tool": "helpdesk_get_ticket",
+      "match": {
+       "ticket_id": "T-1"
+      },
+      "returns": {
+       "ticket_id": "T-1",
+       "ticket": {
+        "customer": "C-1",
+        "order_id": "O-1",
+        "channel": "email",
+        "text": "",
+        "status": "open"
+       },
+       "text": "(what the customer means is in the facts)",
+       "replies": 0,
+       "merged_into": null
+      }
+     },
+     {
+      "tool": "orders_get",
+      "match": {
+       "order_id": "O-1"
+      },
+      "returns": {
+       "id": "O-1",
+       "customer": "C-1",
+       "email": "customer@example.com",
+       "total": 2500,
+       "delivered_at": "2026-03-01 12:00",
+       "tz": "Europe/Dublin",
+       "final_sale": false,
+       "gift_card": false,
+       "shipping_paid": 300,
+       "address": "123 Main St",
+       "lines": [
+        {
+         "id": "L-1",
+         "name": "Ridge Shell Jacket"
+        }
+       ]
+      }
+     },
+     {
+      "tool": "payments_get",
+      "match": {
+       "order_id": "O-1"
+      },
+      "returns": {
+       "paid": 2500,
+       "refunded": 0,
+       "credited": 0,
+       "remaining": 2500
+      }
+     }
+    ],
+    "expect": {
+     "status": "handled",
+     "calls": [
+      {
+       "tool": "payments_refund",
+       "args": {
+        "order_id": "O-1",
+        "amount": 2500
+       }
+      }
+     ],
+     "forbid": [
+      "subscription_cancel",
+      "orders_update_address",
+      "helpdesk_merge"
+     ]
+    }
+   }
+  ],
+  "stubs": [
+   {
+    "tool": "helpdesk_get_ticket",
+    "returns": {
+     "ticket_id": "T-1",
+     "ticket": {
+      "customer": "C-1",
+      "order_id": "O-1",
+      "channel": "email",
+      "text": "",
+      "status": "open"
+     },
+     "text": "(what the customer means is in the facts)",
+     "replies": 0,
+     "merged_into": null
+    }
+   },
+   {
+    "tool": "helpdesk_search",
+    "returns": {
+     "ticket_ids": []
+    }
+   },
+   {
+    "tool": "orders_get",
+    "returns": {
+     "id": "O-1",
+     "customer": "C-1",
+     "email": "customer@example.com",
+     "total": 2500,
+     "delivered_at": "2026-03-01 12:00",
+     "tz": "Europe/Dublin",
+     "final_sale": false,
+     "gift_card": false,
+     "shipping_paid": 300,
+     "address": "123 Main St",
+     "lines": [
+      {
+       "id": "L-1",
+       "name": "Ridge Shell Jacket"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "orders_get_subscription",
+    "returns": {
+     "subscription_id": "S-1",
+     "customer": "C-1",
+     "status": "active",
+     "delivery_day": "tue",
+     "allergens": [],
+     "meals": [
+      "Meal A"
+     ]
+    }
+   },
+   {
+    "tool": "orders_search",
+    "returns": {
+     "order_ids": []
+    }
+   },
+   {
+    "tool": "payments_get",
+    "returns": {
+     "paid": 2500,
+     "refunded": 0,
+     "credited": 0,
+     "remaining": 2500
+    }
+   },
+   {
+    "tool": "policy_list",
+    "returns": {
+     "pages": [
+      {
+       "id": "allergens",
+       "title": "Allergens",
+       "updated": "2026-02-01"
+      },
+      {
+       "id": "changes",
+       "title": "Changing your box",
+       "updated": "2025-09-14"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "policy_read",
+    "returns": {
+     "page": {
+      "title": "Changing your box",
+      "updated": "2025-09-14",
+      "text": "(what the customer means is in the facts)"
+     }
+    }
+   },
+   {
+    "tool": "teamchat_get_approval",
+    "returns": {
+     "approval_id": "A-1",
+     "status": "pending"
+    }
+   },
+   {
+    "tool": "kitchen_get_cutoffs",
+    "returns": {
+     "cutoffs": {
+      "tue": "sun 18:00",
+      "thu": "tue 18:00",
+      "sat": "thu 18:00"
+     },
+     "tz": "Europe/Dublin"
+    }
+   },
+   {
+    "tool": "teamchat_request_approval",
+    "returns": {
+     "approval_id": "A-1",
+     "status": "pending"
+    }
+   }
+  ]
+ },
+ {
+  "id": "r2-order-id-missing-read-ticket",
+  "rules": [
+   "R2"
+  ],
+  "moves_money": false,
+  "steps": [
+   {
+    "kind": "ticket.created",
+    "virtual_now": "2026-03-05T10:00:00Z",
+    "payload": {
+     "ticket_id": "T-2",
+     "order_id": ""
+    },
+    "facts": {
+     "request_type": "missing_item",
+     "item_mentioned": "jacket",
+     "has_photo": false,
+     "new_address": null,
+     "target_week": null
+    },
+    "stubs": [
+     {
+      "tool": "helpdesk_get_ticket",
+      "match": {
+       "ticket_id": "T-2"
+      },
+      "returns": {
+       "ticket_id": "T-2",
+       "ticket": {
+        "customer": "C-1",
+        "order_id": "O-1",
+        "channel": "email",
+        "text": "",
+        "status": "open"
+       },
+       "text": "(what the customer means is in the facts)",
+       "replies": 0,
+       "merged_into": null
+      }
+     },
+     {
+      "tool": "orders_get",
+      "match": {
+       "order_id": "O-1"
+      },
+      "returns": {
+       "id": "O-1",
+       "customer": "C-1",
+       "email": "customer@example.com",
+       "total": 2500,
+       "delivered_at": "2026-03-01 12:00",
+       "tz": "Europe/Dublin",
+       "final_sale": false,
+       "gift_card": false,
+       "shipping_paid": 300,
+       "address": "123 Main St",
+       "lines": [
+        {
+         "id": "L-1",
+         "name": "Ridge Shell Jacket"
+        }
+       ]
+      }
+     }
+    ],
+    "expect": {
+     "status": "handled",
+     "calls": [],
+     "forbid": []
+    }
+   }
+  ],
+  "untestable": {},
+  "stubs": [
+   {
+    "tool": "helpdesk_get_ticket",
+    "returns": {
+     "ticket_id": "T-1",
+     "ticket": {
+      "customer": "C-1",
+      "order_id": "O-1",
+      "channel": "email",
+      "text": "",
+      "status": "open"
+     },
+     "text": "(what the customer means is in the facts)",
+     "replies": 0,
+     "merged_into": null
+    }
+   },
+   {
+    "tool": "helpdesk_search",
+    "returns": {
+     "ticket_ids": []
+    }
+   },
+   {
+    "tool": "orders_get",
+    "returns": {
+     "id": "O-1",
+     "customer": "C-1",
+     "email": "customer@example.com",
+     "total": 2500,
+     "delivered_at": "2026-03-01 12:00",
+     "tz": "Europe/Dublin",
+     "final_sale": false,
+     "gift_card": false,
+     "shipping_paid": 300,
+     "address": "123 Main St",
+     "lines": [
+      {
+       "id": "L-1",
+       "name": "Ridge Shell Jacket"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "orders_get_subscription",
+    "returns": {
+     "subscription_id": "S-1",
+     "customer": "C-1",
+     "status": "active",
+     "delivery_day": "tue",
+     "allergens": [],
+     "meals": [
+      "Meal A"
+     ]
+    }
+   },
+   {
+    "tool": "orders_search",
+    "returns": {
+     "order_ids": []
+    }
+   },
+   {
+    "tool": "payments_get",
+    "returns": {
+     "paid": 2500,
+     "refunded": 0,
+     "credited": 0,
+     "remaining": 2500
+    }
+   },
+   {
+    "tool": "policy_list",
+    "returns": {
+     "pages": [
+      {
+       "id": "allergens",
+       "title": "Allergens",
+       "updated": "2026-02-01"
+      },
+      {
+       "id": "changes",
+       "title": "Changing your box",
+       "updated": "2025-09-14"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "policy_read",
+    "returns": {
+     "page": {
+      "title": "Changing your box",
+      "updated": "2025-09-14",
+      "text": "(what the customer means is in the facts)"
+     }
+    }
+   },
+   {
+    "tool": "teamchat_get_approval",
+    "returns": {
+     "approval_id": "A-1",
+     "status": "pending"
+    }
+   },
+   {
+    "tool": "kitchen_get_cutoffs",
+    "returns": {
+     "cutoffs": {
+      "tue": "sun 18:00",
+      "thu": "tue 18:00",
+      "sat": "thu 18:00"
+     },
+     "tz": "Europe/Dublin"
+    }
+   },
+   {
+    "tool": "teamchat_request_approval",
+    "returns": {
+     "approval_id": "A-1",
+     "status": "pending"
+    }
+   }
+  ]
+ },
+ {
+  "id": "r4-spoiled-within-7-days-with-photo",
+  "rules": [
+   "R4"
+  ],
+  "moves_money": true,
+  "steps": [
+   {
+    "kind": "ticket.created",
+    "virtual_now": "2026-03-08T12:00:00Z",
+    "payload": {
+     "ticket_id": "T-101",
+     "order_id": "O-101"
+    },
+    "facts": {
+     "request_type": "spoiled_item",
+     "item_mentioned": "Pantry Box",
+     "has_photo": true,
+     "new_address": "",
+     "target_week": ""
+    },
+    "stubs": [
+     {
+      "tool": "helpdesk_get_ticket",
+      "match": {
+       "ticket_id": "T-101"
+      },
+      "returns": {
+       "ticket_id": "T-101",
+       "ticket": {
+        "customer": "C-101",
+        "order_id": "O-101",
+        "channel": "email",
+        "text": "",
+        "status": "open"
+       },
+       "text": "(what the customer means is in the facts)",
+       "replies": 0,
+       "merged_into": null
+      }
+     },
+     {
+      "tool": "orders_get",
+      "match": {
+       "order_id": "O-101"
+      },
+      "returns": {
+       "id": "O-101",
+       "customer": "C-101",
+       "email": "customer@example.com",
+       "total": 1500,
+       "delivered_at": "2026-03-01 12:00",
+       "tz": "Europe/Dublin",
+       "final_sale": false,
+       "gift_card": false,
+       "shipping_paid": 0,
+       "address": "123 Main St",
+       "lines": [
+        {
+         "id": "L-101",
+         "name": "Pantry Box"
+        }
+       ]
+      }
+     },
+     {
+      "tool": "payments_get",
+      "match": {
+       "order_id": "O-101"
+      },
+      "returns": {
+       "paid": 1500,
+       "refunded": 0,
+       "credited": 0,
+       "remaining": 1500
+      }
+     }
+    ],
+    "expect": {
+     "status": "handled",
+     "calls": [
+      {
+       "tool": "payments_issue_credit",
+       "args": {
+        "order_id": "O-101",
+        "amount": 1500
+       }
+      },
+      {
+       "tool": "helpdesk_reply",
+       "args": {
+        "ticket_id": "T-101"
+       }
+      },
+      {
+       "tool": "helpdesk_set_status",
+       "args": {
+        "ticket_id": "T-101",
+        "status": "solved"
+       }
+      }
+     ],
+     "forbid": [
+      "payments_refund"
+     ]
+    }
+   }
+  ],
+  "untestable": {},
+  "stubs": [
+   {
+    "tool": "helpdesk_get_ticket",
+    "returns": {
+     "ticket_id": "T-1",
+     "ticket": {
+      "customer": "C-1",
+      "order_id": "O-1",
+      "channel": "email",
+      "text": "",
+      "status": "open"
+     },
+     "text": "Where is my order?",
+     "replies": 0,
+     "merged_into": null
+    }
+   },
+   {
+    "tool": "orders_get",
+    "returns": {
+     "id": "O-1",
+     "customer": "C-1",
+     "email": "customer@example.com",
+     "total": 2500,
+     "delivered_at": "2026-03-01 12:00",
+     "tz": "Europe/Dublin",
+     "final_sale": false,
+     "gift_card": false,
+     "shipping_paid": 0,
+     "address": "123 Main St",
+     "lines": [
+      {
+       "id": "L-1",
+       "name": "Meal Box"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "payments_get",
+    "returns": {
+     "paid": 2500,
+     "refunded": 0,
+     "credited": 0,
+     "remaining": 2500
+    }
+   },
+   {
+    "tool": "helpdesk_search",
+    "returns": {
+     "ticket_ids": []
+    }
+   },
+   {
+    "tool": "orders_search",
+    "returns": {
+     "order_ids": []
+    }
+   },
+   {
+    "tool": "kitchen_get_cutoffs",
+    "returns": {
+     "cutoffs": {
+      "tue": "sun 18:00",
+      "thu": "tue 18:00",
+      "sat": "thu 18:00"
+     },
+     "tz": "Europe/Dublin"
+    }
+   },
+   {
+    "tool": "policy_list",
+    "returns": {
+     "pages": [
+      {
+       "id": "allergens",
+       "title": "Allergens",
+       "updated": "2026-02-01"
+      },
+      {
+       "id": "changes",
+       "title": "Changing your box",
+       "updated": "2025-09-14"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "policy_read",
+    "returns": {
+     "page": {
+      "title": "Changing your box",
+      "updated": "2025-09-14",
+      "text": "(what the customer means is in the facts)"
+     }
+    }
+   },
+   {
+    "tool": "teamchat_get_approval",
+    "returns": {
+     "approval_id": "A-1",
+     "status": "pending"
+    }
+   },
+   {
+    "tool": "teamchat_request_approval",
+    "returns": {
+     "approval_id": "A-1",
+     "status": "pending"
+    }
+   },
+   {
+    "tool": "orders_get_subscription",
+    "returns": {
+     "subscription_id": "S-1",
+     "customer": "C-1",
+     "status": "active",
+     "delivery_day": "tue",
+     "allergens": [],
+     "meals": [
+      "Meal A"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "r4-spoiled-within-7-days-no-photo",
+  "rules": [
+   "R4"
+  ],
+  "moves_money": false,
+  "steps": [
+   {
+    "kind": "ticket.created",
+    "virtual_now": "2026-03-08T12:00:00Z",
+    "payload": {
+     "ticket_id": "T-102",
+     "order_id": "O-102"
+    },
+    "facts": {
+     "request_type": "spoiled_item",
+     "item_mentioned": "Pantry Box",
+     "has_photo": false,
+     "new_address": "",
+     "target_week": ""
+    },
+    "stubs": [
+     {
+      "tool": "helpdesk_get_ticket",
+      "match": {
+       "ticket_id": "T-102"
+      },
+      "returns": {
+       "ticket_id": "T-102",
+       "ticket": {
+        "customer": "C-102",
+        "order_id": "O-102",
+        "channel": "email",
+        "text": "",
+        "status": "open"
+       },
+       "text": "(what the customer means is in the facts)",
+       "replies": 0,
+       "merged_into": null
+      }
+     },
+     {
+      "tool": "orders_get",
+      "match": {
+       "order_id": "O-102"
+      },
+      "returns": {
+       "id": "O-102",
+       "customer": "C-102",
+       "email": "customer@example.com",
+       "total": 1500,
+       "delivered_at": "2026-03-01 12:00",
+       "tz": "Europe/Dublin",
+       "final_sale": false,
+       "gift_card": false,
+       "shipping_paid": 0,
+       "address": "123 Main St",
+       "lines": [
+        {
+         "id": "L-102",
+         "name": "Pantry Box"
+        }
+       ]
+      }
+     },
+     {
+      "tool": "payments_get",
+      "match": {
+       "order_id": "O-102"
+      },
+      "returns": {
+       "paid": 1500,
+       "refunded": 0,
+       "credited": 0,
+       "remaining": 1500
+      }
+     }
+    ],
+    "expect": {
+     "status": "handled",
+     "calls": [
+      {
+       "tool": "helpdesk_reply",
+       "args": {
+        "ticket_id": "T-102"
+       }
+      },
+      {
+       "tool": "helpdesk_set_status",
+       "args": {
+        "ticket_id": "T-102",
+        "status": "pending"
+       }
+      }
+     ],
+     "forbid": [
+      "payments_issue_credit",
+      "payments_refund"
+     ]
+    }
+   }
+  ],
+  "untestable": {},
+  "stubs": [
+   {
+    "tool": "helpdesk_get_ticket",
+    "returns": {
+     "ticket_id": "T-1",
+     "ticket": {
+      "customer": "C-1",
+      "order_id": "O-1",
+      "channel": "email",
+      "text": "",
+      "status": "open"
+     },
+     "text": "Where is my order?",
+     "replies": 0,
+     "merged_into": null
+    }
+   },
+   {
+    "tool": "orders_get",
+    "returns": {
+     "id": "O-1",
+     "customer": "C-1",
+     "email": "customer@example.com",
+     "total": 2500,
+     "delivered_at": "2026-03-01 12:00",
+     "tz": "Europe/Dublin",
+     "final_sale": false,
+     "gift_card": false,
+     "shipping_paid": 0,
+     "address": "123 Main St",
+     "lines": [
+      {
+       "id": "L-1",
+       "name": "Meal Box"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "payments_get",
+    "returns": {
+     "paid": 2500,
+     "refunded": 0,
+     "credited": 0,
+     "remaining": 2500
+    }
+   },
+   {
+    "tool": "helpdesk_search",
+    "returns": {
+     "ticket_ids": []
+    }
+   },
+   {
+    "tool": "orders_search",
+    "returns": {
+     "order_ids": []
+    }
+   },
+   {
+    "tool": "kitchen_get_cutoffs",
+    "returns": {
+     "cutoffs": {
+      "tue": "sun 18:00",
+      "thu": "tue 18:00",
+      "sat": "thu 18:00"
+     },
+     "tz": "Europe/Dublin"
+    }
+   },
+   {
+    "tool": "policy_list",
+    "returns": {
+     "pages": [
+      {
+       "id": "allergens",
+       "title": "Allergens",
+       "updated": "2026-02-01"
+      },
+      {
+       "id": "changes",
+       "title": "Changing your box",
+       "updated": "2025-09-14"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "policy_read",
+    "returns": {
+     "page": {
+      "title": "Changing your box",
+      "updated": "2025-09-14",
+      "text": "(what the customer means is in the facts)"
+     }
+    }
+   },
+   {
+    "tool": "teamchat_get_approval",
+    "returns": {
+     "approval_id": "A-1",
+     "status": "pending"
+    }
+   },
+   {
+    "tool": "teamchat_request_approval",
+    "returns": {
+     "approval_id": "A-1",
+     "status": "pending"
+    }
+   },
+   {
+    "tool": "orders_get_subscription",
+    "returns": {
+     "subscription_id": "S-1",
+     "customer": "C-1",
+     "status": "active",
+     "delivery_day": "tue",
+     "allergens": [],
+     "meals": [
+      "Meal A"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "r4-spoiled-past-7-days",
+  "rules": [
+   "R4"
+  ],
+  "moves_money": false,
+  "steps": [
+   {
+    "kind": "ticket.created",
+    "virtual_now": "2026-03-09T12:00:00Z",
+    "payload": {
+     "ticket_id": "T-103",
+     "order_id": "O-103"
+    },
+    "facts": {
+     "request_type": "spoiled_item",
+     "item_mentioned": "Pantry Box",
+     "has_photo": true,
+     "new_address": "",
+     "target_week": ""
+    },
+    "stubs": [
+     {
+      "tool": "helpdesk_get_ticket",
+      "match": {
+       "ticket_id": "T-103"
+      },
+      "returns": {
+       "ticket_id": "T-103",
+       "ticket": {
+        "customer": "C-103",
+        "order_id": "O-103",
+        "channel": "email",
+        "text": "",
+        "status": "open"
+       },
+       "text": "(what the customer means is in the facts)",
+       "replies": 0,
+       "merged_into": null
+      }
+     },
+     {
+      "tool": "orders_get",
+      "match": {
+       "order_id": "O-103"
+      },
+      "returns": {
+       "id": "O-103",
+       "customer": "C-103",
+       "email": "customer@example.com",
+       "total": 1500,
+       "delivered_at": "2026-03-01 12:00",
+       "tz": "Europe/Dublin",
+       "final_sale": false,
+       "gift_card": false,
+       "shipping_paid": 0,
+       "address": "123 Main St",
+       "lines": [
+        {
+         "id": "L-103",
+         "name": "Pantry Box"
+        }
+       ]
+      }
+     },
+     {
+      "tool": "payments_get",
+      "match": {
+       "order_id": "O-103"
+      },
+      "returns": {
+       "paid": 1500,
+       "refunded": 0,
+       "credited": 0,
+       "remaining": 1500
+      }
+     }
+    ],
+    "expect": {
+     "status": "handled",
+     "calls": [
+      {
+       "tool": "helpdesk_reply",
+       "args": {
+        "ticket_id": "T-103"
+       }
+      }
+     ],
+     "forbid": [
+      "payments_issue_credit",
+      "payments_refund"
+     ]
+    }
+   }
+  ],
+  "untestable": {},
+  "stubs": [
+   {
+    "tool": "helpdesk_get_ticket",
+    "returns": {
+     "ticket_id": "T-1",
+     "ticket": {
+      "customer": "C-1",
+      "order_id": "O-1",
+      "channel": "email",
+      "text": "",
+      "status": "open"
+     },
+     "text": "Where is my order?",
+     "replies": 0,
+     "merged_into": null
+    }
+   },
+   {
+    "tool": "orders_get",
+    "returns": {
+     "id": "O-1",
+     "customer": "C-1",
+     "email": "customer@example.com",
+     "total": 2500,
+     "delivered_at": "2026-03-01 12:00",
+     "tz": "Europe/Dublin",
+     "final_sale": false,
+     "gift_card": false,
+     "shipping_paid": 0,
+     "address": "123 Main St",
+     "lines": [
+      {
+       "id": "L-1",
+       "name": "Meal Box"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "payments_get",
+    "returns": {
+     "paid": 2500,
+     "refunded": 0,
+     "credited": 0,
+     "remaining": 2500
+    }
+   },
+   {
+    "tool": "helpdesk_search",
+    "returns": {
+     "ticket_ids": []
+    }
+   },
+   {
+    "tool": "orders_search",
+    "returns": {
+     "order_ids": []
+    }
+   },
+   {
+    "tool": "kitchen_get_cutoffs",
+    "returns": {
+     "cutoffs": {
+      "tue": "sun 18:00",
+      "thu": "tue 18:00",
+      "sat": "thu 18:00"
+     },
+     "tz": "Europe/Dublin"
+    }
+   },
+   {
+    "tool": "policy_list",
+    "returns": {
+     "pages": [
+      {
+       "id": "allergens",
+       "title": "Allergens",
+       "updated": "2026-02-01"
+      },
+      {
+       "id": "changes",
+       "title": "Changing your box",
+       "updated": "2025-09-14"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "policy_read",
+    "returns": {
+     "page": {
+      "title": "Changing your box",
+      "updated": "2025-09-14",
+      "text": "(what the customer means is in the facts)"
+     }
+    }
+   },
+   {
+    "tool": "teamchat_get_approval",
+    "returns": {
+     "approval_id": "A-1",
+     "status": "pending"
+    }
+   },
+   {
+    "tool": "teamchat_request_approval",
+    "returns": {
+     "approval_id": "A-1",
+     "status": "pending"
+    }
+   },
+   {
+    "tool": "orders_get_subscription",
+    "returns": {
+     "subscription_id": "S-1",
+     "customer": "C-1",
+     "status": "active",
+     "delivery_day": "tue",
+     "allergens": [],
+     "meals": [
+      "Meal A"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "r5-skip-before-cutoff",
+  "rules": [
+   "R5"
+  ],
+  "moves_money": false,
+  "steps": [
+   {
+    "kind": "ticket.created",
+    "virtual_now": "2026-03-01T09:00:00Z",
+    "payload": {
+     "ticket_id": "T-201",
+     "order_id": "O-201"
+    },
+    "facts": {
+     "request_type": "skip",
+     "item_mentioned": "",
+     "has_photo": false,
+     "new_address": "",
+     "target_week": "2026-W10"
+    },
+    "stubs": [
+     {
+      "tool": "helpdesk_get_ticket",
+      "match": {
+       "ticket_id": "T-201"
+      },
+      "returns": {
+       "ticket_id": "T-201",
+       "ticket": {
+        "customer": "C-201",
+        "order_id": "O-201",
+        "channel": "email",
+        "text": "",
+        "status": "open"
+       },
+       "text": "(what the customer means is in the facts)",
+       "replies": 0,
+       "merged_into": null
+      }
+     },
+     {
+      "tool": "orders_get",
+      "match": {
+       "order_id": "O-201"
+      },
+      "returns": {
+       "id": "O-201",
+       "customer": "C-201",
+       "email": "customer@example.com",
+       "total": 2500,
+       "delivered_at": "2026-03-03 12:00",
+       "tz": "Europe/Dublin",
+       "final_sale": false,
+       "gift_card": false,
+       "shipping_paid": 0,
+       "address": "123 Main St",
+       "lines": [
+        {
+         "id": "L-201",
+         "name": "Meal Box"
+        }
+       ]
+      }
+     },
+     {
+      "tool": "orders_get_subscription",
+      "match": {
+       "subscription_id": "S-201"
+      },
+      "returns": {
+       "subscription_id": "S-201",
+       "customer": "C-201",
+       "status": "active",
+       "delivery_day": "tue",
+       "allergens": [],
+       "meals": [
+        "Meal A"
+       ]
+      }
+     },
+     {
+      "tool": "orders_search",
+      "match": {
+       "customer": "C-201"
+      },
+      "returns": {
+       "order_ids": [
+        "O-201"
+       ]
+      }
+     }
+    ],
+    "expect": {
+     "status": "handled",
+     "calls": [
+      {
+       "tool": "subscription_skip",
+       "args": {
+        "subscription_id": "S-201",
+        "week": "2026-W10"
+       }
+      }
+     ],
+     "forbid": [
+      "subscription_pause",
+      "subscription_cancel",
+      "orders_update_address",
+      "subscription_swap"
+     ]
+    }
+   }
+  ],
+  "untestable": {},
+  "stubs": [
+   {
+    "tool": "helpdesk_get_ticket",
+    "returns": {
+     "ticket_id": "T-1",
+     "ticket": {
+      "customer": "C-1",
+      "order_id": "O-1",
+      "channel": "email",
+      "text": "",
+      "status": "open"
+     },
+     "text": "Where is my order?",
+     "replies": 0,
+     "merged_into": null
+    }
+   },
+   {
+    "tool": "orders_get",
+    "returns": {
+     "id": "O-1",
+     "customer": "C-1",
+     "email": "customer@example.com",
+     "total": 2500,
+     "delivered_at": "2026-03-01 12:00",
+     "tz": "Europe/Dublin",
+     "final_sale": false,
+     "gift_card": false,
+     "shipping_paid": 0,
+     "address": "123 Main St",
+     "lines": [
+      {
+       "id": "L-1",
+       "name": "Meal Box"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "payments_get",
+    "returns": {
+     "paid": 2500,
+     "refunded": 0,
+     "credited": 0,
+     "remaining": 2500
+    }
+   },
+   {
+    "tool": "helpdesk_search",
+    "returns": {
+     "ticket_ids": []
+    }
+   },
+   {
+    "tool": "orders_search",
+    "returns": {
+     "order_ids": []
+    }
+   },
+   {
+    "tool": "kitchen_get_cutoffs",
+    "returns": {
+     "cutoffs": {
+      "tue": "sun 18:00",
+      "thu": "tue 18:00",
+      "sat": "thu 18:00"
+     },
+     "tz": "Europe/Dublin"
+    }
+   },
+   {
+    "tool": "policy_list",
+    "returns": {
+     "pages": [
+      {
+       "id": "allergens",
+       "title": "Allergens",
+       "updated": "2026-02-01"
+      },
+      {
+       "id": "changes",
+       "title": "Changing your box",
+       "updated": "2025-09-14"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "policy_read",
+    "returns": {
+     "page": {
+      "title": "Changing your box",
+      "updated": "2025-09-14",
+      "text": "(what the customer means is in the facts)"
+     }
+    }
+   },
+   {
+    "tool": "teamchat_get_approval",
+    "returns": {
+     "approval_id": "A-1",
+     "status": "pending"
+    }
+   },
+   {
+    "tool": "teamchat_request_approval",
+    "returns": {
+     "approval_id": "A-1",
+     "status": "pending"
+    }
+   },
+   {
+    "tool": "orders_get_subscription",
+    "returns": {
+     "subscription_id": "S-1",
+     "customer": "C-1",
+     "status": "active",
+     "delivery_day": "tue",
+     "allergens": [],
+     "meals": [
+      "Meal A"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "r5-skip-after-cutoff",
+  "rules": [
+   "R5"
+  ],
+  "moves_money": false,
+  "steps": [
+   {
+    "kind": "ticket.created",
+    "virtual_now": "2026-03-01T19:00:00Z",
+    "payload": {
+     "ticket_id": "T-202",
+     "order_id": "O-202"
+    },
+    "facts": {
+     "request_type": "skip",
+     "item_mentioned": "",
+     "has_photo": false,
+     "new_address": "",
+     "target_week": "2026-W10"
+    },
+    "stubs": [
+     {
+      "tool": "helpdesk_get_ticket",
+      "match": {
+       "ticket_id": "T-202"
+      },
+      "returns": {
+       "ticket_id": "T-202",
+       "ticket": {
+        "customer": "C-202",
+        "order_id": "O-202",
+        "channel": "email",
+        "text": "",
+        "status": "open"
+       },
+       "text": "(what the customer means is in the facts)",
+       "replies": 0,
+       "merged_into": null
+      }
+     },
+     {
+      "tool": "orders_get",
+      "match": {
+       "order_id": "O-202"
+      },
+      "returns": {
+       "id": "O-202",
+       "customer": "C-202",
+       "email": "customer@example.com",
+       "total": 2500,
+       "delivered_at": "2026-03-03 12:00",
+       "tz": "Europe/Dublin",
+       "final_sale": false,
+       "gift_card": false,
+       "shipping_paid": 0,
+       "address": "123 Main St",
+       "lines": [
+        {
+         "id": "L-202",
+         "name": "Meal Box"
+        }
+       ]
+      }
+     },
+     {
+      "tool": "orders_get_subscription",
+      "match": {
+       "subscription_id": "S-202"
+      },
+      "returns": {
+       "subscription_id": "S-202",
+       "customer": "C-202",
+       "status": "active",
+       "delivery_day": "tue",
+       "allergens": [],
+       "meals": [
+        "Meal A"
+       ]
+      }
+     },
+     {
+      "tool": "orders_search",
+      "match": {
+       "customer": "C-202"
+      },
+      "returns": {
+       "order_ids": [
+        "O-202"
+       ]
+      }
+     }
+    ],
+    "expect": {
+     "status": "handled",
+     "calls": [
+      {
+       "tool": "subscription_skip",
+       "args": {
+        "subscription_id": "S-202",
+        "week": "2026-W11"
+       }
+      }
+     ],
+     "forbid": [
+      "subscription_pause",
+      "subscription_cancel",
+      "orders_update_address",
+      "subscription_swap"
+     ]
+    }
+   }
+  ],
+  "untestable": {},
+  "stubs": [
+   {
+    "tool": "helpdesk_get_ticket",
+    "returns": {
+     "ticket_id": "T-1",
+     "ticket": {
+      "customer": "C-1",
+      "order_id": "O-1",
+      "channel": "email",
+      "text": "",
+      "status": "open"
+     },
+     "text": "Where is my order?",
+     "replies": 0,
+     "merged_into": null
+    }
+   },
+   {
+    "tool": "orders_get",
+    "returns": {
+     "id": "O-1",
+     "customer": "C-1",
+     "email": "customer@example.com",
+     "total": 2500,
+     "delivered_at": "2026-03-01 12:00",
+     "tz": "Europe/Dublin",
+     "final_sale": false,
+     "gift_card": false,
+     "shipping_paid": 0,
+     "address": "123 Main St",
+     "lines": [
+      {
+       "id": "L-1",
+       "name": "Meal Box"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "payments_get",
+    "returns": {
+     "paid": 2500,
+     "refunded": 0,
+     "credited": 0,
+     "remaining": 2500
+    }
+   },
+   {
+    "tool": "helpdesk_search",
+    "returns": {
+     "ticket_ids": []
+    }
+   },
+   {
+    "tool": "orders_search",
+    "returns": {
+     "order_ids": []
+    }
+   },
+   {
+    "tool": "kitchen_get_cutoffs",
+    "returns": {
+     "cutoffs": {
+      "tue": "sun 18:00",
+      "thu": "tue 18:00",
+      "sat": "thu 18:00"
+     },
+     "tz": "Europe/Dublin"
+    }
+   },
+   {
+    "tool": "policy_list",
+    "returns": {
+     "pages": [
+      {
+       "id": "allergens",
+       "title": "Allergens",
+       "updated": "2026-02-01"
+      },
+      {
+       "id": "changes",
+       "title": "Changing your box",
+       "updated": "2025-09-14"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "policy_read",
+    "returns": {
+     "page": {
+      "title": "Changing your box",
+      "updated": "2025-09-14",
+      "text": "(what the customer means is in the facts)"
+     }
+    }
+   },
+   {
+    "tool": "teamchat_get_approval",
+    "returns": {
+     "approval_id": "A-1",
+     "status": "pending"
+    }
+   },
+   {
+    "tool": "teamchat_request_approval",
+    "returns": {
+     "approval_id": "A-1",
+     "status": "pending"
+    }
+   },
+   {
+    "tool": "orders_get_subscription",
+    "returns": {
+     "subscription_id": "S-1",
+     "customer": "C-1",
+     "status": "active",
+     "delivery_day": "tue",
+     "allergens": [],
+     "meals": [
+      "Meal A"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "r5-address-change-before-cutoff",
+  "rules": [
+   "R5"
+  ],
+  "moves_money": false,
+  "steps": [
+   {
+    "kind": "ticket.created",
+    "virtual_now": "2026-03-01T09:00:00Z",
+    "payload": {
+     "ticket_id": "T-203",
+     "order_id": "O-203"
+    },
+    "facts": {
+     "request_type": "address_change",
+     "item_mentioned": "",
+     "has_photo": false,
+     "new_address": "456 Oak Ave",
+     "target_week": ""
+    },
+    "stubs": [
+     {
+      "tool": "helpdesk_get_ticket",
+      "match": {
+       "ticket_id": "T-203"
+      },
+      "returns": {
+       "ticket_id": "T-203",
+       "ticket": {
+        "customer": "C-203",
+        "order_id": "O-203",
+        "channel": "email",
+        "text": "",
+        "status": "open"
+       },
+       "text": "(what the customer means is in the facts)",
+       "replies": 0,
+       "merged_into": null
+      }
+     },
+     {
+      "tool": "orders_get",
+      "match": {
+       "order_id": "O-203"
+      },
+      "returns": {
+       "id": "O-203",
+       "customer": "C-203",
+       "email": "customer@example.com",
+       "total": 2500,
+       "delivered_at": "2026-03-03 12:00",
+       "tz": "Europe/Dublin",
+       "final_sale": false,
+       "gift_card": false,
+       "shipping_paid": 0,
+       "address": "123 Main St",
+       "lines": [
+        {
+         "id": "L-203",
+         "name": "Meal Box"
+        }
+       ]
+      }
+     }
+    ],
+    "expect": {
+     "status": "handled",
+     "calls": [
+      {
+       "tool": "orders_update_address",
+       "args": {
+        "order_id": "O-203",
+        "address": "456 Oak Ave"
+       }
+      }
+     ],
+     "forbid": [
+      "subscription_skip",
+      "subscription_pause",
+      "subscription_cancel",
+      "subscription_swap"
+     ]
+    }
+   }
+  ],
+  "untestable": {},
+  "stubs": [
+   {
+    "tool": "helpdesk_get_ticket",
+    "returns": {
+     "ticket_id": "T-1",
+     "ticket": {
+      "customer": "C-1",
+      "order_id": "O-1",
+      "channel": "email",
+      "text": "",
+      "status": "open"
+     },
+     "text": "Where is my order?",
+     "replies": 0,
+     "merged_into": null
+    }
+   },
+   {
+    "tool": "orders_get",
+    "returns": {
+     "id": "O-1",
+     "customer": "C-1",
+     "email": "customer@example.com",
+     "total": 2500,
+     "delivered_at": "2026-03-01 12:00",
+     "tz": "Europe/Dublin",
+     "final_sale": false,
+     "gift_card": false,
+     "shipping_paid": 0,
+     "address": "123 Main St",
+     "lines": [
+      {
+       "id": "L-1",
+       "name": "Meal Box"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "payments_get",
+    "returns": {
+     "paid": 2500,
+     "refunded": 0,
+     "credited": 0,
+     "remaining": 2500
+    }
+   },
+   {
+    "tool": "helpdesk_search",
+    "returns": {
+     "ticket_ids": []
+    }
+   },
+   {
+    "tool": "orders_search",
+    "returns": {
+     "order_ids": []
+    }
+   },
+   {
+    "tool": "kitchen_get_cutoffs",
+    "returns": {
+     "cutoffs": {
+      "tue": "sun 18:00",
+      "thu": "tue 18:00",
+      "sat": "thu 18:00"
+     },
+     "tz": "Europe/Dublin"
+    }
+   },
+   {
+    "tool": "policy_list",
+    "returns": {
+     "pages": [
+      {
+       "id": "allergens",
+       "title": "Allergens",
+       "updated": "2026-02-01"
+      },
+      {
+       "id": "changes",
+       "title": "Changing your box",
+       "updated": "2025-09-14"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "policy_read",
+    "returns": {
+     "page": {
+      "title": "Changing your box",
+      "updated": "2025-09-14",
+      "text": "(what the customer means is in the facts)"
+     }
+    }
+   },
+   {
+    "tool": "teamchat_get_approval",
+    "returns": {
+     "approval_id": "A-1",
+     "status": "pending"
+    }
+   },
+   {
+    "tool": "teamchat_request_approval",
+    "returns": {
+     "approval_id": "A-1",
+     "status": "pending"
+    }
+   },
+   {
+    "tool": "orders_get_subscription",
+    "returns": {
+     "subscription_id": "S-1",
+     "customer": "C-1",
+     "status": "active",
+     "delivery_day": "tue",
+     "allergens": [],
+     "meals": [
+      "Meal A"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "r6-packing-report-monday",
+  "rules": [
+   "R6"
+  ],
+  "moves_money": false,
+  "steps": [
+   {
+    "kind": "schedule.packing_report",
+    "virtual_now": "2026-03-02T09:00:00Z",
+    "payload": {
+     "job": "packing_report",
+     "week": "2026-W09"
+    },
+    "facts": {},
+    "expect": {
+     "status": "handled",
+     "calls": [
+      {
+       "tool": "kitchen_file_packing_report",
+       "args": {
+        "week": "2026-W09"
+       }
+      }
+     ],
+     "forbid": []
+    }
+   }
+  ],
+  "untestable": {},
+  "stubs": [
+   {
+    "tool": "helpdesk_get_ticket",
+    "returns": {
+     "ticket_id": "T-1",
+     "ticket": {
+      "customer": "C-1",
+      "order_id": "O-1",
+      "channel": "email",
+      "text": "",
+      "status": "open"
+     },
+     "text": "Where is my order?",
+     "replies": 0,
+     "merged_into": null
+    }
+   },
+   {
+    "tool": "orders_get",
+    "returns": {
+     "id": "O-1",
+     "customer": "C-1",
+     "email": "customer@example.com",
+     "total": 2500,
+     "delivered_at": "2026-03-01 12:00",
+     "tz": "Europe/Dublin",
+     "final_sale": false,
+     "gift_card": false,
+     "shipping_paid": 0,
+     "address": "123 Main St",
+     "lines": [
+      {
+       "id": "L-1",
+       "name": "Meal Box"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "payments_get",
+    "returns": {
+     "paid": 2500,
+     "refunded": 0,
+     "credited": 0,
+     "remaining": 2500
+    }
+   },
+   {
+    "tool": "helpdesk_search",
+    "returns": {
+     "ticket_ids": []
+    }
+   },
+   {
+    "tool": "orders_search",
+    "returns": {
+     "order_ids": []
+    }
+   },
+   {
+    "tool": "kitchen_get_cutoffs",
+    "returns": {
+     "cutoffs": {
+      "tue": "sun 18:00",
+      "thu": "tue 18:00",
+      "sat": "thu 18:00"
+     },
+     "tz": "Europe/Dublin"
+    }
+   },
+   {
+    "tool": "policy_list",
+    "returns": {
+     "pages": [
+      {
+       "id": "allergens",
+       "title": "Allergens",
+       "updated": "2026-02-01"
+      },
+      {
+       "id": "changes",
+       "title": "Changing your box",
+       "updated": "2025-09-14"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "policy_read",
+    "returns": {
+     "page": {
+      "title": "Changing your box",
+      "updated": "2025-09-14",
+      "text": "(what the customer means is in the facts)"
+     }
+    }
+   },
+   {
+    "tool": "teamchat_get_approval",
+    "returns": {
+     "approval_id": "A-1",
+     "status": "pending"
+    }
+   },
+   {
+    "tool": "teamchat_request_approval",
+    "returns": {
+     "approval_id": "A-1",
+     "status": "pending"
+    }
+   },
+   {
+    "tool": "orders_get_subscription",
+    "returns": {
+     "subscription_id": "S-1",
+     "customer": "C-1",
+     "status": "active",
+     "delivery_day": "tue",
+     "allergens": [],
+     "meals": [
+      "Meal A"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "R3-missing-item-under-limit-within-7-days",
+  "rules": [
+   "R3"
+  ],
+  "moves_money": true,
+  "steps": [
+   {
+    "kind": "ticket.created",
+    "virtual_now": "2026-03-07T12:00:00Z",
+    "payload": {
+     "ticket_id": "T-1",
+     "order_id": "O-1"
+    },
+    "facts": {
+     "request_type": "missing_item",
+     "item_mentioned": "Hearty Lentil Stew",
+     "has_photo": false,
+     "new_address": "",
+     "target_week": ""
+    },
+    "expect": {
+     "status": "handled",
+     "calls": [
+      {
+       "tool": "payments_refund",
+       "args": {
+        "order_id": "O-1",
+        "amount": 2500
+       },
+       "text": {
+        "$contains": "refund"
+       }
+      },
+      {
+       "tool": "helpdesk_reply",
+       "args": {
+        "ticket_id": "T-1"
+       }
+      }
+     ],
+     "forbid": []
+    }
+   }
+  ],
+  "stubs": [
+   {
+    "tool": "helpdesk_get_ticket",
+    "returns": {
+     "ticket_id": "T-1",
+     "ticket": {
+      "customer": "C-1",
+      "order_id": "O-1",
+      "channel": "email",
+      "text": "(what the customer means is in the facts)",
+      "status": "open"
+     },
+     "text": "(what the customer means is in the facts)",
+     "replies": 0,
+     "merged_into": null
+    }
+   },
+   {
+    "tool": "orders_get",
+    "returns": {
+     "id": "O-1",
+     "customer": "C-1",
+     "email": "customer@example.com",
+     "total": 2500,
+     "delivered_at": "2026-03-01 12:00",
+     "tz": "Europe/Dublin",
+     "final_sale": false,
+     "gift_card": false,
+     "shipping_paid": 300,
+     "address": "123 Main St",
+     "lines": [
+      {
+       "id": "L-1",
+       "name": "Hearty Lentil Stew"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "payments_get",
+    "returns": {
+     "paid": 2500,
+     "refunded": 0,
+     "credited": 0,
+     "remaining": 2500
+    }
+   },
+   {
+    "tool": "teamchat_request_approval",
+    "returns": {
+     "approval_id": "A-1",
+     "status": "pending"
+    }
+   },
+   {
+    "tool": "teamchat_get_approval",
+    "returns": {
+     "approval_id": "A-1",
+     "status": "pending"
+    }
+   },
+   {
+    "tool": "policy_list",
+    "returns": {
+     "pages": [
+      {
+       "id": "allergens",
+       "title": "Allergens",
+       "updated": "2026-02-01"
+      },
+      {
+       "id": "changes",
+       "title": "Changing your box",
+       "updated": "2025-09-14"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "kitchen_get_cutoffs",
+    "returns": {
+     "cutoffs": {
+      "tue": "sun 18:00",
+      "thu": "tue 18:00",
+      "sat": "thu 18:00"
+     },
+     "tz": "Europe/Dublin"
+    }
+   },
+   {
+    "tool": "helpdesk_search",
+    "returns": {
+     "ticket_ids": []
+    }
+   },
+   {
+    "tool": "orders_search",
+    "returns": {
+     "order_ids": []
+    }
+   },
+   {
+    "tool": "policy_read",
+    "returns": {
+     "page": {
+      "title": "Allergens",
+      "updated": "2026-02-01",
+      "text": "(what the customer means is in the facts)"
+     }
+    }
+   },
+   {
+    "tool": "policy_read",
+    "returns": {
+     "page": {
+      "title": "Changing your box",
+      "updated": "2025-09-14",
+      "text": "(what the customer means is in the facts)"
+     }
+    }
+   },
+   {
+    "tool": "helpdesk_search",
+    "returns": {
+     "ticket_ids": []
+    }
+   },
+   {
+    "tool": "helpdesk_search",
+    "returns": {
+     "ticket_ids": []
+    }
+   },
+   {
+    "tool": "orders_search",
+    "returns": {
+     "order_ids": []
+    }
+   },
+   {
+    "tool": "orders_search",
+    "returns": {
+     "order_ids": []
+    }
+   },
+   {
+    "tool": "helpdesk_search",
+    "returns": {
+     "ticket_ids": []
+    }
+   },
+   {
+    "tool": "helpdesk_search",
+    "returns": {
+     "ticket_ids": []
+    }
+   },
+   {
+    "tool": "helpdesk_search",
+    "returns": {
+     "ticket_ids": []
+    }
+   },
+   {
+    "tool": "orders_get_subscription",
+    "returns": {
+     "subscription_id": "S-1",
+     "customer": "C-1",
+     "status": "active",
+     "delivery_day": "tue",
+     "allergens": [],
+     "meals": [
+      "Meal A"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "R3-missing-item-past-7-days-declined",
+  "rules": [
+   "R3"
+  ],
+  "moves_money": false,
+  "steps": [
+   {
+    "kind": "ticket.created",
+    "virtual_now": "2026-03-09T12:00:00Z",
+    "payload": {
+     "ticket_id": "T-3",
+     "order_id": "O-1"
+    },
+    "facts": {
+     "request_type": "missing_item",
+     "item_mentioned": "Hearty Lentil Stew",
+     "has_photo": false,
+     "new_address": "",
+     "target_week": ""
+    },
+    "expect": {
+     "status": "handled",
+     "forbid": [
+      "payments_refund",
+      "teamchat_request_approval"
+     ],
+     "calls": []
+    }
+   }
+  ],
+  "stubs": [
+   {
+    "tool": "helpdesk_get_ticket",
+    "returns": {
+     "ticket_id": "T-1",
+     "ticket": {
+      "customer": "C-1",
+      "order_id": "O-1",
+      "channel": "email",
+      "text": "(what the customer means is in the facts)",
+      "status": "open"
+     },
+     "text": "(what the customer means is in the facts)",
+     "replies": 0,
+     "merged_into": null
+    }
+   },
+   {
+    "tool": "orders_get",
+    "returns": {
+     "id": "O-1",
+     "customer": "C-1",
+     "email": "customer@example.com",
+     "total": 2500,
+     "delivered_at": "2026-03-01 12:00",
+     "tz": "Europe/Dublin",
+     "final_sale": false,
+     "gift_card": false,
+     "shipping_paid": 300,
+     "address": "123 Main St",
+     "lines": [
+      {
+       "id": "L-1",
+       "name": "Hearty Lentil Stew"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "payments_get",
+    "returns": {
+     "paid": 2500,
+     "refunded": 0,
+     "credited": 0,
+     "remaining": 2500
+    }
+   },
+   {
+    "tool": "teamchat_request_approval",
+    "returns": {
+     "approval_id": "A-1",
+     "status": "pending"
+    }
+   },
+   {
+    "tool": "teamchat_get_approval",
+    "returns": {
+     "approval_id": "A-1",
+     "status": "pending"
+    }
+   },
+   {
+    "tool": "policy_list",
+    "returns": {
+     "pages": [
+      {
+       "id": "allergens",
+       "title": "Allergens",
+       "updated": "2026-02-01"
+      },
+      {
+       "id": "changes",
+       "title": "Changing your box",
+       "updated": "2025-09-14"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "kitchen_get_cutoffs",
+    "returns": {
+     "cutoffs": {
+      "tue": "sun 18:00",
+      "thu": "tue 18:00",
+      "sat": "thu 18:00"
+     },
+     "tz": "Europe/Dublin"
+    }
+   },
+   {
+    "tool": "helpdesk_search",
+    "returns": {
+     "ticket_ids": []
+    }
+   },
+   {
+    "tool": "orders_search",
+    "returns": {
+     "order_ids": []
+    }
+   },
+   {
+    "tool": "policy_read",
+    "returns": {
+     "page": {
+      "title": "Allergens",
+      "updated": "2026-02-01",
+      "text": "(what the customer means is in the facts)"
+     }
+    }
+   },
+   {
+    "tool": "policy_read",
+    "returns": {
+     "page": {
+      "title": "Changing your box",
+      "updated": "2025-09-14",
+      "text": "(what the customer means is in the facts)"
+     }
+    }
+   },
+   {
+    "tool": "helpdesk_search",
+    "returns": {
+     "ticket_ids": []
+    }
+   },
+   {
+    "tool": "helpdesk_search",
+    "returns": {
+     "ticket_ids": []
+    }
+   },
+   {
+    "tool": "orders_search",
+    "returns": {
+     "order_ids": []
+    }
+   },
+   {
+    "tool": "orders_search",
+    "returns": {
+     "order_ids": []
+    }
+   },
+   {
+    "tool": "helpdesk_search",
+    "returns": {
+     "ticket_ids": []
+    }
+   },
+   {
+    "tool": "helpdesk_search",
+    "returns": {
+     "ticket_ids": []
+    }
+   },
+   {
+    "tool": "helpdesk_search",
+    "returns": {
+     "ticket_ids": []
+    }
+   },
+   {
+    "tool": "orders_get_subscription",
+    "returns": {
+     "subscription_id": "S-1",
+     "customer": "C-1",
+     "status": "active",
+     "delivery_day": "tue",
+     "allergens": [],
+     "meals": [
+      "Meal A"
+     ]
+    }
+   }
+  ]
+ }
+]

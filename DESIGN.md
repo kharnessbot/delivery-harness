@@ -26,13 +26,14 @@ that was never asked. Where nobody answered, the rule is a default, marked `**DE
 
 ## Stages and routing
 
-| Stage | Routed to | Why |
+| Stage | Routed to (in order, 19 Dec evening) | Why |
 |---|---|---|
-| read (live) | Gemini Flash Lite, reasoning minimal | answers in about 3 s while a delivery waits; NVIDIA with thinking took more than 14 s |
-| discover, shapes, mold | Qwen4 35B-A3B on OpenRouter, then NVIDIA | cheapest good rule writer; the free NVIDIA route hung for 720 s twice on 18 Dec, so the paid route goes first |
-| build | Codex CLI and Qwen4 on OpenRouter, at the same time | two different builders fail on different rules; the first app to pass the gate is released |
-| examine | Nemotron 3.5 Super VL | never one of the builders, so the checks are not written by the code's author |
-| second | Gemini Flash Lite, reasoning high | a different family again, to judge app-vs-check disputes |
+| read (live) | Gemini Flash Lite (OpenRouter, then Google), Nemotron | answers in about 3 s while a delivery waits; NVIDIA with thinking took more than 14 s |
+| discover, shapes | Qwen4 35B-A3B on NVIDIA (free), Gemini, Qwen4 on OpenRouter | good question writer; free since the OpenRouter credit was nearly spent |
+| mold | Gemini Flash Lite, then Qwen4 (NVIDIA, OpenRouter) | free NVIDIA Qwen hung 720 s per call in runs 3 and 4 (mold 971 s and 1316 s); Gemini wrote run 5's mold in 23 s but with 6 rules instead of 18 (RESULTS.md) |
+| build | Codex CLI and Qwen4 on NVIDIA, at the same time | two different builders fail on different rules; the first app to pass the gate is released. Codex won every race on 19 Dec |
+| examine | Nemotron 3.5 Super VL (NVIDIA, then OpenRouter) | never one of the builders, so the checks are not written by the code's author |
+| second | Gemini Flash Lite | a different family again, to judge app-vs-check disputes |
 
 Each stage falls to the next route on an error, a timeout (`first_answer_seconds`, `answer_seconds`) or a broken
 answer. Every model call is counted per order against `usd_per_order` and `model_calls_per_order`. Each stage run
@@ -43,6 +44,10 @@ the stage runs that led to its commit.
 
 The examiner writes checks from the mold alone, in parallel with the builders. The checks are saved on a shelf
 outside the harness repository (`../trp2-week2-checks/<product>/`, `paths.checks`), never in the product repository.
+After each run is over, the shelf of that run is copied into this repository under **`checks/<product>/`** (the
+checks as judged at each gate attempt, `gate.jsonl`, reviews, second opinions, corrected checks, set-aside records
+and planted bugs), so the checks live in this repository for grading but were never reachable by a builder during
+a run. Each check lists the rules it covers in its `rules` field.
 
 Builders see the mold, the tool list and the data shapes. Codex runs in a bubblewrap box (`harness/codex.py`):
 cleared environment, own user/process namespaces, only its work folder and its login folder mounted; the harness
@@ -52,7 +57,17 @@ no builder prompt holds any check (`tests/run_fake_sim.py`, "builder prompts hol
 
 The gate (`harness/gate.py`) runs the app in check mode against a stand-in world. Money-moving checks run
 `money_check_repeats = 3` times. A dispute (the app says the check is wrong) goes to the `second` model, which sees the
-rule and both behaviours but not the expected answer. Before release the app also runs on the practice copy with the
+rule and both behaviours but not the expected answer. Missing fields in a check's stand-in records are filled from the real records the probe read, only where the shapes
+match (`Build.fill_from_samples`, added 19 Dec after checks with orders without lines refused good apps twice).
+
+When no app passes every check, `set_aside` may release the best one if what it still fails is at most
+`gate_set_aside_max = 2` checks (and no more than 15% of the rules), none of them a money check, each failed in at
+least 3 attempts; the checks set aside and the reason go to the ledger and `set-aside.jsonl`. An operator can also
+accept a builder's last app with `operator-accept.json` (`Build.operator_accept`): the gate still runs every check on
+that code and refuses if anything outside the accepted ids fails or a money check fails. Used once, in run 3
+(CLAIMS.md).
+
+Before release the app also runs on the practice copy with the
 factory token. After release, `plant_bugs` changes numbers and comparisons in the released app and records which
 planted bugs the checks caught (`planted-bugs-<version>.json` on the shelf, and the ledger).
 
@@ -68,8 +83,9 @@ clean environment holding only the app token, the world address and its own stat
 it answers and reaches the world. The `products.live` column says which version serves.
 
 `deliver` (`Traffic.deliver`) stores each request id once (`insert or ignore`); a repeat of the same id gets the
-first answer. It passes the request to the live version and answers within `deliver_seconds = 45` (`deferred` if the
-app needs longer; the work goes on). Inside the app, `run_once` keys every event and every side effect, so the same
+first answer. It passes the request to the live version and answers within `deliver_seconds = 20` (`deferred` if the
+app needs longer; the work goes on and the final result is stored). It was 45 until run 4, whose score showed 187 of
+306 deliveries answered in time: relay delays used up the rest of Sim Hours' 60 s. Inside the app, `run_once` keys every event and every side effect, so the same
 event under a new id, a retry or a later version does nothing twice. Every delivery is stored with the version that
 served it, its status and times (`deliveries/`).
 
@@ -84,3 +100,10 @@ calls `report_change_live`.
 If the world does not answer the app's token when a version starts, the harness starts it anyway after
 `world_wait_seconds` and retries kept deliveries every `retry_kept_seconds` (added after the 18 Dec outage; see
 RESULTS.md and CLAIMS.md).
+
+Kept deliveries are retried at most `retry_kept_at_once = 10` at a time, so an overloaded world is not flooded, and
+never after the run's token has ended (`expires_at` passed, HTTP 401, `run_ended`): Sim Hours asked harnesses to stop
+calling for finished runs. The app's world client waits 45 s per call and retries with growing waits and jitter; the
+relay waits 1, 2, 4 ... 30 s between errors and respects Retry-After. A chat post to a channel the client does not
+have goes to the last channel that worked instead of failing the ticket (`scaffold/runtime.py`, `Ctx.act`).
+

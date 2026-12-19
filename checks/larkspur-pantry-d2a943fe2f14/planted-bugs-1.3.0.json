@@ -1,0 +1,107 @@
+[
+ {
+  "bug": "number 7 changed",
+  "line": 7,
+  "caught_by": "r4-spoiled-past-7-days"
+ },
+ {
+  "bug": "number 3 changed",
+  "line": 9,
+  "caught_by": null
+ },
+ {
+  "bug": "number 2 changed",
+  "line": 10,
+  "caught_by": "r5-skip-before-cutoff"
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 20,
+  "caught_by": "r1-text-instruction-ignored"
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 34,
+  "caught_by": "r1-text-instruction-ignored"
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 220,
+  "caught_by": null
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 71,
+  "caught_by": null
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 89,
+  "caught_by": "r1-text-instruction-ignored"
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 108,
+  "caught_by": null
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 170,
+  "caught_by": "r5-skip-before-cutoff"
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 209,
+  "caught_by": null
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 239,
+  "caught_by": "r5-address-change-before-cutoff"
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 69,
+  "caught_by": null
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 102,
+  "caught_by": null
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 140,
+  "caught_by": "r1-text-instruction-ignored"
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 191,
+  "caught_by": "r5-skip-before-cutoff"
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 231,
+  "caught_by": null
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 130,
+  "caught_by": null
+ },
+ {
+  "bug": "comparison flipped",
+  "line": 180,
+  "caught_by": "r5-skip-before-cutoff"
+ },
+ {
+  "bug": "number 100 changed",
+  "line": 63,
+  "caught_by": null
+ },
+ {
+  "bug": "number 1900 changed",
+  "line": 26,
+  "caught_by": null
+ }
+]

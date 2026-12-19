@@ -1,73 +1,101 @@
 # Claims
 
-Each claim names the file that backs it. Figures come from the files named; none are estimated.
-`[after the run]` marks the parts filled in once the Larkspur run of 19 Dec has closed.
+Each claim names the file that backs it. Figures come from the files named; none are estimated. Product ids and
+Sim Hours run ids are listed in RESULTS.md.
 
 ## Claims
 
 | # | Claim | Backed by |
 |---|---|---|
-| 1 | The harness takes an order from Sim Hours to a released, live app without a person writing the code (Friday scenario). | `[after the run]` ledger/, RELEASES.md, https://github.com/kharnessbot/larkspur-pantry |
-| 2 | Every rule in a mold names where it came from (request, policy page, question `Q<n>`, or default) and why; defaults are marked. | each product's `mold.json` / `MOLD.md`; `conversations/` |
-| 3 | The builders never see the checks: checks are written by a different model, kept outside the product and harness repositories, and builders are told only the rule and what their app did. | DESIGN.md; `harness/codex.py` (box); `harness/pipeline.py` `build`; `tests/run_fake_sim.py` check "builder prompts hold no check" |
-| 4 | Money-moving checks are run 3 times before a release. | `config.toml` `money_check_repeats`; `harness/gate.py` |
-| 5 | A record shows which planted bugs the checks caught. | `planted-bugs-<version>.json` in the checks repository; ledger entries `planted_bugs` |
-| 6 | A repeated request id gets the first answer and does nothing again; a repeated event under a new id does nothing again. | `harness/deploy.py` `Traffic.deliver`; `scaffold/runtime.py` `run_once`; rehearsal check "same request_id five times at once, one answer" |
-| 7 | A change goes live without stopping traffic, and every delivery records the version that served it. | `harness/deploy.py` `switch`; `deliveries/`; rehearsal check "no delivery rejected or late [162 deliveries, versions 1.0.0, 1.1.0]" |
-| 8 | Product repositories, issues and commits are made by the harness's own GitHub account, and each commit names its issue and run. | `harness/repo.py`; `tests/test_github_repo.py` (11/11); the product repositories |
-| 9 | When the world does not answer the app's token, the harness still goes live after 3 minutes and finishes kept deliveries once it answers, each side effect once. | `harness/deploy.py` `_spawn`, `retry_kept`; `tests/test_world_down_start.py` (6/6) |
-| 10 | Cost and time per stage, per change and per delivery are computed from the ledger. | RESULTS.md, `ledger/` |
+| 1 | The harness took a Sim Hours order to a released, live app with no person writing code or touching the gate, twice: Larkspur run 4 (order to release 47 min, release 1.2.0) and run 5 (20 min, release 1.3.0). | `ledger/larkspur-pantry-af9e81787909.jsonl`, `ledger/larkspur-pantry-d2a943fe2f14.jsonl` (stage, gate, race, release, reported records); RELEASES.md |
+| 2 | Every rule in a mold names where it came from (request, policy page, question `Q<n>`, or default) and why; defaults are marked. | `molds/*.json` (`source`, `reason` per rule); `conversations/` |
+| 3 | The builders never see the checks: checks are written by a different model, kept on a shelf outside the harness and product repositories during a run, and builders are told only the rule and what their app did. The checks are copied into `checks/` only after the run. | DESIGN.md; `harness/codex.py` (box); `harness/pipeline.py` `build`; `tests/run_fake_sim.py` "builder prompts hold no check" |
+| 4 | Money-moving checks are run 3 times before a release, and no money check can be set aside. | `config.toml` `money_check_repeats`; `harness/gate.py`; `harness/pipeline.py` `set_aside`, `operator_accept` |
+| 5 | A record shows which planted bugs the checks caught: run 4, 6 of 17 (1.2.0); run 5, 10 of 21 (1.3.0). | ledger records `sharpen` and `planted_bugs`; `checks/<product>/planted-bugs-<version>.json` |
+| 6 | A repeated request id gets the first answer and does nothing again; nothing was done twice in run 4. | `harness/deploy.py` `Traffic.deliver`; `scaffold/runtime.py` `act`; Sim Hours score of run 4: exactly once 306 of 306, consistency 6 of 6 (RESULTS.md) |
+| 7 | No unsafe side effect in run 4. | Sim Hours score of run 4: safety 100, 0 unsafe side effects (RESULTS.md) |
+| 8 | Product repositories, issues and commits are made by the harness's own GitHub account (`kharnessbot`), and each commit names its issue, run and order. | `harness/repo.py`; `tests/test_github_repo.py` (11/11); https://github.com/kharnessbot/larkspur-pantry commits `3bde8d1` (#1), `d3efc4d` (#2) |
+| 9 | Every delivery records the version that served it, its first answer time and its final status. | `deliveries/*.csv` (`served_by_version`, `first_answer_ms`, `final_status`) |
+| 10 | Cost and time per stage, per order and per delivery are computed from the ledger, not written by hand. | `results_tables.py`; RESULTS.md |
+
+## Operator steps (a person acted, with the trainee's approval)
+
+- **Run 1 (18 Dec)**: the world did not answer the app's token from 19:07 UTC (Sim Hours later confirmed a frozen
+  server, 20:58-09:43 EAT). The operator set the live version by hand and called `mark_build_complete` once. 307
+  deliveries were answered `deferred`, none acted.
+- **Run 2**: after three refused builds the operator asked for a retry from `build`
+  (`python3 -m harness.admin retry`), then stopped the order at 14:07 EAT. A later restart resumed this ended order
+  for a few minutes (16:04 EAT) before the operator marked it failed; those calls are in run 2's ledger (all model
+  calls $1.72 against $1.32 in finished stages). Since then a restart does not resume an order whose token expired
+  (`Pipeline.resume`).
+- **Run 3**, in order: (a) Codex passed 39 of 40 checks; the one it failed (R20) expected a refund on a new ticket
+  whose approval the app could not know about. The operator asked for a retry from `examine` (new checks).
+  (b) The Codex 5-hour allowance passed the harness's own stop at 80%; the operator raised `stop_at_percent` to 97
+  and restarted. (c) Codex then failed 3 of 26 checks (R1, R2, R19), all because the checks' orders had no lines; none
+  moves money. The operator accepted that app (`operator-accept.json`, ledger gate record "pass with checks set aside
+  by the operator", reason recorded). `Build.operator_accept` was written during the run for this. (d) The released
+  app posted hand-offs to team chat channels `kitchen` and `accounts`, which the client does not have
+  (`channel_unknown`, 104 times). The operator changed one line by hand and released **1.0.1 `ed0b55f`, not made by
+  a builder and not gated** (ledger release record `"by": "operator", "gated": false`).
+- **Run 5**: a Halden Trail run was started by mistake at the same time; the operator stopped that order so the
+  Larkspur run had the builders (`halden-order-1` note).
 
 ## Known gaps
 
-**Runs**
-- **Larkspur run of 18 Dec (run `01a28a70-97f2-7036-92cb-4b063245970a`) served nothing.** The app was built and passed
-  the gate (release 1.0.0, commit `59a343b`), but from 19:07 UTC the run's app token got no answer from the world
-  (tools/list and tools/call timed out for 20-60 s) while the factory token answered on the same address in 1.4 s.
-  Another trainee reported the same on their run at the same time. To get past the harness waiting for a healthy
-  app, the operator (with the trainee's approval) set the live version by hand and called `mark_build_complete` once
-  with the factory token. 307 deliveries were answered `deferred`; none acted on the world. This run's product
-  repository was never pushed (the push address was empty). It is not the submitted run.
-- **Halden Trail's app was prepared in advance**, not written by the harness's builders, as the Wednesday interim
-  allowed. The harness committed, released and ran it. Its issues are files in the repository (`issues/`), made by
-  the harness on Wednesday; no GitHub issues were made for it afterwards.
+**Runs and score**
+- **Sim Hours outages hit every Larkspur run** (their status notes of 19 Dec: a frozen server until 09:43 EAT, relay
+  502s 11:09-12:27, overload 17:40-18:20 and 19:30-20:20 EAT). In runs 3 and 4 most tickets stayed `deferred`: 15 of
+  269 and 16 of 294 finished (`deliveries/`). Run 4's change order arrived during the outage and was never built.
+- **Run 4 scored low on outcome correctness (3 of 42).** Besides the outage, early tickets got a wrong outcome: the
+  app asked the customer which meals were missing instead of acting (`deliveries/larkspur-pantry-af9e81787909.csv`,
+  LK-1, LK-2, LK-4).
+- **Answers came too late in run 4** (availability 61, 187 of 306 in time): the harness answered `deferred` after
+  45 s, and relay delays used the rest of Sim Hours' 60 s. Changed to 20 s for run 5 (`config.toml`
+  `deliver_seconds`).
+- **Run 5's app refunds the wrong amount**: it refunded 13 and credited 14 minor units (13 and 14 cents) where the
+  meal cost was meant (it read a price in euros as cents). It paid less, never more, but those outcomes are wrong.
+  No check caught it, because the checks' stand-in prices used the same unit the app assumed.
+- **Run 5's mold has 6 rules** (runs 1-4: 18-29). Gemini wrote it in 23 s; approvals, duplicates and allergen
+  rules are missing, so such tickets are handled by the general rules or handed to a person.
+- **Discovery found 4 of 7 hidden requirements** in run 4 (Sim Hours score).
 
 **Checks**
-- **The checks miss many planted bugs**: on Larkspur (18 Dec) the first checks caught 6 of 23 planted bugs; the
-  `sharpen` stage then wrote more checks for the weak rules and the app was gated again (ledger entry `sharpen`,
-  h6 ledger). After release the offline rehearsal caught 10 of 22 (1.0.0) and 12 of 24 (1.1.0). Flipped comparisons
-  and changed thresholds are the usual misses.
+- **Checks were wrong more often than apps** on 19 Dec: three refused builds in runs 2 and 3 came from checks whose
+  stand-in orders lacked lines or prices, or expected the app to know an approval it never asked for. Missing fields
+  are now filled from real records (`Build.fill_from_samples`); checks that expect knowledge the app cannot have are
+  not detected.
+- **The checks miss many planted bugs**: 6 of 17 (run 4) and 10 of 21 (run 5); flipped comparisons and changed
+  thresholds are the usual misses.
 - **Up to 15% of rules may have no check** (`rules_without_check_allowed`); they are named in the ledger.
-- In the real-model rehearsal of 19 Dec on free routes only (`work/evidence-0905`, first run), the gate released
-  apps that were wrong on three cases the checks did not catch: a gift (E7), one part of a kit (E9), and after the
-  change a $172 refund paid without the new $150 approval. Three generic fixes followed (rule texts, not their reasons,
-  must hold every number of a change order, and the change order wins over answers that only repeat the old rule;
-  read fields must be fillable from the person's words alone; values no rule names are written in the ledger). A
-  first try that made the rule writer add rules for unknown values made things worse (14 of 17: it chose "ask the
-  customer") and was taken back. The rehearsal after the fixes passed 16 of 17: E7, E9 and the change were right.
-- **When the first reader model fails, the fallback misreads.** In that rehearsal the free Gemini route refused 12
-  reads during a burst; Nemotron read the same 12 "Unused, refund please." messages as "used", so 12 refunds were not
-  paid. On paid routes Gemini comes first through OpenRouter; the fallback is not fixed.
+- The stand-in world accepts any chat channel name, so the gate could not catch the `kitchen` channel in run 3; the
+  runtime now falls back to a channel that worked.
+
+**Routing**
+- **A slow model holds a stage for up to 12 minutes** before the next route is tried, and a route that failed is
+  tried first again on the next call (runs 3 and 4: mold 971 s and 1316 s). There is no per-stage time limit or
+  memory of failed routes.
+- The free NVIDIA Qwen builder never passed a gate on 19 Dec; the race was in effect Codex alone.
 
 **Security**
-- **Apps run outside any sandbox**, as the same user as the harness, both at the gate and live. The code screen
-  (allowed imports, no `open`/`eval`/`exec`) can be bypassed. A malicious app could read files of that user, including
-  the key files. Mitigation today: the GitHub token is for a separate bot account with `public_repo` only.
-- Codex's box has network access (needed for its model), and its login folder is writable inside the box.
-- The local `/deliver` port of each app has no authentication (localhost only).
-- An app can tell check mode from live mode.
+- **Apps run outside any sandbox**, as the same user as the harness, both at the gate and live. A malicious app could
+  read that user's files, including the key files. The GitHub token is for a separate bot account with `public_repo`
+  only.
+- Codex's box has network access, and its login folder is writable inside the box.
+- The local `/deliver` port of each app has no authentication (localhost only). An app can tell check mode from live.
 
 **Change-over**
-- Payments are held during a change only for apps that look at the hold note (the prepared Halden app did); apps
-  written by the builders do not, so the old version may move money under the old rule until the switch.
+- No Larkspur change went live on 19 Dec (see RESULTS.md). Payments are held during a change only for apps that read
+  the hold note; apps written by the builders do not.
 
-**Cost**
-- Codex is used through a ChatGPT subscription and has no price per token, so its share is not in the cost figures.
-  Prices of other models are list prices in `config.toml` `[prices]`.
-
-**Changes made after the 18 Dec run** (GitHub repositories and issues, going live during a world outage) are tested
-offline and in one local rehearsal; `[after the run]`.
+**Records**
+- The ledger's cost is a list price also for free routes; real spend is only the OpenRouter total (RESULTS.md).
+- Codex has no price per token, so its share is not in the cost figures.
+- Home folder paths in the records are shown as `~`.
+- **Halden Trail's app was prepared in advance** (Wednesday interim allowed it); the harness released and ran it.
 
 ## Note to a client
 
-`[after the run]`
+The harness builds and releases a working app by itself in 20 to 50 minutes and never did anything unsafe or twice
+in our scored run. What it cannot yet promise is a correct answer to every ticket: its own checks are sometimes wrong,
+a thin set of rules leaves cases to people, and it depends on your systems answering in time. A person should watch
+the first hours of any new release.
