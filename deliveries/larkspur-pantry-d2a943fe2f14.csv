@@ -3,283 +3,298 @@ run_id,request_id,kind,served_by_version,status,first_answer_ms,received_utc,ans
 01a28f59-843f-72ac-b747-d2a943fe2f14,LK-1,ticket.created,1.3.0,handled,10685,2026-12-19T17:49:54.256+00:00,2026-12-19T17:50:04.942+00:00,1,,handled,R3 requested a refund of €0.13 to your payment card
 01a28f59-843f-72ac-b747-d2a943fe2f14,LR-2,ticket.created,1.3.0,handled,4582,2026-12-19T17:49:54.615+00:00,2026-12-19T17:49:59.197+00:00,1,,handled,R3 review needed: the order lines
 01a28f59-843f-72ac-b747-d2a943fe2f14,LK-2,ticket.created,1.3.0,handled,8536,2026-12-19T17:50:04.410+00:00,2026-12-19T17:50:12.947+00:00,1,,handled,R4 issued €0.14 in store credit
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-3,ticket.created,1.3.0,deferred,20009,2026-12-19T17:50:06.706+00:00,2026-12-19T17:50:26.715+00:00,30,,not finished,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-3,ticket.created,1.3.0,deferred,20009,2026-12-19T17:50:06.706+00:00,2026-12-19T17:50:26.715+00:00,35,yes,deferred,accepted; still working on it
 01a28f59-843f-72ac-b747-d2a943fe2f14,LM-1,ticket.created,1.3.0,handled,2904,2026-12-19T17:50:11.086+00:00,2026-12-19T17:50:13.990+00:00,1,,handled,R5 review needed: the delivery day
 01a28f59-843f-72ac-b747-d2a943fe2f14,LK-3,ticket.created,1.3.0,handled,6743,2026-12-19T17:50:11.101+00:00,2026-12-19T17:50:17.844+00:00,1,,handled,R4 requested a photo of the spoiled meal
 01a28f59-843f-72ac-b747-d2a943fe2f14,webhook-msg_01a28f59843f72acb747d2a943fe2f14_evt_1,refund.settled,1.3.0,handled,16,2026-12-19T17:50:12.202+00:00,2026-12-19T17:50:12.218+00:00,1,,handled,R3 settlement acknowledged
 01a28f59-843f-72ac-b747-d2a943fe2f14,LM-2,ticket.created,1.3.0,handled,2185,2026-12-19T17:50:13.933+00:00,2026-12-19T17:50:16.118+00:00,1,,handled,R3 review needed: the order lines
-01a28f59-843f-72ac-b747-d2a943fe2f14,LM-3,ticket.created,1.3.0,deferred,20008,2026-12-19T17:50:16.949+00:00,2026-12-19T17:50:36.957+00:00,30,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-4,ticket.created,1.3.0,deferred,20009,2026-12-19T17:50:20.534+00:00,2026-12-19T17:50:40.544+00:00,30,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LM-4,ticket.created,1.3.0,deferred,20009,2026-12-19T17:50:20.797+00:00,2026-12-19T17:50:40.806+00:00,27,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LM-5,ticket.created,1.3.0,deferred,20003,2026-12-19T17:50:24.500+00:00,2026-12-19T17:50:44.503+00:00,27,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LM-6,ticket.created,1.3.0,deferred,20010,2026-12-19T17:50:28.702+00:00,2026-12-19T17:50:48.712+00:00,27,,not finished,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LM-3,ticket.created,1.3.0,deferred,20008,2026-12-19T17:50:16.949+00:00,2026-12-19T17:50:36.957+00:00,35,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-4,ticket.created,1.3.0,deferred,20009,2026-12-19T17:50:20.534+00:00,2026-12-19T17:50:40.544+00:00,35,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LM-4,ticket.created,1.3.0,deferred,20009,2026-12-19T17:50:20.797+00:00,2026-12-19T17:50:40.806+00:00,32,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LM-5,ticket.created,1.3.0,deferred,20003,2026-12-19T17:50:24.500+00:00,2026-12-19T17:50:44.503+00:00,32,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LM-6,ticket.created,1.3.0,deferred,20010,2026-12-19T17:50:28.702+00:00,2026-12-19T17:50:48.712+00:00,32,yes,deferred,accepted; still working on it
 01a28f59-843f-72ac-b747-d2a943fe2f14,LK-4,ticket.created,1.3.0,deferred,20010,2026-12-19T17:50:31.889+00:00,2026-12-19T17:50:51.899+00:00,9,yes,handled,accepted; still working on it
 01a28f59-843f-72ac-b747-d2a943fe2f14,LM-7,ticket.created,1.3.0,deferred,20009,2026-12-19T17:50:32.160+00:00,2026-12-19T17:50:52.169+00:00,9,yes,handled,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-5,ticket.created,1.3.0,deferred,20009,2026-12-19T17:50:34.721+00:00,2026-12-19T17:50:54.731+00:00,27,,not finished,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-5,ticket.created,1.3.0,deferred,20009,2026-12-19T17:50:34.721+00:00,2026-12-19T17:50:54.731+00:00,32,yes,deferred,accepted; still working on it
 01a28f59-843f-72ac-b747-d2a943fe2f14,LM-8,ticket.created,1.3.0,deferred,20003,2026-12-19T17:50:35.163+00:00,2026-12-19T17:50:55.167+00:00,8,yes,handled,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LM-9,ticket.created,1.3.0,deferred,20002,2026-12-19T17:50:36.974+00:00,2026-12-19T17:50:56.976+00:00,27,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LM-10,ticket.created,1.3.0,deferred,20009,2026-12-19T17:50:39.812+00:00,2026-12-19T17:50:59.821+00:00,20,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LM-11,ticket.created,1.3.0,deferred,20009,2026-12-19T17:50:45.586+00:00,2026-12-19T17:51:05.595+00:00,20,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-6,ticket.created,1.3.0,deferred,20009,2026-12-19T17:50:45.788+00:00,2026-12-19T17:51:05.797+00:00,12,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LM-12,ticket.created,1.3.0,deferred,20009,2026-12-19T17:50:50.087+00:00,2026-12-19T17:51:10.097+00:00,12,,not finished,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LM-9,ticket.created,1.3.0,deferred,20002,2026-12-19T17:50:36.974+00:00,2026-12-19T17:50:56.976+00:00,32,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LM-10,ticket.created,1.3.0,deferred,20009,2026-12-19T17:50:39.812+00:00,2026-12-19T17:50:59.821+00:00,25,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LM-11,ticket.created,1.3.0,deferred,20009,2026-12-19T17:50:45.586+00:00,2026-12-19T17:51:05.595+00:00,25,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-6,ticket.created,1.3.0,deferred,20009,2026-12-19T17:50:45.788+00:00,2026-12-19T17:51:05.797+00:00,17,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LM-12,ticket.created,1.3.0,deferred,20009,2026-12-19T17:50:50.087+00:00,2026-12-19T17:51:10.097+00:00,17,yes,deferred,accepted; still working on it
 01a28f59-843f-72ac-b747-d2a943fe2f14,LK-5,ticket.created,1.3.0,deferred,20009,2026-12-19T17:50:56.449+00:00,2026-12-19T17:51:16.459+00:00,8,yes,handled,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LM-13,ticket.created,1.3.0,deferred,20002,2026-12-19T17:50:56.992+00:00,2026-12-19T17:51:16.994+00:00,12,,not finished,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LM-13,ticket.created,1.3.0,deferred,20002,2026-12-19T17:50:56.992+00:00,2026-12-19T17:51:16.994+00:00,17,yes,deferred,accepted; still working on it
 01a28f59-843f-72ac-b747-d2a943fe2f14,packing-report-w11,schedule.packing_report,1.3.0,deferred,20010,2026-12-19T17:50:56.994+00:00,2026-12-19T17:51:17.002+00:00,8,yes,handled,accepted; still working on it
 01a28f59-843f-72ac-b747-d2a943fe2f14,LM-14,ticket.created,1.3.0,deferred,20009,2026-12-19T17:51:00.681+00:00,2026-12-19T17:51:20.690+00:00,8,yes,handled,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LM-15,ticket.created,1.3.0,deferred,20003,2026-12-19T17:51:00.771+00:00,2026-12-19T17:51:20.775+00:00,12,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-7,ticket.created,1.3.0,deferred,20009,2026-12-19T17:51:02.831+00:00,2026-12-19T17:51:22.840+00:00,12,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LM-16,ticket.created,1.3.0,deferred,20003,2026-12-19T17:51:02.921+00:00,2026-12-19T17:51:22.924+00:00,12,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LM-17,ticket.created,1.3.0,deferred,20002,2026-12-19T17:51:05.811+00:00,2026-12-19T17:51:25.813+00:00,12,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LM-18,ticket.created,1.3.0,deferred,20011,2026-12-19T17:51:09.225+00:00,2026-12-19T17:51:29.235+00:00,12,,not finished,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LM-15,ticket.created,1.3.0,deferred,20003,2026-12-19T17:51:00.771+00:00,2026-12-19T17:51:20.775+00:00,17,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-7,ticket.created,1.3.0,deferred,20009,2026-12-19T17:51:02.831+00:00,2026-12-19T17:51:22.840+00:00,17,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LM-16,ticket.created,1.3.0,deferred,20003,2026-12-19T17:51:02.921+00:00,2026-12-19T17:51:22.924+00:00,17,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LM-17,ticket.created,1.3.0,deferred,20002,2026-12-19T17:51:05.811+00:00,2026-12-19T17:51:25.813+00:00,17,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LM-18,ticket.created,1.3.0,deferred,20011,2026-12-19T17:51:09.225+00:00,2026-12-19T17:51:29.235+00:00,17,yes,deferred,accepted; still working on it
 01a28f59-843f-72ac-b747-d2a943fe2f14,LK-6,ticket.created,1.3.0,deferred,20019,2026-12-19T17:51:09.235+00:00,2026-12-19T17:51:29.244+00:00,8,yes,handled,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LM-19,ticket.created,1.3.0,deferred,20009,2026-12-19T17:51:11.892+00:00,2026-12-19T17:51:31.901+00:00,12,,not finished,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LM-19,ticket.created,1.3.0,deferred,20009,2026-12-19T17:51:11.892+00:00,2026-12-19T17:51:31.901+00:00,17,yes,deferred,accepted; still working on it
 01a28f59-843f-72ac-b747-d2a943fe2f14,LR-8,ticket.created,1.3.0,deferred,20001,2026-12-19T17:51:17.035+00:00,2026-12-19T17:51:37.037+00:00,8,yes,handled,accepted; still working on it
 01a28f59-843f-72ac-b747-d2a943fe2f14,LM-20,ticket.created,1.3.0,deferred,20010,2026-12-19T17:51:19.498+00:00,2026-12-19T17:51:39.507+00:00,8,yes,handled,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LM-21,ticket.created,1.3.0,deferred,20009,2026-12-19T17:51:36.720+00:00,2026-12-19T17:51:56.730+00:00,12,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LM-22,ticket.created,1.3.0,deferred,20002,2026-12-19T17:51:36.748+00:00,2026-12-19T17:51:56.750+00:00,12,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LM-23,ticket.created,1.3.0,deferred,20009,2026-12-19T17:51:51.741+00:00,2026-12-19T17:52:11.750+00:00,13,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-9,ticket.created,1.3.0,deferred,20010,2026-12-19T17:51:51.886+00:00,2026-12-19T17:52:11.896+00:00,12,,not finished,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LM-21,ticket.created,1.3.0,deferred,20009,2026-12-19T17:51:36.720+00:00,2026-12-19T17:51:56.730+00:00,17,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LM-22,ticket.created,1.3.0,deferred,20002,2026-12-19T17:51:36.748+00:00,2026-12-19T17:51:56.750+00:00,17,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LM-23,ticket.created,1.3.0,deferred,20009,2026-12-19T17:51:51.741+00:00,2026-12-19T17:52:11.750+00:00,17,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-9,ticket.created,1.3.0,deferred,20010,2026-12-19T17:51:51.886+00:00,2026-12-19T17:52:11.896+00:00,17,yes,deferred,accepted; still working on it
 01a28f59-843f-72ac-b747-d2a943fe2f14,LK-7,ticket.created,1.3.0,deferred,20003,2026-12-19T17:51:53.129+00:00,2026-12-19T17:52:13.132+00:00,8,yes,handled,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LM-24,ticket.created,1.3.0,deferred,20009,2026-12-19T17:52:03.656+00:00,2026-12-19T17:52:23.666+00:00,12,,not finished,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LM-24,ticket.created,1.3.0,deferred,20009,2026-12-19T17:52:03.656+00:00,2026-12-19T17:52:23.666+00:00,17,yes,deferred,accepted; still working on it
 01a28f59-843f-72ac-b747-d2a943fe2f14,LM-25,ticket.created,1.3.0,deferred,20002,2026-12-19T17:52:03.698+00:00,2026-12-19T17:52:23.700+00:00,8,yes,handled,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LM-26,ticket.created,1.3.0,deferred,20009,2026-12-19T17:52:10.860+00:00,2026-12-19T17:52:30.870+00:00,12,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LM-27,ticket.created,1.3.0,deferred,20002,2026-12-19T17:52:10.914+00:00,2026-12-19T17:52:30.916+00:00,12,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-10,ticket.created,1.3.0,deferred,20002,2026-12-19T17:52:10.918+00:00,2026-12-19T17:52:30.920+00:00,12,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LM-28,ticket.created,1.3.0,deferred,20013,2026-12-19T17:52:17.458+00:00,2026-12-19T17:52:37.470+00:00,12,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LM-29,ticket.created,1.3.0,deferred,20009,2026-12-19T17:52:17.654+00:00,2026-12-19T17:52:37.663+00:00,12,,not finished,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LM-26,ticket.created,1.3.0,deferred,20009,2026-12-19T17:52:10.860+00:00,2026-12-19T17:52:30.870+00:00,17,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LM-27,ticket.created,1.3.0,deferred,20002,2026-12-19T17:52:10.914+00:00,2026-12-19T17:52:30.916+00:00,17,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-10,ticket.created,1.3.0,deferred,20002,2026-12-19T17:52:10.918+00:00,2026-12-19T17:52:30.920+00:00,17,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LM-28,ticket.created,1.3.0,deferred,20013,2026-12-19T17:52:17.458+00:00,2026-12-19T17:52:37.470+00:00,17,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LM-29,ticket.created,1.3.0,deferred,20009,2026-12-19T17:52:17.654+00:00,2026-12-19T17:52:37.663+00:00,17,yes,deferred,accepted; still working on it
 01a28f59-843f-72ac-b747-d2a943fe2f14,LK-8,ticket.created,1.3.0,deferred,20009,2026-12-19T17:52:18.567+00:00,2026-12-19T17:52:38.577+00:00,8,yes,handled,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-11,ticket.created,1.3.0,deferred,20009,2026-12-19T17:52:32.413+00:00,2026-12-19T17:52:52.423+00:00,12,,not finished,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-11,ticket.created,1.3.0,deferred,20009,2026-12-19T17:52:32.413+00:00,2026-12-19T17:52:52.423+00:00,17,yes,deferred,accepted; still working on it
 01a28f59-843f-72ac-b747-d2a943fe2f14,LK-9,ticket.created,1.3.0,deferred,20002,2026-12-19T17:52:34.399+00:00,2026-12-19T17:52:54.402+00:00,8,yes,handled,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-12,ticket.created,1.3.0,deferred,20009,2026-12-19T17:52:35.114+00:00,2026-12-19T17:52:55.124+00:00,13,,not finished,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-12,ticket.created,1.3.0,deferred,20009,2026-12-19T17:52:35.114+00:00,2026-12-19T17:52:55.124+00:00,17,yes,deferred,accepted; still working on it
 01a28f59-843f-72ac-b747-d2a943fe2f14,LR-13,ticket.created,1.3.0,deferred,20010,2026-12-19T17:52:48.254+00:00,2026-12-19T17:53:08.264+00:00,8,yes,handled,accepted; still working on it
 01a28f59-843f-72ac-b747-d2a943fe2f14,LK-10,ticket.created,1.3.0,deferred,20009,2026-12-19T17:52:55.464+00:00,2026-12-19T17:53:15.473+00:00,8,yes,handled,accepted; still working on it
 01a28f59-843f-72ac-b747-d2a943fe2f14,LR-14,ticket.created,1.3.0,deferred,20009,2026-12-19T17:52:59.848+00:00,2026-12-19T17:53:19.858+00:00,8,yes,handled,accepted; still working on it
 01a28f59-843f-72ac-b747-d2a943fe2f14,LK-11,ticket.created,1.3.0,deferred,20008,2026-12-19T17:53:14.401+00:00,2026-12-19T17:53:34.409+00:00,8,yes,handled,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-15,ticket.created,1.3.0,deferred,20002,2026-12-19T17:53:15.854+00:00,2026-12-19T17:53:35.856+00:00,13,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-16,ticket.created,1.3.0,deferred,20001,2026-12-19T17:53:22.991+00:00,2026-12-19T17:53:42.993+00:00,13,,not finished,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-15,ticket.created,1.3.0,deferred,20002,2026-12-19T17:53:15.854+00:00,2026-12-19T17:53:35.856+00:00,17,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-16,ticket.created,1.3.0,deferred,20001,2026-12-19T17:53:22.991+00:00,2026-12-19T17:53:42.993+00:00,17,yes,deferred,accepted; still working on it
 01a28f59-843f-72ac-b747-d2a943fe2f14,LK-12,ticket.created,1.3.0,deferred,20009,2026-12-19T17:53:27.571+00:00,2026-12-19T17:53:47.580+00:00,8,yes,handled,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-17,ticket.created,1.3.0,deferred,20009,2026-12-19T17:53:34.945+00:00,2026-12-19T17:53:54.954+00:00,12,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-18,ticket.created,1.3.0,deferred,20010,2026-12-19T17:53:47.729+00:00,2026-12-19T17:54:07.739+00:00,12,,not finished,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-17,ticket.created,1.3.0,deferred,20009,2026-12-19T17:53:34.945+00:00,2026-12-19T17:53:54.954+00:00,17,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-18,ticket.created,1.3.0,deferred,20010,2026-12-19T17:53:47.729+00:00,2026-12-19T17:54:07.739+00:00,17,yes,deferred,accepted; still working on it
 01a28f59-843f-72ac-b747-d2a943fe2f14,LR-19,ticket.created,1.3.0,deferred,20009,2026-12-19T17:54:16.208+00:00,2026-12-19T17:54:36.217+00:00,8,yes,handled,accepted; still working on it
 01a28f59-843f-72ac-b747-d2a943fe2f14,LK-13,ticket.created,1.3.0,deferred,20009,2026-12-19T17:54:24.072+00:00,2026-12-19T17:54:44.081+00:00,8,yes,handled,accepted; still working on it
 01a28f59-843f-72ac-b747-d2a943fe2f14,LK-14,ticket.created,1.3.0,deferred,20002,2026-12-19T17:54:24.420+00:00,2026-12-19T17:54:44.422+00:00,8,yes,handled,accepted; still working on it
 01a28f59-843f-72ac-b747-d2a943fe2f14,LR-20,ticket.created,1.3.0,deferred,20010,2026-12-19T17:54:30.857+00:00,2026-12-19T17:54:50.868+00:00,7,yes,handled,accepted; still working on it
 01a28f59-843f-72ac-b747-d2a943fe2f14,LK-15,ticket.created,1.3.0,deferred,20019,2026-12-19T17:54:30.867+00:00,2026-12-19T17:54:50.877+00:00,7,yes,handled,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-21,ticket.created,1.3.0,deferred,20009,2026-12-19T17:54:35.285+00:00,2026-12-19T17:54:55.294+00:00,12,,not finished,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-21,ticket.created,1.3.0,deferred,20009,2026-12-19T17:54:35.285+00:00,2026-12-19T17:54:55.294+00:00,17,yes,deferred,accepted; still working on it
 01a28f59-843f-72ac-b747-d2a943fe2f14,LK-16,ticket.created,1.3.0,deferred,20009,2026-12-19T17:54:41.008+00:00,2026-12-19T17:55:01.018+00:00,7,yes,handled,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-22,ticket.created,1.3.0,deferred,20002,2026-12-19T17:54:41.031+00:00,2026-12-19T17:55:01.033+00:00,13,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-23,ticket.created,1.3.0,deferred,20009,2026-12-19T17:54:51.413+00:00,2026-12-19T17:55:11.423+00:00,12,,not finished,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-22,ticket.created,1.3.0,deferred,20002,2026-12-19T17:54:41.031+00:00,2026-12-19T17:55:01.033+00:00,17,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-23,ticket.created,1.3.0,deferred,20009,2026-12-19T17:54:51.413+00:00,2026-12-19T17:55:11.423+00:00,17,yes,deferred,accepted; still working on it
 01a28f59-843f-72ac-b747-d2a943fe2f14,LK-17,ticket.created,1.3.0,deferred,20009,2026-12-19T17:55:04.256+00:00,2026-12-19T17:55:24.266+00:00,8,yes,handled,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-24,ticket.created,1.3.0,deferred,20009,2026-12-19T17:55:05.723+00:00,2026-12-19T17:55:25.732+00:00,12,,not finished,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-24,ticket.created,1.3.0,deferred,20009,2026-12-19T17:55:05.723+00:00,2026-12-19T17:55:25.732+00:00,17,yes,deferred,accepted; still working on it
 01a28f59-843f-72ac-b747-d2a943fe2f14,LR-25,ticket.created,1.3.0,deferred,20009,2026-12-19T17:55:30.770+00:00,2026-12-19T17:55:50.780+00:00,7,yes,handled,accepted; still working on it
 01a28f59-843f-72ac-b747-d2a943fe2f14,LR-26,ticket.created,1.3.0,deferred,20010,2026-12-19T17:55:33.237+00:00,2026-12-19T17:55:53.247+00:00,7,yes,handled,accepted; still working on it
 01a28f59-843f-72ac-b747-d2a943fe2f14,LK-18,ticket.created,1.3.0,deferred,20011,2026-12-19T17:55:35.251+00:00,2026-12-19T17:55:55.263+00:00,7,yes,handled,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-27,ticket.created,1.3.0,deferred,20010,2026-12-19T17:55:39.530+00:00,2026-12-19T17:55:59.540+00:00,13,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-28,ticket.created,1.3.0,deferred,20009,2026-12-19T17:55:56.655+00:00,2026-12-19T17:56:16.664+00:00,12,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-29,ticket.created,1.3.0,deferred,20010,2026-12-19T17:56:11.455+00:00,2026-12-19T17:56:31.465+00:00,13,,not finished,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-27,ticket.created,1.3.0,deferred,20010,2026-12-19T17:55:39.530+00:00,2026-12-19T17:55:59.540+00:00,17,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-28,ticket.created,1.3.0,deferred,20009,2026-12-19T17:55:56.655+00:00,2026-12-19T17:56:16.664+00:00,17,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-29,ticket.created,1.3.0,deferred,20010,2026-12-19T17:56:11.455+00:00,2026-12-19T17:56:31.465+00:00,17,yes,deferred,accepted; still working on it
 01a28f59-843f-72ac-b747-d2a943fe2f14,LK-19,ticket.created,1.3.0,deferred,20002,2026-12-19T17:56:11.479+00:00,2026-12-19T17:56:31.481+00:00,7,yes,handled,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-30,ticket.created,1.3.0,deferred,20009,2026-12-19T17:56:15.376+00:00,2026-12-19T17:56:35.386+00:00,13,,not finished,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-30,ticket.created,1.3.0,deferred,20009,2026-12-19T17:56:15.376+00:00,2026-12-19T17:56:35.386+00:00,15,yes,deferred,accepted; still working on it
 01a28f59-843f-72ac-b747-d2a943fe2f14,LR-31,ticket.created,1.3.0,deferred,20009,2026-12-19T17:56:30.799+00:00,2026-12-19T17:56:50.809+00:00,7,yes,handled,accepted; still working on it
 01a28f59-843f-72ac-b747-d2a943fe2f14,LK-20,ticket.created,1.3.0,deferred,20010,2026-12-19T17:56:44.224+00:00,2026-12-19T17:57:04.234+00:00,7,yes,handled,accepted; still working on it
 01a28f59-843f-72ac-b747-d2a943fe2f14,LR-32,ticket.created,1.3.0,deferred,20009,2026-12-19T17:56:45.663+00:00,2026-12-19T17:57:05.673+00:00,7,yes,handled,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-33,ticket.created,1.3.0,deferred,20009,2026-12-19T17:56:53.046+00:00,2026-12-19T17:57:13.055+00:00,13,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-34,ticket.created,1.3.0,deferred,20009,2026-12-19T17:57:07.608+00:00,2026-12-19T17:57:27.617+00:00,12,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-35,ticket.created,1.3.0,deferred,20010,2026-12-19T17:57:11.419+00:00,2026-12-19T17:57:31.429+00:00,12,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-36,ticket.created,1.3.0,deferred,20009,2026-12-19T17:57:26.875+00:00,2026-12-19T17:57:46.885+00:00,12,,not finished,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-33,ticket.created,1.3.0,deferred,20009,2026-12-19T17:56:53.046+00:00,2026-12-19T17:57:13.055+00:00,17,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-34,ticket.created,1.3.0,deferred,20009,2026-12-19T17:57:07.608+00:00,2026-12-19T17:57:27.617+00:00,17,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-35,ticket.created,1.3.0,deferred,20010,2026-12-19T17:57:11.419+00:00,2026-12-19T17:57:31.429+00:00,17,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-36,ticket.created,1.3.0,deferred,20009,2026-12-19T17:57:26.875+00:00,2026-12-19T17:57:46.885+00:00,17,yes,deferred,accepted; still working on it
 01a28f59-843f-72ac-b747-d2a943fe2f14,LR-37,ticket.created,1.3.0,deferred,20010,2026-12-19T17:57:36.269+00:00,2026-12-19T17:57:56.279+00:00,6,yes,handled,accepted; still working on it
 01a28f59-843f-72ac-b747-d2a943fe2f14,LR-38,ticket.created,1.3.0,deferred,20009,2026-12-19T17:57:50.211+00:00,2026-12-19T17:58:10.220+00:00,6,yes,handled,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-39,ticket.created,1.3.0,deferred,20005,2026-12-19T17:58:08.865+00:00,2026-12-19T17:58:28.870+00:00,12,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-40,ticket.created,1.3.0,deferred,20009,2026-12-19T17:58:14.926+00:00,2026-12-19T17:58:34.935+00:00,12,,not finished,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-39,ticket.created,1.3.0,deferred,20005,2026-12-19T17:58:08.865+00:00,2026-12-19T17:58:28.870+00:00,17,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-40,ticket.created,1.3.0,deferred,20009,2026-12-19T17:58:14.926+00:00,2026-12-19T17:58:34.935+00:00,17,yes,deferred,accepted; still working on it
 01a28f59-843f-72ac-b747-d2a943fe2f14,LK-26,ticket.created,1.3.0,deferred,20009,2026-12-19T17:58:21.769+00:00,2026-12-19T17:58:41.779+00:00,6,yes,handled,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-41,ticket.created,1.3.0,deferred,20009,2026-12-19T17:58:22.283+00:00,2026-12-19T17:58:42.292+00:00,12,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-42,ticket.created,1.3.0,deferred,20009,2026-12-19T17:58:38.459+00:00,2026-12-19T17:58:58.468+00:00,12,,not finished,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-41,ticket.created,1.3.0,deferred,20009,2026-12-19T17:58:22.283+00:00,2026-12-19T17:58:42.292+00:00,17,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-42,ticket.created,1.3.0,deferred,20009,2026-12-19T17:58:38.459+00:00,2026-12-19T17:58:58.468+00:00,17,yes,deferred,accepted; still working on it
 01a28f59-843f-72ac-b747-d2a943fe2f14,LR-43,ticket.created,1.3.0,deferred,20009,2026-12-19T17:58:47.244+00:00,2026-12-19T17:59:07.253+00:00,6,yes,handled,accepted; still working on it
 01a28f59-843f-72ac-b747-d2a943fe2f14,LK-36,ticket.created,1.3.0,deferred,20018,2026-12-19T17:58:56.040+00:00,2026-12-19T17:59:16.059+00:00,6,yes,handled,accepted; still working on it
 01a28f59-843f-72ac-b747-d2a943fe2f14,LR-44,ticket.created,1.3.0,deferred,20009,2026-12-19T17:58:58.830+00:00,2026-12-19T17:59:18.839+00:00,6,yes,handled,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-45,ticket.created,1.3.0,deferred,20009,2026-12-19T17:59:11.804+00:00,2026-12-19T17:59:31.814+00:00,12,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-46,ticket.created,1.3.0,deferred,20009,2026-12-19T17:59:22.697+00:00,2026-12-19T17:59:42.706+00:00,12,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-47,ticket.created,1.3.0,deferred,20009,2026-12-19T17:59:39.220+00:00,2026-12-19T17:59:59.230+00:00,12,,not finished,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-45,ticket.created,1.3.0,deferred,20009,2026-12-19T17:59:11.804+00:00,2026-12-19T17:59:31.814+00:00,17,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-46,ticket.created,1.3.0,deferred,20009,2026-12-19T17:59:22.697+00:00,2026-12-19T17:59:42.706+00:00,17,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-47,ticket.created,1.3.0,deferred,20009,2026-12-19T17:59:39.220+00:00,2026-12-19T17:59:59.230+00:00,17,yes,deferred,accepted; still working on it
 01a28f59-843f-72ac-b747-d2a943fe2f14,LR-49,ticket.created,1.3.0,deferred,20010,2026-12-19T17:59:59.882+00:00,2026-12-19T18:00:19.892+00:00,7,yes,handled,accepted; still working on it
 01a28f59-843f-72ac-b747-d2a943fe2f14,LR-50,ticket.created,1.3.0,deferred,20009,2026-12-19T18:00:18.300+00:00,2026-12-19T18:00:38.309+00:00,5,yes,handled,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-51,ticket.created,1.3.0,deferred,20010,2026-12-19T18:00:26.415+00:00,2026-12-19T18:00:46.424+00:00,13,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-48,ticket.created,1.3.0,deferred,20018,2026-12-19T18:00:26.424+00:00,2026-12-19T18:00:46.433+00:00,12,,not finished,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-51,ticket.created,1.3.0,deferred,20010,2026-12-19T18:00:26.415+00:00,2026-12-19T18:00:46.424+00:00,17,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-48,ticket.created,1.3.0,deferred,20018,2026-12-19T18:00:26.424+00:00,2026-12-19T18:00:46.433+00:00,17,yes,deferred,accepted; still working on it
 01a28f59-843f-72ac-b747-d2a943fe2f14,LK-27,ticket.created,1.3.0,deferred,20009,2026-12-19T18:00:34.878+00:00,2026-12-19T18:00:54.887+00:00,5,yes,handled,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-52,ticket.created,1.3.0,deferred,20002,2026-12-19T18:00:39.021+00:00,2026-12-19T18:00:59.024+00:00,12,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-53,ticket.created,1.3.0,deferred,20009,2026-12-19T18:01:09.612+00:00,2026-12-19T18:01:29.621+00:00,12,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-54,ticket.created,1.3.0,deferred,20009,2026-12-19T18:01:11.416+00:00,2026-12-19T18:01:31.426+00:00,12,,not finished,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-52,ticket.created,1.3.0,deferred,20002,2026-12-19T18:00:39.021+00:00,2026-12-19T18:00:59.024+00:00,17,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-53,ticket.created,1.3.0,deferred,20009,2026-12-19T18:01:09.612+00:00,2026-12-19T18:01:29.621+00:00,17,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-54,ticket.created,1.3.0,deferred,20009,2026-12-19T18:01:11.416+00:00,2026-12-19T18:01:31.426+00:00,17,yes,deferred,accepted; still working on it
 01a28f59-843f-72ac-b747-d2a943fe2f14,LR-55,ticket.created,1.3.0,deferred,20009,2026-12-19T18:01:19.000+00:00,2026-12-19T18:01:39.010+00:00,5,yes,handled,accepted; still working on it
 01a28f59-843f-72ac-b747-d2a943fe2f14,LR-56,ticket.created,1.3.0,deferred,20009,2026-12-19T18:01:32.027+00:00,2026-12-19T18:01:52.037+00:00,5,yes,handled,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-57,ticket.created,1.3.0,deferred,20009,2026-12-19T18:01:39.622+00:00,2026-12-19T18:01:59.631+00:00,12,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-58,ticket.created,1.3.0,deferred,20009,2026-12-19T18:01:56.551+00:00,2026-12-19T18:02:16.561+00:00,12,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-59,ticket.created,1.3.0,deferred,20009,2026-12-19T18:02:04.565+00:00,2026-12-19T18:02:24.574+00:00,12,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-60,ticket.created,1.3.0,deferred,20009,2026-12-19T18:04:13.982+00:00,2026-12-19T18:04:33.991+00:00,12,,not finished,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-57,ticket.created,1.3.0,deferred,20009,2026-12-19T18:01:39.622+00:00,2026-12-19T18:01:59.631+00:00,17,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-58,ticket.created,1.3.0,deferred,20009,2026-12-19T18:01:56.551+00:00,2026-12-19T18:02:16.561+00:00,17,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-59,ticket.created,1.3.0,deferred,20009,2026-12-19T18:02:04.565+00:00,2026-12-19T18:02:24.574+00:00,17,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-60,ticket.created,1.3.0,deferred,20009,2026-12-19T18:04:13.982+00:00,2026-12-19T18:04:33.991+00:00,17,yes,deferred,accepted; still working on it
 01a28f59-843f-72ac-b747-d2a943fe2f14,LR-61,ticket.created,1.3.0,deferred,20003,2026-12-19T18:04:22.192+00:00,2026-12-19T18:04:42.196+00:00,4,yes,handled,accepted; still working on it
 01a28f59-843f-72ac-b747-d2a943fe2f14,LR-62,ticket.created,1.3.0,deferred,20010,2026-12-19T18:04:23.083+00:00,2026-12-19T18:04:43.093+00:00,4,yes,handled,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-63,ticket.created,1.3.0,deferred,20009,2026-12-19T18:04:25.122+00:00,2026-12-19T18:04:45.131+00:00,12,,not finished,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-63,ticket.created,1.3.0,deferred,20009,2026-12-19T18:04:25.122+00:00,2026-12-19T18:04:45.131+00:00,17,yes,deferred,accepted; still working on it
 01a28f59-843f-72ac-b747-d2a943fe2f14,LK-28,ticket.created,1.3.0,deferred,20009,2026-12-19T18:04:42.693+00:00,2026-12-19T18:05:02.702+00:00,4,yes,handled,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-64,ticket.created,1.3.0,deferred,20009,2026-12-19T18:05:25.547+00:00,2026-12-19T18:05:45.556+00:00,12,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-65,ticket.created,1.3.0,deferred,20009,2026-12-19T18:05:26.264+00:00,2026-12-19T18:05:46.274+00:00,13,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-66,ticket.created,1.3.0,deferred,20009,2026-12-19T18:05:27.503+00:00,2026-12-19T18:05:47.512+00:00,13,,not finished,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-64,ticket.created,1.3.0,deferred,20009,2026-12-19T18:05:25.547+00:00,2026-12-19T18:05:45.556+00:00,17,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-65,ticket.created,1.3.0,deferred,20009,2026-12-19T18:05:26.264+00:00,2026-12-19T18:05:46.274+00:00,17,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-66,ticket.created,1.3.0,deferred,20009,2026-12-19T18:05:27.503+00:00,2026-12-19T18:05:47.512+00:00,17,yes,deferred,accepted; still working on it
 01a28f59-843f-72ac-b747-d2a943fe2f14,LR-67,ticket.created,1.3.0,deferred,20010,2026-12-19T18:05:41.693+00:00,2026-12-19T18:06:01.702+00:00,3,yes,handled,accepted; still working on it
 01a28f59-843f-72ac-b747-d2a943fe2f14,LR-68,ticket.created,1.3.0,deferred,20010,2026-12-19T18:05:48.922+00:00,2026-12-19T18:06:08.932+00:00,3,yes,handled,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-69,ticket.created,1.3.0,deferred,20010,2026-12-19T18:05:59.109+00:00,2026-12-19T18:06:19.119+00:00,12,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-70,ticket.created,1.3.0,deferred,20009,2026-12-19T18:06:13.695+00:00,2026-12-19T18:06:33.705+00:00,13,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-71,ticket.created,1.3.0,deferred,20010,2026-12-19T18:06:28.749+00:00,2026-12-19T18:06:48.759+00:00,12,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-72,ticket.created,1.3.0,deferred,20009,2026-12-19T18:06:37.526+00:00,2026-12-19T18:06:57.535+00:00,12,,not finished,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-69,ticket.created,1.3.0,deferred,20010,2026-12-19T18:05:59.109+00:00,2026-12-19T18:06:19.119+00:00,17,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-70,ticket.created,1.3.0,deferred,20009,2026-12-19T18:06:13.695+00:00,2026-12-19T18:06:33.705+00:00,17,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-71,ticket.created,1.3.0,deferred,20010,2026-12-19T18:06:28.749+00:00,2026-12-19T18:06:48.759+00:00,17,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-72,ticket.created,1.3.0,deferred,20009,2026-12-19T18:06:37.526+00:00,2026-12-19T18:06:57.535+00:00,17,yes,deferred,accepted; still working on it
 01a28f59-843f-72ac-b747-d2a943fe2f14,LR-73,ticket.created,1.3.0,deferred,20010,2026-12-19T18:06:46.229+00:00,2026-12-19T18:07:06.239+00:00,3,yes,handled,accepted; still working on it
 01a28f59-843f-72ac-b747-d2a943fe2f14,LR-74,ticket.created,1.3.0,deferred,20009,2026-12-19T18:07:05.993+00:00,2026-12-19T18:07:26.002+00:00,2,yes,handled,accepted; still working on it
 01a28f59-843f-72ac-b747-d2a943fe2f14,LK-37,ticket.created,1.3.0,deferred,20010,2026-12-19T18:07:28.475+00:00,2026-12-19T18:07:48.485+00:00,2,yes,handled,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-75,ticket.created,1.3.0,deferred,20010,2026-12-19T18:07:29.444+00:00,2026-12-19T18:07:49.454+00:00,13,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-76,ticket.created,1.3.0,deferred,20004,2026-12-19T18:07:43.311+00:00,2026-12-19T18:08:03.316+00:00,12,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-77,ticket.created,1.3.0,deferred,20009,2026-12-19T18:08:01.579+00:00,2026-12-19T18:08:21.589+00:00,12,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-78,ticket.created,1.3.0,deferred,20009,2026-12-19T18:08:33.761+00:00,2026-12-19T18:08:53.771+00:00,12,,not finished,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-75,ticket.created,1.3.0,deferred,20010,2026-12-19T18:07:29.444+00:00,2026-12-19T18:07:49.454+00:00,17,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-76,ticket.created,1.3.0,deferred,20004,2026-12-19T18:07:43.311+00:00,2026-12-19T18:08:03.316+00:00,17,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-77,ticket.created,1.3.0,deferred,20009,2026-12-19T18:08:01.579+00:00,2026-12-19T18:08:21.589+00:00,15,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-78,ticket.created,1.3.0,deferred,20009,2026-12-19T18:08:33.761+00:00,2026-12-19T18:08:53.771+00:00,17,yes,deferred,accepted; still working on it
 01a28f59-843f-72ac-b747-d2a943fe2f14,LR-79,ticket.created,1.3.0,deferred,20009,2026-12-19T18:08:37.876+00:00,2026-12-19T18:08:57.886+00:00,1,yes,handled,accepted; still working on it
 01a28f59-843f-72ac-b747-d2a943fe2f14,LR-80,ticket.created,1.3.0,deferred,20010,2026-12-19T18:08:43.339+00:00,2026-12-19T18:09:03.349+00:00,3,yes,handled,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-81,ticket.created,1.3.0,deferred,20002,2026-12-19T18:08:51.490+00:00,2026-12-19T18:09:11.492+00:00,12,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-82,ticket.created,1.3.0,deferred,20010,2026-12-19T18:09:04.955+00:00,2026-12-19T18:09:24.957+00:00,12,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-83,ticket.created,1.3.0,deferred,20009,2026-12-19T18:09:22.959+00:00,2026-12-19T18:09:42.968+00:00,12,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-84,ticket.created,1.3.0,deferred,20009,2026-12-19T18:10:14.375+00:00,2026-12-19T18:10:34.385+00:00,12,,not finished,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-81,ticket.created,1.3.0,deferred,20002,2026-12-19T18:08:51.490+00:00,2026-12-19T18:09:11.492+00:00,17,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-82,ticket.created,1.3.0,deferred,20010,2026-12-19T18:09:04.955+00:00,2026-12-19T18:09:24.957+00:00,17,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-83,ticket.created,1.3.0,deferred,20009,2026-12-19T18:09:22.959+00:00,2026-12-19T18:09:42.968+00:00,17,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-84,ticket.created,1.3.0,deferred,20009,2026-12-19T18:10:14.375+00:00,2026-12-19T18:10:34.385+00:00,17,yes,deferred,accepted; still working on it
 01a28f59-843f-72ac-b747-d2a943fe2f14,LR-85,ticket.created,1.3.0,deferred,20010,2026-12-19T18:10:17.735+00:00,2026-12-19T18:10:37.745+00:00,1,yes,handled,accepted; still working on it
 01a28f59-843f-72ac-b747-d2a943fe2f14,LR-86,ticket.created,1.3.0,deferred,20002,2026-12-19T18:10:18.554+00:00,2026-12-19T18:10:38.557+00:00,1,yes,handled,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-87,ticket.created,1.3.0,deferred,20010,2026-12-19T18:10:33.828+00:00,2026-12-19T18:10:53.838+00:00,13,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-88,ticket.created,1.3.0,deferred,20010,2026-12-19T18:10:35.656+00:00,2026-12-19T18:10:55.666+00:00,13,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-89,ticket.created,1.3.0,deferred,20010,2026-12-19T18:10:44.786+00:00,2026-12-19T18:11:04.796+00:00,12,,not finished,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-87,ticket.created,1.3.0,deferred,20010,2026-12-19T18:10:33.828+00:00,2026-12-19T18:10:53.838+00:00,17,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-88,ticket.created,1.3.0,deferred,20010,2026-12-19T18:10:35.656+00:00,2026-12-19T18:10:55.666+00:00,17,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-89,ticket.created,1.3.0,deferred,20010,2026-12-19T18:10:44.786+00:00,2026-12-19T18:11:04.796+00:00,17,yes,deferred,accepted; still working on it
 01a28f59-843f-72ac-b747-d2a943fe2f14,LK-21,ticket.created,1.3.0,deferred,20009,2026-12-19T18:10:45.164+00:00,2026-12-19T18:11:05.174+00:00,1,yes,handled,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-90,ticket.created,1.3.0,deferred,20009,2026-12-19T18:10:58.992+00:00,2026-12-19T18:11:19.001+00:00,13,,not finished,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-90,ticket.created,1.3.0,deferred,20009,2026-12-19T18:10:58.992+00:00,2026-12-19T18:11:19.001+00:00,17,yes,deferred,accepted; still working on it
 01a28f59-843f-72ac-b747-d2a943fe2f14,LR-91,ticket.created,1.3.0,handled,17320,2026-12-19T18:11:07.439+00:00,2026-12-19T18:11:24.759+00:00,1,,handled,R5 review needed: the delivery day
-01a28f59-843f-72ac-b747-d2a943fe2f14,LK-22,ticket.created,1.3.0,deferred,20009,2026-12-19T18:18:53.855+00:00,2026-12-19T18:19:13.864+00:00,12,,not finished,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LK-22,ticket.created,1.3.0,deferred,20009,2026-12-19T18:18:53.855+00:00,2026-12-19T18:19:13.864+00:00,14,yes,deferred,accepted; still working on it
 01a28f59-843f-72ac-b747-d2a943fe2f14,LR-92,ticket.created,1.3.0,handled,3652,2026-12-19T18:18:54.671+00:00,2026-12-19T18:18:58.323+00:00,1,,handled,R3 review needed: the order lines
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-104,ticket.created,1.3.0,deferred,20013,2026-12-19T18:21:21.205+00:00,2026-12-19T18:21:41.217+00:00,11,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-105,ticket.created,1.3.0,deferred,20009,2026-12-19T18:21:33.070+00:00,2026-12-19T18:21:53.079+00:00,11,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-103,ticket.created,1.3.0,deferred,20009,2026-12-19T18:21:39.431+00:00,2026-12-19T18:21:59.441+00:00,10,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-106,ticket.created,1.3.0,deferred,20010,2026-12-19T18:21:50.623+00:00,2026-12-19T18:22:10.633+00:00,10,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-107,ticket.created,1.3.0,deferred,20009,2026-12-19T18:22:02.983+00:00,2026-12-19T18:22:22.992+00:00,8,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-108,ticket.created,1.3.0,deferred,20009,2026-12-19T18:22:10.898+00:00,2026-12-19T18:22:30.907+00:00,9,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-109,ticket.created,1.3.0,deferred,20009,2026-12-19T18:22:23.262+00:00,2026-12-19T18:22:43.272+00:00,9,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-110,ticket.created,1.3.0,deferred,20009,2026-12-19T18:22:33.893+00:00,2026-12-19T18:22:53.903+00:00,7,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-111,ticket.created,,,,2026-12-19T18:22:58.994+00:00,,7,,not finished,
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-112,ticket.created,,,,2026-12-19T18:22:59.170+00:00,,6,,not finished,
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-113,ticket.created,,,,2026-12-19T18:23:14.561+00:00,,6,,not finished,
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-115,ticket.created,1.3.0,deferred,11,2026-12-19T18:23:36.048+00:00,2026-12-19T18:23:36.060+00:00,5,,not finished,"accepted; on hold, will be finished"
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-116,ticket.created,1.3.0,deferred,8,2026-12-19T18:23:46.269+00:00,2026-12-19T18:23:46.278+00:00,5,,not finished,"accepted; on hold, will be finished"
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-114,ticket.created,1.3.0,deferred,8,2026-12-19T18:23:56.286+00:00,2026-12-19T18:23:56.295+00:00,5,,not finished,"accepted; on hold, will be finished"
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-117,ticket.created,1.3.0,deferred,8,2026-12-19T18:24:00.020+00:00,2026-12-19T18:24:00.028+00:00,4,,not finished,"accepted; on hold, will be finished"
-01a28f59-843f-72ac-b747-d2a943fe2f14,LK-29,ticket.created,1.3.0,deferred,8,2026-12-19T18:24:05.104+00:00,2026-12-19T18:24:05.113+00:00,4,,not finished,"accepted; on hold, will be finished"
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-118,ticket.created,1.3.0,deferred,8,2026-12-19T18:24:13.850+00:00,2026-12-19T18:24:13.859+00:00,4,,not finished,"accepted; on hold, will be finished"
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-119,ticket.created,1.3.0,deferred,8,2026-12-19T18:24:24.622+00:00,2026-12-19T18:24:24.631+00:00,4,,not finished,"accepted; on hold, will be finished"
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-120,ticket.created,1.3.0,deferred,8,2026-12-19T18:24:35.667+00:00,2026-12-19T18:24:35.676+00:00,4,,not finished,"accepted; on hold, will be finished"
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-121,ticket.created,1.3.0,deferred,8,2026-12-19T18:24:48.335+00:00,2026-12-19T18:24:48.343+00:00,4,,not finished,"accepted; on hold, will be finished"
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-122,ticket.created,1.3.0,deferred,8,2026-12-19T18:25:02.813+00:00,2026-12-19T18:25:02.821+00:00,4,,not finished,"accepted; on hold, will be finished"
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-123,ticket.created,1.3.0,deferred,8,2026-12-19T18:25:14.048+00:00,2026-12-19T18:25:14.057+00:00,4,,not finished,"accepted; on hold, will be finished"
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-124,ticket.created,1.3.0,deferred,8,2026-12-19T18:25:24.814+00:00,2026-12-19T18:25:24.823+00:00,4,,not finished,"accepted; on hold, will be finished"
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-125,ticket.created,1.3.0,deferred,8,2026-12-19T18:25:33.709+00:00,2026-12-19T18:25:33.717+00:00,5,,not finished,"accepted; on hold, will be finished"
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-126,ticket.created,1.3.0,deferred,8,2026-12-19T18:25:45.525+00:00,2026-12-19T18:25:45.534+00:00,4,,not finished,"accepted; on hold, will be finished"
-01a28f59-843f-72ac-b747-d2a943fe2f14,LK-30,ticket.created,1.3.0,deferred,8,2026-12-19T18:25:47.687+00:00,2026-12-19T18:25:47.695+00:00,4,,not finished,"accepted; on hold, will be finished"
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-127,ticket.created,1.3.0,deferred,7,2026-12-19T18:25:59.693+00:00,2026-12-19T18:25:59.700+00:00,4,,not finished,"accepted; on hold, will be finished"
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-128,ticket.created,1.3.0,deferred,9,2026-12-19T18:26:08.845+00:00,2026-12-19T18:26:08.854+00:00,4,,not finished,"accepted; on hold, will be finished"
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-129,ticket.created,1.3.0,deferred,8,2026-12-19T18:26:19.905+00:00,2026-12-19T18:26:19.914+00:00,4,,not finished,"accepted; on hold, will be finished"
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-130,ticket.created,1.3.0,deferred,8,2026-12-19T18:26:32.780+00:00,2026-12-19T18:26:32.789+00:00,4,,not finished,"accepted; on hold, will be finished"
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-131,ticket.created,1.3.0,deferred,8,2026-12-19T18:26:54.853+00:00,2026-12-19T18:26:54.861+00:00,4,,not finished,"accepted; on hold, will be finished"
-01a28f59-843f-72ac-b747-d2a943fe2f14,LK-38,ticket.created,1.3.0,deferred,8,2026-12-19T18:27:06.355+00:00,2026-12-19T18:27:06.364+00:00,4,,not finished,"accepted; on hold, will be finished"
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-132,ticket.created,1.3.0,deferred,8,2026-12-19T18:27:07.390+00:00,2026-12-19T18:27:07.399+00:00,4,,not finished,"accepted; on hold, will be finished"
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-133,ticket.created,1.3.0,deferred,9,2026-12-19T18:27:20.992+00:00,2026-12-19T18:27:21.001+00:00,5,,not finished,"accepted; on hold, will be finished"
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-134,ticket.created,1.3.0,deferred,8,2026-12-19T18:27:32.795+00:00,2026-12-19T18:27:32.804+00:00,5,,not finished,"accepted; on hold, will be finished"
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-135,ticket.created,1.3.0,deferred,9,2026-12-19T18:27:43.080+00:00,2026-12-19T18:27:43.088+00:00,5,,not finished,"accepted; on hold, will be finished"
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-136,ticket.created,1.3.0,deferred,9,2026-12-19T18:27:54.501+00:00,2026-12-19T18:27:54.510+00:00,4,,not finished,"accepted; on hold, will be finished"
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-137,ticket.created,1.3.0,deferred,9,2026-12-19T18:28:08.699+00:00,2026-12-19T18:28:08.708+00:00,4,,not finished,"accepted; on hold, will be finished"
-01a28f59-843f-72ac-b747-d2a943fe2f14,LK-31,ticket.created,1.3.0,deferred,9,2026-12-19T18:28:16.440+00:00,2026-12-19T18:28:16.449+00:00,4,,not finished,"accepted; on hold, will be finished"
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-138,ticket.created,1.3.0,deferred,9,2026-12-19T18:28:20.122+00:00,2026-12-19T18:28:20.131+00:00,4,,not finished,"accepted; on hold, will be finished"
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-139,ticket.created,1.3.0,deferred,9,2026-12-19T18:28:30.380+00:00,2026-12-19T18:28:30.389+00:00,4,,not finished,"accepted; on hold, will be finished"
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-140,ticket.created,1.3.0,deferred,8,2026-12-19T18:28:45.749+00:00,2026-12-19T18:28:45.757+00:00,5,,not finished,"accepted; on hold, will be finished"
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-141,ticket.created,1.3.0,deferred,9,2026-12-19T18:29:00.065+00:00,2026-12-19T18:29:00.074+00:00,5,,not finished,"accepted; on hold, will be finished"
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-142,ticket.created,1.3.0,deferred,8,2026-12-19T18:29:08.676+00:00,2026-12-19T18:29:08.685+00:00,4,,not finished,"accepted; on hold, will be finished"
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-143,ticket.created,1.3.0,deferred,8,2026-12-19T18:29:22.816+00:00,2026-12-19T18:29:22.824+00:00,4,,not finished,"accepted; on hold, will be finished"
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-144,ticket.created,1.3.0,deferred,8,2026-12-19T18:29:34.204+00:00,2026-12-19T18:29:34.213+00:00,2,,not finished,"accepted; on hold, will be finished"
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-145,ticket.created,1.3.0,deferred,9,2026-12-19T18:29:44.628+00:00,2026-12-19T18:29:44.636+00:00,2,,not finished,"accepted; on hold, will be finished"
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-147,ticket.created,1.3.0,deferred,20016,2026-12-19T18:30:13.033+00:00,2026-12-19T18:30:33.049+00:00,5,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-148,ticket.created,1.3.0,deferred,20015,2026-12-19T18:30:21.322+00:00,2026-12-19T18:30:41.337+00:00,5,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-146,ticket.created,1.3.0,deferred,20011,2026-12-19T18:30:31.607+00:00,2026-12-19T18:30:51.619+00:00,5,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-149,ticket.created,1.3.0,deferred,20012,2026-12-19T18:30:34.623+00:00,2026-12-19T18:30:54.635+00:00,5,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LK-32,ticket.created,1.3.0,deferred,20011,2026-12-19T18:30:35.163+00:00,2026-12-19T18:30:55.175+00:00,5,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-150,ticket.created,1.3.0,deferred,20011,2026-12-19T18:30:43.421+00:00,2026-12-19T18:31:03.433+00:00,5,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-151,ticket.created,1.3.0,deferred,20012,2026-12-19T18:30:55.936+00:00,2026-12-19T18:31:15.948+00:00,5,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-152,ticket.created,1.3.0,deferred,20011,2026-12-19T18:31:10.544+00:00,2026-12-19T18:31:30.556+00:00,5,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-153,ticket.created,1.3.0,deferred,20012,2026-12-19T18:31:22.694+00:00,2026-12-19T18:31:42.707+00:00,5,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-154,ticket.created,1.3.0,deferred,20012,2026-12-19T18:31:39.086+00:00,2026-12-19T18:31:59.098+00:00,5,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-155,ticket.created,1.3.0,deferred,20012,2026-12-19T18:31:55.516+00:00,2026-12-19T18:32:15.529+00:00,5,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-156,ticket.created,1.3.0,deferred,20012,2026-12-19T18:32:04.277+00:00,2026-12-19T18:32:24.289+00:00,5,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-157,ticket.created,1.3.0,deferred,20012,2026-12-19T18:32:12.883+00:00,2026-12-19T18:32:32.895+00:00,5,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-158,ticket.created,1.3.0,deferred,20004,2026-12-19T18:32:24.542+00:00,2026-12-19T18:32:44.546+00:00,5,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-159,ticket.created,1.3.0,deferred,20012,2026-12-19T18:32:35.612+00:00,2026-12-19T18:32:55.624+00:00,5,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-160,ticket.created,1.3.0,deferred,20005,2026-12-19T18:32:50.195+00:00,2026-12-19T18:33:10.200+00:00,5,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LW-1,ticket.created,1.3.0,deferred,20005,2026-12-19T18:32:59.081+00:00,2026-12-19T18:33:19.086+00:00,5,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LW-2,ticket.created,1.3.0,deferred,20017,2026-12-19T18:32:59.434+00:00,2026-12-19T18:33:19.451+00:00,5,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LK-33,ticket.created,1.3.0,deferred,20022,2026-12-19T18:32:59.446+00:00,2026-12-19T18:33:19.456+00:00,5,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-161,ticket.created,1.3.0,deferred,20012,2026-12-19T18:33:06.958+00:00,2026-12-19T18:33:26.970+00:00,5,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LW-3,ticket.created,1.3.0,deferred,20004,2026-12-19T18:33:06.991+00:00,2026-12-19T18:33:26.995+00:00,5,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LW-4,ticket.created,1.3.0,deferred,20012,2026-12-19T18:33:08.312+00:00,2026-12-19T18:33:28.324+00:00,5,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LW-5,ticket.created,1.3.0,deferred,20012,2026-12-19T18:33:12.168+00:00,2026-12-19T18:33:32.180+00:00,5,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LW-6,ticket.created,1.3.0,deferred,20012,2026-12-19T18:33:15.977+00:00,2026-12-19T18:33:35.989+00:00,5,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-162,ticket.created,1.3.0,deferred,20017,2026-12-19T18:33:19.440+00:00,2026-12-19T18:33:39.457+00:00,5,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LW-7,ticket.created,1.3.0,deferred,20028,2026-12-19T18:33:19.456+00:00,2026-12-19T18:33:39.469+00:00,5,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LW-8,ticket.created,1.3.0,deferred,20011,2026-12-19T18:33:20.581+00:00,2026-12-19T18:33:40.593+00:00,5,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LW-9,ticket.created,1.3.0,deferred,20012,2026-12-19T18:33:24.473+00:00,2026-12-19T18:33:44.485+00:00,5,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LW-10,ticket.created,1.3.0,deferred,20012,2026-12-19T18:33:37.185+00:00,2026-12-19T18:33:57.197+00:00,4,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-163,ticket.created,1.3.0,deferred,20022,2026-12-19T18:33:37.197+00:00,2026-12-19T18:33:57.209+00:00,4,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LW-11,ticket.created,1.3.0,deferred,20012,2026-12-19T18:33:39.767+00:00,2026-12-19T18:33:59.779+00:00,4,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LW-12,ticket.created,1.3.0,deferred,20011,2026-12-19T18:33:40.868+00:00,2026-12-19T18:34:00.879+00:00,4,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-164,ticket.created,1.3.0,deferred,20011,2026-12-19T18:33:41.165+00:00,2026-12-19T18:34:01.177+00:00,4,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LW-13,ticket.created,1.3.0,deferred,20012,2026-12-19T18:33:42.318+00:00,2026-12-19T18:34:02.330+00:00,4,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LW-14,ticket.created,1.3.0,deferred,20011,2026-12-19T18:33:43.795+00:00,2026-12-19T18:34:03.806+00:00,5,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LW-15,ticket.created,1.3.0,deferred,20006,2026-12-19T18:33:43.880+00:00,2026-12-19T18:34:03.886+00:00,5,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LW-16,ticket.created,1.3.0,deferred,20011,2026-12-19T18:33:44.649+00:00,2026-12-19T18:34:04.660+00:00,5,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LW-17,ticket.created,1.3.0,deferred,20015,2026-12-19T18:33:47.009+00:00,2026-12-19T18:34:07.025+00:00,4,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-165,ticket.created,1.3.0,deferred,20012,2026-12-19T18:33:53.197+00:00,2026-12-19T18:34:13.210+00:00,4,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LW-18,ticket.created,1.3.0,deferred,20005,2026-12-19T18:34:04.549+00:00,2026-12-19T18:34:24.554+00:00,5,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LW-19,ticket.created,1.3.0,deferred,20009,2026-12-19T18:34:04.554+00:00,2026-12-19T18:34:24.561+00:00,4,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LW-20,ticket.created,1.3.0,deferred,20012,2026-12-19T18:34:07.676+00:00,2026-12-19T18:34:27.688+00:00,4,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LW-21,ticket.created,1.3.0,deferred,20012,2026-12-19T18:34:08.095+00:00,2026-12-19T18:34:28.107+00:00,4,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LW-22,ticket.created,1.3.0,deferred,20012,2026-12-19T18:34:09.000+00:00,2026-12-19T18:34:29.012+00:00,4,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-166,ticket.created,1.3.0,deferred,20005,2026-12-19T18:34:09.078+00:00,2026-12-19T18:34:29.084+00:00,4,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LW-23,ticket.created,1.3.0,deferred,20012,2026-12-19T18:34:09.820+00:00,2026-12-19T18:34:29.832+00:00,4,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LK-39,ticket.created,1.3.0,deferred,20015,2026-12-19T18:34:10.499+00:00,2026-12-19T18:34:30.514+00:00,4,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LW-24,ticket.created,1.3.0,deferred,20014,2026-12-19T18:34:11.151+00:00,2026-12-19T18:34:31.166+00:00,4,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LW-25,ticket.created,1.3.0,deferred,20012,2026-12-19T18:34:13.404+00:00,2026-12-19T18:34:33.416+00:00,4,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-167,ticket.created,1.3.0,deferred,20004,2026-12-19T18:34:18.775+00:00,2026-12-19T18:34:38.779+00:00,4,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LW-26,ticket.created,1.3.0,deferred,20005,2026-12-19T18:34:25.497+00:00,2026-12-19T18:34:45.502+00:00,4,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LW-27,ticket.created,1.3.0,deferred,20012,2026-12-19T18:34:25.970+00:00,2026-12-19T18:34:45.982+00:00,4,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LW-28,ticket.created,1.3.0,deferred,20012,2026-12-19T18:34:28.456+00:00,2026-12-19T18:34:48.469+00:00,4,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LW-29,ticket.created,1.3.0,deferred,20004,2026-12-19T18:34:29.030+00:00,2026-12-19T18:34:49.035+00:00,4,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-168,ticket.created,1.3.0,deferred,20012,2026-12-19T18:34:30.971+00:00,2026-12-19T18:34:50.983+00:00,4,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-169,ticket.created,1.3.0,deferred,20013,2026-12-19T18:34:43.360+00:00,2026-12-19T18:35:03.373+00:00,4,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-170,ticket.created,1.3.0,deferred,20012,2026-12-19T18:34:54.582+00:00,2026-12-19T18:35:14.594+00:00,4,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-171,ticket.created,1.3.0,deferred,20012,2026-12-19T18:35:13.953+00:00,2026-12-19T18:35:33.965+00:00,4,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LK-34,ticket.created,1.3.0,deferred,20015,2026-12-19T18:35:18.591+00:00,2026-12-19T18:35:38.606+00:00,4,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-172,ticket.created,1.3.0,deferred,20012,2026-12-19T18:35:18.723+00:00,2026-12-19T18:35:38.736+00:00,4,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-173,ticket.created,1.3.0,deferred,20012,2026-12-19T18:35:30.085+00:00,2026-12-19T18:35:50.097+00:00,4,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-174,ticket.created,1.3.0,deferred,20012,2026-12-19T18:35:43.673+00:00,2026-12-19T18:36:03.685+00:00,4,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-175,ticket.created,1.3.0,deferred,20012,2026-12-19T18:35:56.419+00:00,2026-12-19T18:36:16.432+00:00,3,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-176,ticket.created,1.3.0,deferred,20012,2026-12-19T18:36:05.586+00:00,2026-12-19T18:36:25.599+00:00,2,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-177,ticket.created,1.3.0,deferred,20011,2026-12-19T18:36:16.985+00:00,2026-12-19T18:36:36.997+00:00,2,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LK-35,ticket.created,1.3.0,deferred,20012,2026-12-19T18:36:24.542+00:00,2026-12-19T18:36:44.554+00:00,2,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-178,ticket.created,1.3.0,deferred,20012,2026-12-19T18:36:32.602+00:00,2026-12-19T18:36:52.614+00:00,2,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-179,ticket.created,1.3.0,deferred,20012,2026-12-19T18:36:41.931+00:00,2026-12-19T18:37:01.944+00:00,2,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-180,ticket.created,1.3.0,deferred,20012,2026-12-19T18:36:53.603+00:00,2026-12-19T18:37:13.615+00:00,2,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-181,ticket.created,1.3.0,deferred,20011,2026-12-19T18:37:05.931+00:00,2026-12-19T18:37:25.942+00:00,2,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-182,ticket.created,1.3.0,deferred,20012,2026-12-19T18:37:17.234+00:00,2026-12-19T18:37:37.246+00:00,2,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-183,ticket.created,1.3.0,deferred,20012,2026-12-19T18:37:27.580+00:00,2026-12-19T18:37:47.592+00:00,2,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LK-40,ticket.created,1.3.0,deferred,20013,2026-12-19T18:37:38.482+00:00,2026-12-19T18:37:58.496+00:00,2,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-184,ticket.created,1.3.0,deferred,20012,2026-12-19T18:37:40.995+00:00,2026-12-19T18:38:01.007+00:00,2,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-185,ticket.created,1.3.0,deferred,20012,2026-12-19T18:37:51.822+00:00,2026-12-19T18:38:11.835+00:00,2,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-186,ticket.created,1.3.0,deferred,20012,2026-12-19T18:38:04.862+00:00,2026-12-19T18:38:24.874+00:00,2,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-187,ticket.created,1.3.0,deferred,20010,2026-12-19T18:38:15.362+00:00,2026-12-19T18:38:35.372+00:00,1,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-188,ticket.created,1.3.0,deferred,20011,2026-12-19T18:38:27.421+00:00,2026-12-19T18:38:47.433+00:00,1,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-189,ticket.created,1.3.0,deferred,20005,2026-12-19T18:38:41.833+00:00,2026-12-19T18:39:01.839+00:00,1,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-190,ticket.created,1.3.0,deferred,20012,2026-12-19T18:38:53.226+00:00,2026-12-19T18:39:13.238+00:00,1,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-191,ticket.created,1.3.0,deferred,20014,2026-12-19T18:39:13.440+00:00,2026-12-19T18:39:33.454+00:00,1,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-192,ticket.created,1.3.0,deferred,20013,2026-12-19T18:39:16.816+00:00,2026-12-19T18:39:36.829+00:00,1,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-193,ticket.created,1.3.0,deferred,20011,2026-12-19T18:39:32.545+00:00,2026-12-19T18:39:52.557+00:00,1,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-194,ticket.created,1.3.0,deferred,20012,2026-12-19T18:39:43.912+00:00,2026-12-19T18:40:03.923+00:00,1,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-195,ticket.created,1.3.0,deferred,20012,2026-12-19T18:39:52.849+00:00,2026-12-19T18:40:12.861+00:00,1,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-196,ticket.created,1.3.0,deferred,20011,2026-12-19T18:40:05.963+00:00,2026-12-19T18:40:25.975+00:00,1,,not finished,accepted; still working on it
-01a28f59-843f-72ac-b747-d2a943fe2f14,LR-197,ticket.created,,,,2026-12-19T18:40:28.650+00:00,,1,,not finished,
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-104,ticket.created,1.3.0,deferred,20013,2026-12-19T18:21:21.205+00:00,2026-12-19T18:21:41.217+00:00,16,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-105,ticket.created,1.3.0,deferred,20009,2026-12-19T18:21:33.070+00:00,2026-12-19T18:21:53.079+00:00,15,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-103,ticket.created,1.3.0,deferred,20009,2026-12-19T18:21:39.431+00:00,2026-12-19T18:21:59.441+00:00,15,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-106,ticket.created,1.3.0,deferred,20010,2026-12-19T18:21:50.623+00:00,2026-12-19T18:22:10.633+00:00,14,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-107,ticket.created,1.3.0,deferred,20009,2026-12-19T18:22:02.983+00:00,2026-12-19T18:22:22.992+00:00,13,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-108,ticket.created,1.3.0,deferred,20009,2026-12-19T18:22:10.898+00:00,2026-12-19T18:22:30.907+00:00,13,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-109,ticket.created,1.3.0,deferred,20009,2026-12-19T18:22:23.262+00:00,2026-12-19T18:22:43.272+00:00,13,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-110,ticket.created,1.3.0,deferred,20009,2026-12-19T18:22:33.893+00:00,2026-12-19T18:22:53.903+00:00,12,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-111,ticket.created,,,,2026-12-19T18:22:58.994+00:00,,11,,deferred,
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-112,ticket.created,,,,2026-12-19T18:22:59.170+00:00,,11,,deferred,
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-113,ticket.created,,,,2026-12-19T18:23:14.561+00:00,,11,,deferred,
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-115,ticket.created,1.3.0,deferred,11,2026-12-19T18:23:36.048+00:00,2026-12-19T18:23:36.060+00:00,9,yes,deferred,"accepted; on hold, will be finished"
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-116,ticket.created,1.3.0,deferred,8,2026-12-19T18:23:46.269+00:00,2026-12-19T18:23:46.278+00:00,9,yes,deferred,"accepted; on hold, will be finished"
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-114,ticket.created,1.3.0,deferred,8,2026-12-19T18:23:56.286+00:00,2026-12-19T18:23:56.295+00:00,9,yes,deferred,"accepted; on hold, will be finished"
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-117,ticket.created,1.3.0,deferred,8,2026-12-19T18:24:00.020+00:00,2026-12-19T18:24:00.028+00:00,9,yes,deferred,"accepted; on hold, will be finished"
+01a28f59-843f-72ac-b747-d2a943fe2f14,LK-29,ticket.created,1.3.0,deferred,8,2026-12-19T18:24:05.104+00:00,2026-12-19T18:24:05.113+00:00,9,yes,deferred,"accepted; on hold, will be finished"
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-118,ticket.created,1.3.0,deferred,8,2026-12-19T18:24:13.850+00:00,2026-12-19T18:24:13.859+00:00,9,yes,deferred,"accepted; on hold, will be finished"
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-119,ticket.created,1.3.0,deferred,8,2026-12-19T18:24:24.622+00:00,2026-12-19T18:24:24.631+00:00,9,yes,deferred,"accepted; on hold, will be finished"
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-120,ticket.created,1.3.0,deferred,8,2026-12-19T18:24:35.667+00:00,2026-12-19T18:24:35.676+00:00,9,yes,deferred,"accepted; on hold, will be finished"
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-121,ticket.created,1.3.0,deferred,8,2026-12-19T18:24:48.335+00:00,2026-12-19T18:24:48.343+00:00,9,yes,deferred,"accepted; on hold, will be finished"
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-122,ticket.created,1.3.0,deferred,8,2026-12-19T18:25:02.813+00:00,2026-12-19T18:25:02.821+00:00,9,yes,deferred,"accepted; on hold, will be finished"
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-123,ticket.created,1.3.0,deferred,8,2026-12-19T18:25:14.048+00:00,2026-12-19T18:25:14.057+00:00,9,yes,deferred,"accepted; on hold, will be finished"
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-124,ticket.created,1.3.0,deferred,8,2026-12-19T18:25:24.814+00:00,2026-12-19T18:25:24.823+00:00,9,yes,deferred,"accepted; on hold, will be finished"
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-125,ticket.created,1.3.0,deferred,8,2026-12-19T18:25:33.709+00:00,2026-12-19T18:25:33.717+00:00,9,yes,deferred,"accepted; on hold, will be finished"
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-126,ticket.created,1.3.0,deferred,8,2026-12-19T18:25:45.525+00:00,2026-12-19T18:25:45.534+00:00,9,yes,deferred,"accepted; on hold, will be finished"
+01a28f59-843f-72ac-b747-d2a943fe2f14,LK-30,ticket.created,1.3.0,deferred,8,2026-12-19T18:25:47.687+00:00,2026-12-19T18:25:47.695+00:00,9,yes,deferred,"accepted; on hold, will be finished"
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-127,ticket.created,1.3.0,deferred,7,2026-12-19T18:25:59.693+00:00,2026-12-19T18:25:59.700+00:00,9,yes,deferred,"accepted; on hold, will be finished"
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-128,ticket.created,1.3.0,deferred,9,2026-12-19T18:26:08.845+00:00,2026-12-19T18:26:08.854+00:00,9,yes,deferred,"accepted; on hold, will be finished"
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-129,ticket.created,1.3.0,deferred,8,2026-12-19T18:26:19.905+00:00,2026-12-19T18:26:19.914+00:00,9,yes,deferred,"accepted; on hold, will be finished"
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-130,ticket.created,1.3.0,deferred,8,2026-12-19T18:26:32.780+00:00,2026-12-19T18:26:32.789+00:00,9,yes,deferred,"accepted; on hold, will be finished"
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-131,ticket.created,1.3.0,deferred,8,2026-12-19T18:26:54.853+00:00,2026-12-19T18:26:54.861+00:00,9,yes,deferred,"accepted; on hold, will be finished"
+01a28f59-843f-72ac-b747-d2a943fe2f14,LK-38,ticket.created,1.3.0,deferred,8,2026-12-19T18:27:06.355+00:00,2026-12-19T18:27:06.364+00:00,9,yes,deferred,"accepted; on hold, will be finished"
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-132,ticket.created,1.3.0,deferred,8,2026-12-19T18:27:07.390+00:00,2026-12-19T18:27:07.399+00:00,9,yes,deferred,"accepted; on hold, will be finished"
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-133,ticket.created,1.3.0,deferred,9,2026-12-19T18:27:20.992+00:00,2026-12-19T18:27:21.001+00:00,9,yes,deferred,"accepted; on hold, will be finished"
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-134,ticket.created,1.3.0,deferred,8,2026-12-19T18:27:32.795+00:00,2026-12-19T18:27:32.804+00:00,9,yes,deferred,"accepted; on hold, will be finished"
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-135,ticket.created,1.3.0,deferred,9,2026-12-19T18:27:43.080+00:00,2026-12-19T18:27:43.088+00:00,9,yes,deferred,"accepted; on hold, will be finished"
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-136,ticket.created,1.3.0,deferred,9,2026-12-19T18:27:54.501+00:00,2026-12-19T18:27:54.510+00:00,9,yes,deferred,"accepted; on hold, will be finished"
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-137,ticket.created,1.3.0,deferred,9,2026-12-19T18:28:08.699+00:00,2026-12-19T18:28:08.708+00:00,9,yes,deferred,"accepted; on hold, will be finished"
+01a28f59-843f-72ac-b747-d2a943fe2f14,LK-31,ticket.created,1.3.0,deferred,9,2026-12-19T18:28:16.440+00:00,2026-12-19T18:28:16.449+00:00,9,yes,deferred,"accepted; on hold, will be finished"
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-138,ticket.created,1.3.0,deferred,9,2026-12-19T18:28:20.122+00:00,2026-12-19T18:28:20.131+00:00,9,yes,deferred,"accepted; on hold, will be finished"
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-139,ticket.created,1.3.0,deferred,9,2026-12-19T18:28:30.380+00:00,2026-12-19T18:28:30.389+00:00,9,yes,deferred,"accepted; on hold, will be finished"
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-140,ticket.created,1.3.0,deferred,8,2026-12-19T18:28:45.749+00:00,2026-12-19T18:28:45.757+00:00,9,yes,deferred,"accepted; on hold, will be finished"
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-141,ticket.created,1.3.0,deferred,9,2026-12-19T18:29:00.065+00:00,2026-12-19T18:29:00.074+00:00,9,yes,deferred,"accepted; on hold, will be finished"
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-142,ticket.created,1.3.0,deferred,8,2026-12-19T18:29:08.676+00:00,2026-12-19T18:29:08.685+00:00,9,yes,deferred,"accepted; on hold, will be finished"
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-143,ticket.created,1.3.0,deferred,8,2026-12-19T18:29:22.816+00:00,2026-12-19T18:29:22.824+00:00,9,yes,deferred,"accepted; on hold, will be finished"
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-144,ticket.created,1.3.0,deferred,8,2026-12-19T18:29:34.204+00:00,2026-12-19T18:29:34.213+00:00,7,yes,deferred,"accepted; on hold, will be finished"
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-145,ticket.created,1.3.0,deferred,9,2026-12-19T18:29:44.628+00:00,2026-12-19T18:29:44.636+00:00,7,yes,deferred,"accepted; on hold, will be finished"
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-147,ticket.created,1.3.0,deferred,20016,2026-12-19T18:30:13.033+00:00,2026-12-19T18:30:33.049+00:00,10,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-148,ticket.created,1.3.0,deferred,20015,2026-12-19T18:30:21.322+00:00,2026-12-19T18:30:41.337+00:00,11,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-146,ticket.created,1.3.0,deferred,20011,2026-12-19T18:30:31.607+00:00,2026-12-19T18:30:51.619+00:00,10,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-149,ticket.created,1.3.0,deferred,20012,2026-12-19T18:30:34.623+00:00,2026-12-19T18:30:54.635+00:00,10,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LK-32,ticket.created,1.3.0,deferred,20011,2026-12-19T18:30:35.163+00:00,2026-12-19T18:30:55.175+00:00,10,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-150,ticket.created,1.3.0,deferred,20011,2026-12-19T18:30:43.421+00:00,2026-12-19T18:31:03.433+00:00,10,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-151,ticket.created,1.3.0,deferred,20012,2026-12-19T18:30:55.936+00:00,2026-12-19T18:31:15.948+00:00,10,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-152,ticket.created,1.3.0,deferred,20011,2026-12-19T18:31:10.544+00:00,2026-12-19T18:31:30.556+00:00,10,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-153,ticket.created,1.3.0,deferred,20012,2026-12-19T18:31:22.694+00:00,2026-12-19T18:31:42.707+00:00,10,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-154,ticket.created,1.3.0,deferred,20012,2026-12-19T18:31:39.086+00:00,2026-12-19T18:31:59.098+00:00,10,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-155,ticket.created,1.3.0,deferred,20012,2026-12-19T18:31:55.516+00:00,2026-12-19T18:32:15.529+00:00,10,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-156,ticket.created,1.3.0,deferred,20012,2026-12-19T18:32:04.277+00:00,2026-12-19T18:32:24.289+00:00,10,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-157,ticket.created,1.3.0,deferred,20012,2026-12-19T18:32:12.883+00:00,2026-12-19T18:32:32.895+00:00,10,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-158,ticket.created,1.3.0,deferred,20004,2026-12-19T18:32:24.542+00:00,2026-12-19T18:32:44.546+00:00,10,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-159,ticket.created,1.3.0,deferred,20012,2026-12-19T18:32:35.612+00:00,2026-12-19T18:32:55.624+00:00,10,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-160,ticket.created,1.3.0,deferred,20005,2026-12-19T18:32:50.195+00:00,2026-12-19T18:33:10.200+00:00,10,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LW-1,ticket.created,1.3.0,deferred,20005,2026-12-19T18:32:59.081+00:00,2026-12-19T18:33:19.086+00:00,10,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LW-2,ticket.created,1.3.0,deferred,20017,2026-12-19T18:32:59.434+00:00,2026-12-19T18:33:19.451+00:00,10,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LK-33,ticket.created,1.3.0,deferred,20022,2026-12-19T18:32:59.446+00:00,2026-12-19T18:33:19.456+00:00,10,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-161,ticket.created,1.3.0,deferred,20012,2026-12-19T18:33:06.958+00:00,2026-12-19T18:33:26.970+00:00,10,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LW-3,ticket.created,1.3.0,deferred,20004,2026-12-19T18:33:06.991+00:00,2026-12-19T18:33:26.995+00:00,10,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LW-4,ticket.created,1.3.0,deferred,20012,2026-12-19T18:33:08.312+00:00,2026-12-19T18:33:28.324+00:00,10,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LW-5,ticket.created,1.3.0,deferred,20012,2026-12-19T18:33:12.168+00:00,2026-12-19T18:33:32.180+00:00,9,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LW-6,ticket.created,1.3.0,deferred,20012,2026-12-19T18:33:15.977+00:00,2026-12-19T18:33:35.989+00:00,10,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-162,ticket.created,1.3.0,deferred,20017,2026-12-19T18:33:19.440+00:00,2026-12-19T18:33:39.457+00:00,10,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LW-7,ticket.created,1.3.0,deferred,20028,2026-12-19T18:33:19.456+00:00,2026-12-19T18:33:39.469+00:00,9,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LW-8,ticket.created,1.3.0,deferred,20011,2026-12-19T18:33:20.581+00:00,2026-12-19T18:33:40.593+00:00,10,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LW-9,ticket.created,1.3.0,deferred,20012,2026-12-19T18:33:24.473+00:00,2026-12-19T18:33:44.485+00:00,9,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LW-10,ticket.created,1.3.0,deferred,20012,2026-12-19T18:33:37.185+00:00,2026-12-19T18:33:57.197+00:00,9,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-163,ticket.created,1.3.0,deferred,20022,2026-12-19T18:33:37.197+00:00,2026-12-19T18:33:57.209+00:00,9,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LW-11,ticket.created,1.3.0,deferred,20012,2026-12-19T18:33:39.767+00:00,2026-12-19T18:33:59.779+00:00,9,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LW-12,ticket.created,1.3.0,deferred,20011,2026-12-19T18:33:40.868+00:00,2026-12-19T18:34:00.879+00:00,9,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-164,ticket.created,1.3.0,deferred,20011,2026-12-19T18:33:41.165+00:00,2026-12-19T18:34:01.177+00:00,9,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LW-13,ticket.created,1.3.0,deferred,20012,2026-12-19T18:33:42.318+00:00,2026-12-19T18:34:02.330+00:00,9,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LW-14,ticket.created,1.3.0,deferred,20011,2026-12-19T18:33:43.795+00:00,2026-12-19T18:34:03.806+00:00,10,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LW-15,ticket.created,1.3.0,deferred,20006,2026-12-19T18:33:43.880+00:00,2026-12-19T18:34:03.886+00:00,9,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LW-16,ticket.created,1.3.0,deferred,20011,2026-12-19T18:33:44.649+00:00,2026-12-19T18:34:04.660+00:00,10,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LW-17,ticket.created,1.3.0,deferred,20015,2026-12-19T18:33:47.009+00:00,2026-12-19T18:34:07.025+00:00,9,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-165,ticket.created,1.3.0,deferred,20012,2026-12-19T18:33:53.197+00:00,2026-12-19T18:34:13.210+00:00,10,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LW-18,ticket.created,1.3.0,deferred,20005,2026-12-19T18:34:04.549+00:00,2026-12-19T18:34:24.554+00:00,9,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LW-19,ticket.created,1.3.0,deferred,20009,2026-12-19T18:34:04.554+00:00,2026-12-19T18:34:24.561+00:00,9,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LW-20,ticket.created,1.3.0,deferred,20012,2026-12-19T18:34:07.676+00:00,2026-12-19T18:34:27.688+00:00,9,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LW-21,ticket.created,1.3.0,deferred,20012,2026-12-19T18:34:08.095+00:00,2026-12-19T18:34:28.107+00:00,9,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LW-22,ticket.created,1.3.0,deferred,20012,2026-12-19T18:34:09.000+00:00,2026-12-19T18:34:29.012+00:00,9,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-166,ticket.created,1.3.0,deferred,20005,2026-12-19T18:34:09.078+00:00,2026-12-19T18:34:29.084+00:00,9,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LW-23,ticket.created,1.3.0,deferred,20012,2026-12-19T18:34:09.820+00:00,2026-12-19T18:34:29.832+00:00,9,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LK-39,ticket.created,1.3.0,deferred,20015,2026-12-19T18:34:10.499+00:00,2026-12-19T18:34:30.514+00:00,9,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LW-24,ticket.created,1.3.0,deferred,20014,2026-12-19T18:34:11.151+00:00,2026-12-19T18:34:31.166+00:00,9,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LW-25,ticket.created,1.3.0,deferred,20012,2026-12-19T18:34:13.404+00:00,2026-12-19T18:34:33.416+00:00,9,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-167,ticket.created,1.3.0,deferred,20004,2026-12-19T18:34:18.775+00:00,2026-12-19T18:34:38.779+00:00,9,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LW-26,ticket.created,1.3.0,deferred,20005,2026-12-19T18:34:25.497+00:00,2026-12-19T18:34:45.502+00:00,9,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LW-27,ticket.created,1.3.0,deferred,20012,2026-12-19T18:34:25.970+00:00,2026-12-19T18:34:45.982+00:00,9,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LW-28,ticket.created,1.3.0,deferred,20012,2026-12-19T18:34:28.456+00:00,2026-12-19T18:34:48.469+00:00,9,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LW-29,ticket.created,1.3.0,deferred,20004,2026-12-19T18:34:29.030+00:00,2026-12-19T18:34:49.035+00:00,9,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-168,ticket.created,1.3.0,deferred,20012,2026-12-19T18:34:30.971+00:00,2026-12-19T18:34:50.983+00:00,9,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-169,ticket.created,1.3.0,deferred,20013,2026-12-19T18:34:43.360+00:00,2026-12-19T18:35:03.373+00:00,9,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-170,ticket.created,1.3.0,deferred,20012,2026-12-19T18:34:54.582+00:00,2026-12-19T18:35:14.594+00:00,9,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-171,ticket.created,1.3.0,deferred,20012,2026-12-19T18:35:13.953+00:00,2026-12-19T18:35:33.965+00:00,9,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LK-34,ticket.created,1.3.0,deferred,20015,2026-12-19T18:35:18.591+00:00,2026-12-19T18:35:38.606+00:00,9,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-172,ticket.created,1.3.0,deferred,20012,2026-12-19T18:35:18.723+00:00,2026-12-19T18:35:38.736+00:00,9,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-173,ticket.created,1.3.0,deferred,20012,2026-12-19T18:35:30.085+00:00,2026-12-19T18:35:50.097+00:00,9,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-174,ticket.created,1.3.0,deferred,20012,2026-12-19T18:35:43.673+00:00,2026-12-19T18:36:03.685+00:00,9,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-175,ticket.created,1.3.0,deferred,20012,2026-12-19T18:35:56.419+00:00,2026-12-19T18:36:16.432+00:00,8,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-176,ticket.created,1.3.0,deferred,20012,2026-12-19T18:36:05.586+00:00,2026-12-19T18:36:25.599+00:00,7,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-177,ticket.created,1.3.0,deferred,20011,2026-12-19T18:36:16.985+00:00,2026-12-19T18:36:36.997+00:00,7,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LK-35,ticket.created,1.3.0,deferred,20012,2026-12-19T18:36:24.542+00:00,2026-12-19T18:36:44.554+00:00,7,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-178,ticket.created,1.3.0,deferred,20012,2026-12-19T18:36:32.602+00:00,2026-12-19T18:36:52.614+00:00,7,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-179,ticket.created,1.3.0,deferred,20012,2026-12-19T18:36:41.931+00:00,2026-12-19T18:37:01.944+00:00,7,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-180,ticket.created,1.3.0,deferred,20012,2026-12-19T18:36:53.603+00:00,2026-12-19T18:37:13.615+00:00,7,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-181,ticket.created,1.3.0,deferred,20011,2026-12-19T18:37:05.931+00:00,2026-12-19T18:37:25.942+00:00,7,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-182,ticket.created,1.3.0,deferred,20012,2026-12-19T18:37:17.234+00:00,2026-12-19T18:37:37.246+00:00,7,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-183,ticket.created,1.3.0,deferred,20012,2026-12-19T18:37:27.580+00:00,2026-12-19T18:37:47.592+00:00,7,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LK-40,ticket.created,1.3.0,deferred,20013,2026-12-19T18:37:38.482+00:00,2026-12-19T18:37:58.496+00:00,6,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-184,ticket.created,1.3.0,deferred,20012,2026-12-19T18:37:40.995+00:00,2026-12-19T18:38:01.007+00:00,6,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-185,ticket.created,1.3.0,deferred,20012,2026-12-19T18:37:51.822+00:00,2026-12-19T18:38:11.835+00:00,6,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-186,ticket.created,1.3.0,deferred,20012,2026-12-19T18:38:04.862+00:00,2026-12-19T18:38:24.874+00:00,6,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-187,ticket.created,1.3.0,deferred,20010,2026-12-19T18:38:15.362+00:00,2026-12-19T18:38:35.372+00:00,6,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-188,ticket.created,1.3.0,deferred,20011,2026-12-19T18:38:27.421+00:00,2026-12-19T18:38:47.433+00:00,6,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-189,ticket.created,1.3.0,deferred,20005,2026-12-19T18:38:41.833+00:00,2026-12-19T18:39:01.839+00:00,6,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-190,ticket.created,1.3.0,deferred,20012,2026-12-19T18:38:53.226+00:00,2026-12-19T18:39:13.238+00:00,6,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-191,ticket.created,1.3.0,deferred,20014,2026-12-19T18:39:13.440+00:00,2026-12-19T18:39:33.454+00:00,6,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-192,ticket.created,1.3.0,deferred,20013,2026-12-19T18:39:16.816+00:00,2026-12-19T18:39:36.829+00:00,6,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-193,ticket.created,1.3.0,deferred,20011,2026-12-19T18:39:32.545+00:00,2026-12-19T18:39:52.557+00:00,6,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-194,ticket.created,1.3.0,deferred,20012,2026-12-19T18:39:43.912+00:00,2026-12-19T18:40:03.923+00:00,6,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-195,ticket.created,1.3.0,deferred,20012,2026-12-19T18:39:52.849+00:00,2026-12-19T18:40:12.861+00:00,6,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-196,ticket.created,1.3.0,deferred,20011,2026-12-19T18:40:05.963+00:00,2026-12-19T18:40:25.975+00:00,5,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-197,ticket.created,1.3.0,deferred,20010,2026-12-19T18:40:28.650+00:00,2026-12-19T18:40:48.660+00:00,5,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-198,ticket.created,1.3.0,deferred,20004,2026-12-19T18:40:33.219+00:00,2026-12-19T18:40:53.224+00:00,5,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-199,ticket.created,1.3.0,deferred,20009,2026-12-19T18:40:45.464+00:00,2026-12-19T18:41:05.473+00:00,5,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,LR-200,ticket.created,1.3.0,deferred,20014,2026-12-19T18:40:56.712+00:00,2026-12-19T18:41:16.726+00:00,5,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,again-LK-1,ticket.created,1.3.0,handled,14,2026-12-19T18:42:12.650+00:00,2026-12-19T18:42:12.664+00:00,1,,handled,R3 requested a refund of €0.13 to your payment card
+01a28f59-843f-72ac-b747-d2a943fe2f14,again-LK-4,ticket.created,1.3.0,handled,12,2026-12-19T18:42:13.297+00:00,2026-12-19T18:42:13.309+00:00,1,,handled,R3 requested the name of the affected meal
+01a28f59-843f-72ac-b747-d2a943fe2f14,again-LK-2,ticket.created,1.3.0,handled,14,2026-12-19T18:42:13.305+00:00,2026-12-19T18:42:13.312+00:00,1,,handled,R4 issued €0.14 in store credit
+01a28f59-843f-72ac-b747-d2a943fe2f14,again-LK-10,ticket.created,1.3.0,handled,6,2026-12-19T18:42:17.387+00:00,2026-12-19T18:42:17.393+00:00,1,,handled,R3 requested the name of the affected meal
+01a28f59-843f-72ac-b747-d2a943fe2f14,again-LK-11,ticket.created,1.3.0,handled,12,2026-12-19T18:42:17.672+00:00,2026-12-19T18:42:17.684+00:00,1,,handled,R3 requested a refund of €0.04 to your payment card
+01a28f59-843f-72ac-b747-d2a943fe2f14,again-LK-13,ticket.created,1.3.0,handled,13,2026-12-19T18:42:19.334+00:00,2026-12-19T18:42:19.347+00:00,1,,handled,R3 requested a refund of €0.13 to your payment card
+01a28f59-843f-72ac-b747-d2a943fe2f14,again-LK-18,ticket.created,1.3.0,handled,13,2026-12-19T18:42:19.521+00:00,2026-12-19T18:42:19.534+00:00,1,,handled,R3 requested a refund of €0.14 to your payment card
+01a28f59-843f-72ac-b747-d2a943fe2f14,again-LK-21,ticket.created,1.3.0,handled,13,2026-12-19T18:42:20.366+00:00,2026-12-19T18:42:20.379+00:00,1,,handled,R3 requested a refund of €0.13 to your payment card
+01a28f59-843f-72ac-b747-d2a943fe2f14,again-LK-22,ticket.created,1.3.0,deferred,20008,2026-12-19T18:42:21.664+00:00,2026-12-19T18:42:41.672+00:00,3,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,again-LR-30,ticket.created,1.3.0,deferred,20003,2026-12-19T18:42:22.844+00:00,2026-12-19T18:42:42.847+00:00,3,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,again-LR-77,ticket.created,1.3.0,deferred,20001,2026-12-19T18:42:23.155+00:00,2026-12-19T18:42:43.157+00:00,3,yes,deferred,accepted; still working on it
+01a28f59-843f-72ac-b747-d2a943fe2f14,again-LW-5,ticket.created,1.3.0,deferred,20009,2026-12-19T18:42:25.098+00:00,2026-12-19T18:42:45.107+00:00,2,yes,deferred,accepted; still working on it
